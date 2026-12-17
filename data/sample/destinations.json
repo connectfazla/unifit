@@ -1,0 +1,250 @@
+[
+  {
+    "cc": "us",
+    "name": "United States",
+    "flag": "🇺🇸",
+    "currency": "USD",
+    "usd_rate": 1,
+    "usd_rate_date": "2026-12-17",
+    "popularity_rank_bd": 1,
+    "popularity_source": "https://example.org/us/mobility",
+    "typical_tuition_intl_usd": {
+      "bachelor": null,
+      "master": null
+    },
+    "student_visa": "Sample student visa",
+    "visa_url": "https://example.org/us/visa",
+    "post_study_work": "Sample work permit after graduation.",
+    "post_study_work_url": "https://example.org/us/work",
+    "work_while_studying": "Sample permission for part-time work.",
+    "intakes": [
+      "September",
+      "January"
+    ],
+    "proof_of_funds_note": null,
+    "sources": [
+      "https://example.org/us/visa",
+      "https://example.org/us/work",
+      "https://example.org/us/rates",
+      "https://example.org/us/mobility"
+    ],
+    "checked": "2026-12-17"
+  },
+  {
+    "cc": "gb",
+    "name": "United Kingdom",
+    "flag": "🇬🇧",
+    "currency": "GBP",
+    "usd_rate": 1.27,
+    "usd_rate_date": "2026-12-17",
+    "popularity_rank_bd": 2,
+    "popularity_source": "https://example.org/gb/mobility",
+    "typical_tuition_intl_usd": {
+      "bachelor": null,
+      "master": null
+    },
+    "student_visa": "Sample student visa",
+    "visa_url": "https://example.org/gb/visa",
+    "post_study_work": "Sample work permit after graduation.",
+    "post_study_work_url": "https://example.org/gb/work",
+    "work_while_studying": "Sample permission for part-time work.",
+    "intakes": [
+      "September",
+      "January"
+    ],
+    "proof_of_funds_note": null,
+    "sources": [
+      "https://example.org/gb/visa",
+      "https://example.org/gb/work",
+      "https://example.org/gb/rates",
+      "https://example.org/gb/mobility"
+    ],
+    "checked": "2026-12-17"
+  },
+  {
+    "cc": "ca",
+    "name": "Canada",
+    "flag": "🇨🇦",
+    "currency": "CAD",
+    "usd_rate": 0.72,
+    "usd_rate_date": "2026-12-17",
+    "popularity_rank_bd": 3,
+    "popularity_source": "https://example.org/ca/mobility",
+    "typical_tuition_intl_usd": {
+      "bachelor": null,
+      "master": null
+    },
+    "student_visa": "Sample student visa",
+    "visa_url": "https://example.org/ca/visa",
+    "post_study_work": "Sample work permit after graduation.",
+    "post_study_work_url": "https://example.org/ca/work",
+    "work_while_studying": "Sample permission for part-time work.",
+    "intakes": [
+      "September",
+      "January"
+    ],
+    "proof_of_funds_note": null,
+    "sources": [
+      "https://example.org/ca/visa",
+      "https://example.org/ca/work",
+      "https://example.org/ca/rates",
+      "https://example.org/ca/mobility"
+    ],
+    "checked": "2026-12-17"
+  },
+  {
+    "cc": "au",
+    "name": "Australia",
+    "flag": "🇦🇺",
+    "currency": "AUD",
+    "usd_rate": 0.66,
+    "usd_rate_date": "2026-12-17",
+    "popularity_rank_bd": 4,
+    "popularity_source": "https://example.org/au/mobility",
+    "typical_tuition_intl_usd": {
+      "bachelor": null,
+      "master": null
+    },
+    "student_visa": "Sample student visa",
+    "visa_url": "https://example.org/au/visa",
+    "post_study_work": "Sample work permit after graduation.",
+    "post_study_work_url": "https://example.org/au/work",
+    "work_while_studying": "Sample permission for part-time work.",
+    "intakes": [
+      "September",
+      "January"
+    ],
+    "proof_of_funds_note": null,
+    "sources": [
+      "https://example.org/au/visa",
+      "https://example.org/au/work",
+      "https://example.org/au/rates",
+      "https://example.org/au/mobility"
+    ],
+    "checked": "2026-12-17"
+  },
+  {
+    "cc": "my",
+    "name": "Malaysia",
+    "flag": "🇲🇾",
+    "currency": "MYR",
+    "usd_rate": 0.23,
+    "usd_rate_date": "2026-12-17",
+    "popularity_rank_bd": 5,
+    "popularity_source": "https://example.org/my/mobility",
+    "typical_tuition_intl_usd": {
+      "bachelor": null,
+      "master": null
+    },
+    "student_visa": "Sample student visa",
+    "visa_url": "https://example.org/my/visa",
+    "post_study_work": "Sample work permit after graduation.",
+    "post_study_work_url": "https://example.org/my/work",
+    "work_while_studying": "Sample permission for part-time work.",
+    "intakes": [
+      "September",
+      "January"
+    ],
+    "proof_of_funds_note": null,
+    "sources": [
+      "https://example.org/my/visa",
+      "https://example.org/my/work",
+      "https://example.org/my/rates",
+      "https://example.org/my/mobility"
+    ],
+    "checked": "2026-12-17"
+  },
+  {
+    "cc": "de",
+    "name": "Germany",
+    "flag": "🇩🇪",
+    "currency": "EUR",
+    "usd_rate": 1.1,
+    "usd_rate_date": "2026-12-17",
+    "popularity_rank_bd": 6,
+    "popularity_source": "https://example.org/de/mobility",
+    "typical_tuition_intl_usd": {
+      "bachelor": null,
+      "master": null
+    },
+    "student_visa": "Sample student visa",
+    "visa_url": "https://example.org/de/visa",
+    "post_study_work": "Sample work permit after graduation.",
+    "post_study_work_url": "https://example.org/de/work",
+    "work_while_studying": "Sample permission for part-time work.",
+    "intakes": [
+      "September",
+      "January"
+    ],
+    "proof_of_funds_note": null,
+    "sources": [
+      "https://example.org/de/visa",
+      "https://example.org/de/work",
+      "https://example.org/de/rates",
+      "https://example.org/de/mobility"
+    ],
+    "checked": "2026-12-17"
+  },
+  {
+    "cc": "jp",
+    "name": "Japan",
+    "flag": "🇯🇵",
+    "currency": "JPY",
+    "usd_rate": 0.0068,
+    "usd_rate_date": "2026-12-17",
+    "popularity_rank_bd": 7,
+    "popularity_source": "https://example.org/jp/mobility",
+    "typical_tuition_intl_usd": {
+      "bachelor": null,
+      "master": null
+    },
+    "student_visa": "Sample student visa",
+    "visa_url": "https://example.org/jp/visa",
+    "post_study_work": "Sample work permit after graduation.",
+    "post_study_work_url": "https://example.org/jp/work",
+    "work_while_studying": "Sample permission for part-time work.",
+    "intakes": [
+      "September",
+      "January"
+    ],
+    "proof_of_funds_note": null,
+    "sources": [
+      "https://example.org/jp/visa",
+      "https://example.org/jp/work",
+      "https://example.org/jp/rates",
+      "https://example.org/jp/mobility"
+    ],
+    "checked": "2026-12-17"
+  },
+  {
+    "cc": "kr",
+    "name": "South Korea",
+    "flag": "🇰🇷",
+    "currency": "KRW",
+    "usd_rate": 0.00072,
+    "usd_rate_date": "2026-12-17",
+    "popularity_rank_bd": 8,
+    "popularity_source": "https://example.org/kr/mobility",
+    "typical_tuition_intl_usd": {
+      "bachelor": null,
+      "master": null
+    },
+    "student_visa": "Sample student visa",
+    "visa_url": "https://example.org/kr/visa",
+    "post_study_work": "Sample work permit after graduation.",
+    "post_study_work_url": "https://example.org/kr/work",
+    "work_while_studying": "Sample permission for part-time work.",
+    "intakes": [
+      "September",
+      "January"
+    ],
+    "proof_of_funds_note": null,
+    "sources": [
+      "https://example.org/kr/visa",
+      "https://example.org/kr/work",
+      "https://example.org/kr/rates",
+      "https://example.org/kr/mobility"
+    ],
+    "checked": "2026-12-17"
+  }
+]

@@ -1,0 +1,54 @@
+---
+import Layout from '../components/Layout.astro';
+import Fields from '../components/Fields.astro';
+import Flag from '../components/Flag.astro';
+import Icon from '../components/Icon.astro';
+import { countries } from '../lib/data';
+---
+
+<Layout title="Find a university abroad">
+  <section class="hero">
+    <img class="campus" src="/campus.webp" alt="" width="1800" height="1050" fetchpriority="high" />
+    <div class="wrap intro">
+      <h1>
+        Find a university
+        <br />
+        that <em>fits you.</em>
+      </h1>
+      <p>
+        Compare English test requirements and tuition fees for international students across eight
+        countries.
+      </p>
+      <form class="quick" action="/search/" role="search" aria-label="Find a university">
+        <Fields />
+        <button class="button" type="submit">
+          <Icon name="search" />
+          Search
+        </button>
+      </form>
+    </div>
+  </section>
+  <section class="wrap destinations" id="countries">
+    <h2>Explore by country</h2>
+    <p>Check visa rules, work options and university requirements.</p>
+    <div class="places">
+      {countries.map((d) => (
+        <a class="place" href={'/country/' + d.cc + '/'}>
+          <Flag cc={d.cc} />
+          {d.name}
+          <Icon name="arrow" size={18} />
+        </a>
+      ))}
+    </div>
+  </section>
+  <aside class="wrap promo">
+    <Icon name="wallet" size={30} />
+    <div>
+      <h2>Applying on a budget?</h2>
+      <p>See which universities list a zero application fee for your degree.</p>
+    </div>
+    <a href="/no-application-fee/">
+      View the list <Icon name="arrow" />
+    </a>
+  </aside>
+</Layout>

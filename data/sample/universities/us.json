@@ -1,0 +1,26 @@
+[
+  {
+    "id": "us-999991",
+    "cc": "us",
+    "slug": "sample-university-a",
+    "name": "Sample University A",
+    "city": "Boston",
+    "region": "MA",
+    "website": "https://example.org/us",
+    "control": "private_nonprofit",
+    "degrees": [
+      "bachelor",
+      "master"
+    ],
+    "tuition_intl_ug": 32800,
+    "tuition_intl_grad": 34800,
+    "app_fee_ug": 85,
+    "app_fee_grad": null,
+    "acceptance_rate": null,
+    "enrollment_total": null,
+    "intl_students": null,
+    "scholarships_url": null,
+    "source": "https://example.org/us/directory",
+    "checked": "2026-12-17"
+  }
+]

@@ -1,0 +1,472 @@
+[
+  {
+    "id": "jp-hiroshima-university",
+    "name": "Hiroshima University",
+    "checked": "2026-12-17",
+    "level": "bachelor",
+    "ielts": 5.5,
+    "toefl_ibt": 72,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": 17000,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "April"
+    ],
+    "source_url": "https://www.hiroshima-u.ac.jp/en/igs/admissions_2027",
+    "notes": "English-taught Integrated Global Studies. April 2027 selection systems A, B and D. TOEFL also accepts 4.0 on the new scale. System C has separate requirements."
+  },
+  {
+    "id": "jp-hokkaido-university",
+    "name": "Hokkaido University",
+    "checked": "2026-12-17",
+    "level": "bachelor",
+    "ielts": 6,
+    "toefl_ibt": 79,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": 5000,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "October"
+    ],
+    "source_url": "https://www.oia.hokudai.ac.jp/isp/wp-content/uploads/2026/11/ISP-Application-Guidelines-for-2027-Enrollment-2.pdf",
+    "notes": "English-taught Integrated Science Program, bachelor's stage. October 2027. The new TOEFL threshold is 4.0. Four years of secondary or higher education primarily in English can qualify for exemption."
+  },
+  {
+    "id": "jp-international-university-of-japan",
+    "name": "International University of Japan",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": null,
+    "toefl_ibt": null,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": null,
+    "source_url": "https://www.iuj.ac.jp/inquiry/admission/",
+    "notes": "English-taught Two-year International Relations Program. The admissions office recommends scores and does not set a minimum. The one-time admissions fee is separate from the application fee."
+  },
+  {
+    "id": "jp-keio-university",
+    "name": "Keio University",
+    "checked": "2026-12-17",
+    "level": "bachelor",
+    "ielts": null,
+    "toefl_ibt": null,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": 35000,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "September",
+      "April"
+    ],
+    "source_url": "https://www.keio.ac.jp/files/31a8871c19a7ab6b3e2cd1a273809b240e2d7915fddf2672a6ae6b6c7a43fb7e",
+    "notes": "English-taught Global Information and Governance Academic program. Winter AO route for September 2027 and April 2028 entry in Policy Management or Environment and Information Studies."
+  },
+  {
+    "id": "jp-kobe-university",
+    "name": "Kobe University",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": null,
+    "toefl_ibt": null,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": 30000,
+    "app_fee_waiver_note": null,
+    "intakes": null,
+    "source_url": "https://www.sci.kobe-u.ac.jp/en/files/e_master2027.pdf",
+    "notes": "English-taught Graduate School of Science English-Based Master's Program. 2027 guidelines cover mathematics, physics, chemistry, biology and planetology."
+  },
+  {
+    "id": "jp-kyoto-university",
+    "name": "Kyoto University",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": null,
+    "toefl_ibt": null,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": 30000,
+    "app_fee_waiver_note": null,
+    "intakes": null,
+    "source_url": "https://www.gsm.kyoto-u.ac.jp/en/education/mba/international-mba-programs/?doing_wp_cron=1797490636.8746380805969238281250",
+    "notes": "English-taught International MBA. Standard graduate tuition and examination fee. Confirm any selection-specific charges with the Graduate School of Management."
+  },
+  {
+    "id": "jp-kyoto-university-of-advanced-science",
+    "name": "Kyoto University of Advanced Science",
+    "checked": "2026-12-17",
+    "level": "bachelor",
+    "ielts": 6,
+    "toefl_ibt": 80,
+    "duolingo": 120,
+    "pte": 55,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": 5000,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "September"
+    ],
+    "source_url": "https://www.kuas.ac.jp/en/admission/ug-eligibility/",
+    "notes": "English-taught International undergraduate programs. September 2027. The application charge is per faculty. TOEFL also accepts 4.0. The fee table bundles tuition with other charges."
+  },
+  {
+    "id": "jp-kyushu-university",
+    "name": "Kyushu University",
+    "checked": "2026-12-17",
+    "level": "bachelor",
+    "ielts": null,
+    "toefl_ibt": null,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": 17000,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "October"
+    ],
+    "source_url": "https://www.eng.kyushu-u.ac.jp/en/undergraduate/undergraduate-international-programs/",
+    "notes": "English-taught International Undergraduate Programs in Engineering. Standard tuition before any first-year exemption. The fee schedule lists the standard undergraduate examination fee."
+  },
+  {
+    "id": "jp-meiji-university",
+    "name": "Meiji University",
+    "checked": "2026-12-17",
+    "level": "bachelor",
+    "ielts": 6,
+    "toefl_ibt": 80,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": 35000,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "September"
+    ],
+    "source_url": "https://www.meiji.ac.jp/cip/english/undergraduate/nippon/englishtrack/glqts00000002hta-att/a1793259032270.pdf",
+    "notes": "English-taught School of Global Japanese Studies English Track. September 2027. Tuition covers the first full academic year in 2028. Initial fall term tuition is JPY 544,000. System charges are separate. New TOEFL minimum is 4.0."
+  },
+  {
+    "id": "jp-nagoya-university",
+    "name": "Nagoya University",
+    "checked": "2026-12-17",
+    "level": "bachelor",
+    "ielts": 6,
+    "toefl_ibt": 80,
+    "duolingo": 110,
+    "pte": null,
+    "moi_accepted": true,
+    "conditional_admission": null,
+    "app_fee_intl": 10000,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "October"
+    ],
+    "source_url": "https://admissions.g30.nagoya-u.ac.jp/wp-content/uploads/2025/08/List-of-English-Qualifications-Application-Requirements-II.-2-1.pdf",
+    "notes": "English-taught Global 30 international undergraduate programs. October 2027. Three consecutive years in English including the final secondary year can qualify with documentation. TOEFL also accepts 4.0. Tuition covers two semesters."
+  },
+  {
+    "id": "jp-nagoya-university-of-commerce-and-business",
+    "name": "Nagoya University of Commerce and Business",
+    "checked": "2026-12-17",
+    "level": "bachelor",
+    "ielts": 6,
+    "toefl_ibt": 75,
+    "duolingo": 110,
+    "pte": 50,
+    "moi_accepted": true,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "April"
+    ],
+    "source_url": "https://www.nucba.ac.jp/en/admission/schedule/",
+    "notes": "English-taught Global BBA. Spring 2027 four-year package averaged annually, including textbooks and club fees. IELTS requires 5.5 per band. Three high school years fully in English may qualify for a waiver."
+  },
+  {
+    "id": "jp-national-graduate-institute-for-policy-studies",
+    "name": "National Graduate Institute for Policy Studies",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": null,
+    "toefl_ibt": null,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": 30000,
+    "app_fee_waiver_note": null,
+    "intakes": null,
+    "source_url": "https://www.grips.ac.jp/uploads/admissions/2026/07/GRIPS_AppGuide_2027rev.pdf",
+    "notes": "English-taught Master's Program of Public Policy. Overseas 2027/28 applications. TOEFL and IELTS priority scores are not required minimums for master's applicants. The application fee is due when requested."
+  },
+  {
+    "id": "jp-ritsumeikan-asia-pacific-university",
+    "name": "Ritsumeikan Asia Pacific University",
+    "checked": "2026-12-17",
+    "level": "bachelor",
+    "ielts": 6,
+    "toefl_ibt": 75,
+    "duolingo": 110,
+    "pte": 60,
+    "moi_accepted": true,
+    "conditional_admission": null,
+    "app_fee_intl": 5500,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "April",
+      "September"
+    ],
+    "source_url": "https://s3-ap-northeast-1.amazonaws.com/apumate-doc/international/ApplicationHandbook_UG_ENG_27_5_revised_linked%20%281%29.pdf",
+    "notes": "English-taught English-basis first-year undergraduate programs. 2027. Overseas credit card application including administration. Tuition rises in year two. IELTS requires 5.5 per section. TOEFL also accepts 4.0. A school letter may document the last three years entirely in English."
+  },
+  {
+    "id": "jp-ritsumeikan-university",
+    "name": "Ritsumeikan University",
+    "checked": "2026-12-17",
+    "level": "bachelor",
+    "ielts": 6.5,
+    "toefl_ibt": 81,
+    "duolingo": null,
+    "pte": 64,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "April"
+    ],
+    "source_url": "https://en.ritsumei.ac.jp/e-ug/apply/howto.html/?version=English",
+    "notes": "English-taught College of Global Liberal Arts, RU-ANU major. First-year tuition for April 2027. IELTS requires 6.0 per section and PTE 60 per skill. TOEFL section minima and separate ANU requirements apply."
+  },
+  {
+    "id": "jp-shibaura-institute-of-technology",
+    "name": "Shibaura Institute of Technology",
+    "checked": "2026-12-17",
+    "level": "bachelor",
+    "ielts": 6,
+    "toefl_ibt": 79,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": 35000,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Fall"
+    ],
+    "source_url": "https://files.microcms-assets.io/assets/428fc56e161c4c359fde62f62b13f659/cfb660d430384555bbcc57f49dfcb3c6/ApplicationGuidelines.pdf",
+    "notes": "English-taught Innovative Global Program, Bachelor of Engineering. Fall 2027. First-year tuition excludes maintenance and enrollment charges. TOEFL also accepts 4.0 on the new scale."
+  },
+  {
+    "id": "jp-soka-university",
+    "name": "Soka University",
+    "checked": "2026-12-17",
+    "level": "bachelor",
+    "ielts": 6,
+    "toefl_ibt": 70,
+    "duolingo": 105,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": 20000,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "September"
+    ],
+    "source_url": "https://wwwstorage.soka.ac.jp/6217/6638/6076/ENG_Application_guidelines_for_September_Entry_2026.pdf",
+    "notes": "English-taught Faculty of International Liberal Arts. September 2026 admission guide. Verify the next cycle before applying. The university lists separate academic fee reductions."
+  },
+  {
+    "id": "jp-sophia-university",
+    "name": "Sophia University",
+    "checked": "2026-12-17",
+    "level": "bachelor",
+    "ielts": null,
+    "toefl_ibt": null,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": 35000,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Spring",
+      "Fall"
+    ],
+    "source_url": "https://adm.sophia.ac.jp/assets/uploads/sites/2/2026/11/4de4503773d1148746c9094d456b1231.pdf",
+    "notes": "English-taught Faculty of Liberal Arts undergraduate program. Spring and fall 2027. Tuition uses two semesters at the 2026 reference rate. A JPY 1,100 handling charge applies separately. Transcripts showing primarily English instruction for five of the last six years can qualify for a test exemption."
+  },
+  {
+    "id": "jp-temple-university-japan-campus",
+    "name": "Temple University Japan Campus",
+    "checked": "2026-12-17",
+    "level": "bachelor",
+    "ielts": 6,
+    "toefl_ibt": 79,
+    "duolingo": 110,
+    "pte": 53,
+    "moi_accepted": null,
+    "conditional_admission": true,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": null,
+    "source_url": "https://www.tuj.ac.jp/ug/admissions/how-to-apply/eligibility-requirements",
+    "notes": "English-taught Full-time undergraduate programs. Two semesters at 12 to 18 credits each. The new TOEFL threshold is 4.0. Conditional Bridge admission has separate rates."
+  },
+  {
+    "id": "jp-the-university-of-osaka",
+    "name": "The University of Osaka",
+    "checked": "2026-12-17",
+    "level": "bachelor",
+    "ielts": 6.5,
+    "toefl_ibt": 85,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": 17000,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "October"
+    ],
+    "source_url": "https://iudp.hus.osaka-u.ac.jp/wp-content/uploads/2026/07/2027-HUS-Application-Guidelines.pdf",
+    "notes": "English-taught Human Sciences International Undergraduate Degree Program. October 2027. IELTS components should generally be at least 6.0. The new TOEFL threshold is 4.5."
+  },
+  {
+    "id": "jp-the-university-of-tokyo",
+    "name": "The University of Tokyo",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": null,
+    "toefl_ibt": null,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": 30000,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "April"
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/en/prospective-students/graduate_course_list.html",
+    "notes": "English-taught Global Health Sciences program in International Health. Standard master's tuition and examination fee. The one-time admission fee is separate."
+  },
+  {
+    "id": "jp-tohoku-university",
+    "name": "Tohoku University",
+    "checked": "2026-12-17",
+    "level": "bachelor",
+    "ielts": 6,
+    "toefl_ibt": 80,
+    "duolingo": 110,
+    "pte": null,
+    "moi_accepted": true,
+    "conditional_admission": null,
+    "app_fee_intl": 17000,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "October"
+    ],
+    "source_url": "https://admissions.tohoku.ac.jp/en/admissions/undergraduate/gateway_college/",
+    "notes": "English-taught Gateway College undergraduate program. Fall 2027 selection. Eligible applicants must use Tohoku's English-medium certificate format. TOEFL also accepts 4.0 on the new scale."
+  },
+  {
+    "id": "jp-tokyo-international-university",
+    "name": "Tokyo International University",
+    "checked": "2026-12-17",
+    "level": "bachelor",
+    "ielts": 6,
+    "toefl_ibt": 72,
+    "duolingo": 115,
+    "pte": 50,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": 5000,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "April",
+      "September"
+    ],
+    "source_url": "https://www.tiu.ac.jp/etrack/wp-content/uploads/application_guideline_for_first_year.pdf",
+    "notes": "English-taught E-Track BA in Business Economics or International Relations. 2027 first-year tuition excludes operations and enrollment fees. TOEFL also accepts 4.0."
+  },
+  {
+    "id": "jp-university-of-tsukuba",
+    "name": "University of Tsukuba",
+    "checked": "2026-12-17",
+    "level": "bachelor",
+    "ielts": 6,
+    "toefl_ibt": 79,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": true,
+    "conditional_admission": null,
+    "app_fee_intl": 4000,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "October"
+    ],
+    "source_url": "https://bpgi.tsukuba.ac.jp/en/wp-content/uploads/2026/07/500c89d22064ed5262b38e2f9037440c.pdf",
+    "notes": "English-taught Bachelor's Program in Global Issues. October 2027 general track. First-stage fee shown. Applicants advancing to stage two pay another JPY 13,000. Three years of upper secondary instruction in English can qualify. TOEFL also lists 4.0."
+  },
+  {
+    "id": "jp-waseda-university",
+    "name": "Waseda University",
+    "checked": "2026-12-17",
+    "level": "bachelor",
+    "ielts": null,
+    "toefl_ibt": null,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "September"
+    ],
+    "source_url": "https://www.waseda.jp/inst/admission/assets/uploads/2026/08/List-of-Application-documents-by-Education-System-AY202709.pdf",
+    "notes": "English-taught School of Political Science and Economics undergraduate degree. September 2027 first-year tuition. English test documents vary by education system."
+  },
+  {
+    "id": "jp-yamanashi-gakuin-university",
+    "name": "Yamanashi Gakuin University",
+    "checked": "2026-12-17",
+    "level": "bachelor",
+    "ielts": 6,
+    "toefl_ibt": 76,
+    "duolingo": 100,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": 7000,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Spring",
+      "Fall"
+    ],
+    "source_url": "https://www.icla.ygu.ac.jp/en/international/",
+    "notes": "English-taught International College of Liberal Arts bachelor's degree. Spring and fall 2027. IELTS requires at least 5.5 per band."
+  }
+]

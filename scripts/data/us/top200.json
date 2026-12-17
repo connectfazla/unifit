@@ -1,0 +1,1002 @@
+[
+  {
+    "rank": 1,
+    "id": "us-193900",
+    "name": "New York University"
+  },
+  {
+    "rank": 2,
+    "id": "us-190150",
+    "name": "Columbia University in the City of New York"
+  },
+  {
+    "rank": 3,
+    "id": "us-139755",
+    "name": "Georgia Institute of Technology-Main Campus"
+  },
+  {
+    "rank": 4,
+    "id": "us-145637",
+    "name": "University of Illinois Urbana-Champaign"
+  },
+  {
+    "rank": 5,
+    "id": "us-104151",
+    "name": "Arizona State University Campus Immersion"
+  },
+  {
+    "rank": 6,
+    "id": "us-123961",
+    "name": "University of Southern California"
+  },
+  {
+    "rank": 7,
+    "id": "us-167358",
+    "name": "Northeastern University"
+  },
+  {
+    "rank": 8,
+    "id": "us-243780",
+    "name": "Purdue University-Main Campus"
+  },
+  {
+    "rank": 9,
+    "id": "us-164988",
+    "name": "Boston University"
+  },
+  {
+    "rank": 10,
+    "id": "us-414878",
+    "name": "Trine University-Regional/Non-Traditional Campuses"
+  },
+  {
+    "rank": 11,
+    "id": "us-170976",
+    "name": "University of Michigan-Ann Arbor"
+  },
+  {
+    "rank": 12,
+    "id": "us-162928",
+    "name": "Johns Hopkins University"
+  },
+  {
+    "rank": 13,
+    "id": "us-110680",
+    "name": "University of California-San Diego"
+  },
+  {
+    "rank": 14,
+    "id": "us-166027",
+    "name": "Harvard University"
+  },
+  {
+    "rank": 15,
+    "id": "us-236948",
+    "name": "University of Washington-Seattle Campus"
+  },
+  {
+    "rank": 16,
+    "id": "us-240444",
+    "name": "University of Wisconsin-Madison"
+  },
+  {
+    "rank": 17,
+    "id": "us-227216",
+    "name": "University of North Texas"
+  },
+  {
+    "rank": 18,
+    "id": "us-214777",
+    "name": "Pennsylvania State University-Main Campus"
+  },
+  {
+    "rank": 19,
+    "id": "us-110635",
+    "name": "University of California-Berkeley"
+  },
+  {
+    "rank": 20,
+    "id": "us-190415",
+    "name": "Cornell University"
+  },
+  {
+    "rank": 21,
+    "id": "us-215062",
+    "name": "University of Pennsylvania"
+  },
+  {
+    "rank": 22,
+    "id": "us-211440",
+    "name": "Carnegie Mellon University"
+  },
+  {
+    "rank": 23,
+    "id": "us-110662",
+    "name": "University of California-Los Angeles"
+  },
+  {
+    "rank": 24,
+    "id": "us-196088",
+    "name": "University at Buffalo"
+  },
+  {
+    "rank": 25,
+    "id": "us-204796",
+    "name": "Ohio State University-Main Campus"
+  },
+  {
+    "rank": 26,
+    "id": "us-110644",
+    "name": "University of California-Davis"
+  },
+  {
+    "rank": 27,
+    "id": "us-144050",
+    "name": "University of Chicago"
+  },
+  {
+    "rank": 28,
+    "id": "us-110653",
+    "name": "University of California-Irvine"
+  },
+  {
+    "rank": 29,
+    "id": "us-228787",
+    "name": "The University of Texas at Dallas"
+  },
+  {
+    "rank": 30,
+    "id": "us-228723",
+    "name": "Texas A&M University-College Station"
+  },
+  {
+    "rank": 31,
+    "id": "us-174066",
+    "name": "University of Minnesota-Twin Cities"
+  },
+  {
+    "rank": 32,
+    "id": "us-132709",
+    "name": "Broward College"
+  },
+  {
+    "rank": 33,
+    "id": "us-137351",
+    "name": "University of South Florida"
+  },
+  {
+    "rank": 34,
+    "id": "us-186380",
+    "name": "Rutgers University-New Brunswick"
+  },
+  {
+    "rank": 35,
+    "id": "us-147767",
+    "name": "Northwestern University"
+  },
+  {
+    "rank": 36,
+    "id": "us-228778",
+    "name": "The University of Texas at Austin"
+  },
+  {
+    "rank": 37,
+    "id": "us-134130",
+    "name": "University of Florida"
+  },
+  {
+    "rank": 38,
+    "id": "us-225511",
+    "name": "University of Houston"
+  },
+  {
+    "rank": 39,
+    "id": "us-151351",
+    "name": "Indiana University-Bloomington"
+  },
+  {
+    "rank": 40,
+    "id": "us-228769",
+    "name": "The University of Texas at Arlington"
+  },
+  {
+    "rank": 41,
+    "id": "us-163286",
+    "name": "University of Maryland-College Park"
+  },
+  {
+    "rank": 42,
+    "id": "us-243744",
+    "name": "Stanford University"
+  },
+  {
+    "rank": 43,
+    "id": "us-225423",
+    "name": "Houston City College"
+  },
+  {
+    "rank": 44,
+    "id": "us-133951",
+    "name": "Florida International University"
+  },
+  {
+    "rank": 45,
+    "id": "us-145725",
+    "name": "Illinois Institute of Technology"
+  },
+  {
+    "rank": 46,
+    "id": "us-156541",
+    "name": "University of the Cumberlands"
+  },
+  {
+    "rank": 47,
+    "id": "us-201885",
+    "name": "University of Cincinnati-Main Campus"
+  },
+  {
+    "rank": 48,
+    "id": "us-198419",
+    "name": "Duke University"
+  },
+  {
+    "rank": 49,
+    "id": "us-179867",
+    "name": "Washington University in St Louis"
+  },
+  {
+    "rank": 50,
+    "id": "us-166629",
+    "name": "University of Massachusetts-Amherst"
+  },
+  {
+    "rank": 51,
+    "id": "us-171100",
+    "name": "Michigan State University"
+  },
+  {
+    "rank": 52,
+    "id": "us-135717",
+    "name": "Miami Dade College"
+  },
+  {
+    "rank": 53,
+    "id": "us-232186",
+    "name": "George Mason University"
+  },
+  {
+    "rank": 54,
+    "id": "us-490133",
+    "name": "Westcliff University"
+  },
+  {
+    "rank": 55,
+    "id": "us-145600",
+    "name": "University of Illinois Chicago"
+  },
+  {
+    "rank": 56,
+    "id": "us-233921",
+    "name": "Virginia Polytechnic Institute and State University"
+  },
+  {
+    "rank": 57,
+    "id": "us-196097",
+    "name": "Stony Brook University"
+  },
+  {
+    "rank": 58,
+    "id": "us-140951",
+    "name": "Savannah College of Art and Design"
+  },
+  {
+    "rank": 59,
+    "id": "us-130794",
+    "name": "Yale University"
+  },
+  {
+    "rank": 60,
+    "id": "us-199193",
+    "name": "North Carolina State University at Raleigh"
+  },
+  {
+    "rank": 61,
+    "id": "us-488679",
+    "name": "Indiana Wesleyan University-National & Global"
+  },
+  {
+    "rank": 62,
+    "id": "us-131469",
+    "name": "George Washington University"
+  },
+  {
+    "rank": 63,
+    "id": "us-104179",
+    "name": "University of Arizona"
+  },
+  {
+    "rank": 64,
+    "id": "us-179894",
+    "name": "Webster University"
+  },
+  {
+    "rank": 65,
+    "id": "us-195030",
+    "name": "University of Rochester"
+  },
+  {
+    "rank": 66,
+    "id": "us-193654",
+    "name": "The New School"
+  },
+  {
+    "rank": 67,
+    "id": "us-166683",
+    "name": "Massachusetts Institute of Technology"
+  },
+  {
+    "rank": 68,
+    "id": "us-176965",
+    "name": "University of Central Missouri"
+  },
+  {
+    "rank": 69,
+    "id": "us-179159",
+    "name": "Saint Louis University"
+  },
+  {
+    "rank": 70,
+    "id": "us-196413",
+    "name": "Syracuse University"
+  },
+  {
+    "rank": 71,
+    "id": "us-138187",
+    "name": "Valencia College"
+  },
+  {
+    "rank": 72,
+    "id": "us-131496",
+    "name": "Georgetown University"
+  },
+  {
+    "rank": 73,
+    "id": "us-129020",
+    "name": "University of Connecticut"
+  },
+  {
+    "rank": 74,
+    "id": "us-482705",
+    "name": "Northeastern University Professional Programs"
+  },
+  {
+    "rank": 75,
+    "id": "us-132903",
+    "name": "University of Central Florida"
+  },
+  {
+    "rank": 76,
+    "id": "us-215293",
+    "name": "University of Pittsburgh-Pittsburgh Campus"
+  },
+  {
+    "rank": 77,
+    "id": "us-230764",
+    "name": "University of Utah"
+  },
+  {
+    "rank": 78,
+    "id": "us-110705",
+    "name": "University of California-Santa Barbara"
+  },
+  {
+    "rank": 79,
+    "id": "us-129941",
+    "name": "University of New Haven"
+  },
+  {
+    "rank": 80,
+    "id": "us-156365",
+    "name": "Campbellsville University"
+  },
+  {
+    "rank": 81,
+    "id": "us-195173",
+    "name": "St. Francis College"
+  },
+  {
+    "rank": 82,
+    "id": "us-229115",
+    "name": "Texas Tech University"
+  },
+  {
+    "rank": 83,
+    "id": "us-139940",
+    "name": "Georgia State University"
+  },
+  {
+    "rank": 84,
+    "id": "us-153603",
+    "name": "Iowa State University"
+  },
+  {
+    "rank": 85,
+    "id": "us-156125",
+    "name": "Wichita State University"
+  },
+  {
+    "rank": 86,
+    "id": "us-446640",
+    "name": "Harrisburg University of Science and Technology"
+  },
+  {
+    "rank": 87,
+    "id": "us-139658",
+    "name": "Emory University"
+  },
+  {
+    "rank": 88,
+    "id": "us-194310",
+    "name": "Pace University"
+  },
+  {
+    "rank": 89,
+    "id": "us-130943",
+    "name": "University of Delaware"
+  },
+  {
+    "rank": 90,
+    "id": "us-224615",
+    "name": "Dallas College"
+  },
+  {
+    "rank": 91,
+    "id": "us-122755",
+    "name": "San Jose State University"
+  },
+  {
+    "rank": 92,
+    "id": "us-164748",
+    "name": "Berklee College of Music"
+  },
+  {
+    "rank": 93,
+    "id": "us-247834",
+    "name": "Collin County Community College District"
+  },
+  {
+    "rank": 94,
+    "id": "us-227182",
+    "name": "Lone Star College System"
+  },
+  {
+    "rank": 95,
+    "id": "us-186867",
+    "name": "Stevens Institute of Technology"
+  },
+  {
+    "rank": 96,
+    "id": "us-199120",
+    "name": "University of North Carolina at Chapel Hill"
+  },
+  {
+    "rank": 97,
+    "id": "us-144740",
+    "name": "DePaul University"
+  },
+  {
+    "rank": 98,
+    "id": "us-234076",
+    "name": "University of Virginia-Main Campus"
+  },
+  {
+    "rank": 99,
+    "id": "us-126614",
+    "name": "University of Colorado Boulder"
+  },
+  {
+    "rank": 100,
+    "id": "us-217156",
+    "name": "Brown University"
+  },
+  {
+    "rank": 101,
+    "id": "us-139959",
+    "name": "University of Georgia"
+  },
+  {
+    "rank": 102,
+    "id": "us-133669",
+    "name": "Florida Atlantic University"
+  },
+  {
+    "rank": 103,
+    "id": "us-134097",
+    "name": "Florida State University"
+  },
+  {
+    "rank": 104,
+    "id": "us-212054",
+    "name": "Drexel University"
+  },
+  {
+    "rank": 105,
+    "id": "us-110671",
+    "name": "University of California-Riverside"
+  },
+  {
+    "rank": 106,
+    "id": "us-227757",
+    "name": "Rice University"
+  },
+  {
+    "rank": 107,
+    "id": "us-199139",
+    "name": "University of North Carolina at Charlotte"
+  },
+  {
+    "rank": 108,
+    "id": "us-186131",
+    "name": "Princeton University"
+  },
+  {
+    "rank": 109,
+    "id": "us-185828",
+    "name": "New Jersey Institute of Technology"
+  },
+  {
+    "rank": 110,
+    "id": "us-209542",
+    "name": "Oregon State University"
+  },
+  {
+    "rank": 111,
+    "id": "us-203517",
+    "name": "Kent State University at Kent"
+  },
+  {
+    "rank": 112,
+    "id": "us-135726",
+    "name": "University of Miami"
+  },
+  {
+    "rank": 113,
+    "id": "us-163268",
+    "name": "University of Maryland-Baltimore County"
+  },
+  {
+    "rank": 114,
+    "id": "us-196079",
+    "name": "Binghamton University"
+  },
+  {
+    "rank": 115,
+    "id": "us-201645",
+    "name": "Case Western Reserve University"
+  },
+  {
+    "rank": 116,
+    "id": "us-193308",
+    "name": "Monroe University"
+  },
+  {
+    "rank": 117,
+    "id": "us-216339",
+    "name": "Temple University"
+  },
+  {
+    "rank": 118,
+    "id": "us-157216",
+    "name": "Lindsey Wilson University"
+  },
+  {
+    "rank": 119,
+    "id": "us-168148",
+    "name": "Tufts University"
+  },
+  {
+    "rank": 120,
+    "id": "us-197151",
+    "name": "School of Visual Arts"
+  },
+  {
+    "rank": 121,
+    "id": "us-155317",
+    "name": "University of Kansas"
+  },
+  {
+    "rank": 122,
+    "id": "us-126818",
+    "name": "Colorado State University-Fort Collins"
+  },
+  {
+    "rank": 123,
+    "id": "us-202134",
+    "name": "Cleveland State University"
+  },
+  {
+    "rank": 124,
+    "id": "us-100663",
+    "name": "University of Alabama at Birmingham"
+  },
+  {
+    "rank": 125,
+    "id": "us-195003",
+    "name": "Rochester Institute of Technology"
+  },
+  {
+    "rank": 126,
+    "id": "us-221999",
+    "name": "Vanderbilt University"
+  },
+  {
+    "rank": 127,
+    "id": "us-207500",
+    "name": "University of Oklahoma-Norman Campus"
+  },
+  {
+    "rank": 128,
+    "id": "us-191241",
+    "name": "Fordham University"
+  },
+  {
+    "rank": 129,
+    "id": "us-196060",
+    "name": "University at Albany"
+  },
+  {
+    "rank": 130,
+    "id": "us-152080",
+    "name": "University of Notre Dame"
+  },
+  {
+    "rank": 131,
+    "id": "us-182980",
+    "name": "New England College"
+  },
+  {
+    "rank": 132,
+    "id": "us-164368",
+    "name": "Hult International Business School"
+  },
+  {
+    "rank": 133,
+    "id": "us-100858",
+    "name": "Auburn University"
+  },
+  {
+    "rank": 134,
+    "id": "us-230047",
+    "name": "Brigham Young University-Hawaii"
+  },
+  {
+    "rank": 135,
+    "id": "us-126562",
+    "name": "University of Colorado Denver/Anschutz Medical Campus"
+  },
+  {
+    "rank": 136,
+    "id": "us-159391",
+    "name": "Louisiana State University and Agricultural & Mechanical College"
+  },
+  {
+    "rank": 137,
+    "id": "us-122977",
+    "name": "Santa Monica College"
+  },
+  {
+    "rank": 138,
+    "id": "us-190512",
+    "name": "CUNY Bernard M Baruch College"
+  },
+  {
+    "rank": 139,
+    "id": "us-194578",
+    "name": "Pratt Institute-Main"
+  },
+  {
+    "rank": 140,
+    "id": "us-217882",
+    "name": "Clemson University"
+  },
+  {
+    "rank": 141,
+    "id": "us-218663",
+    "name": "University of South Carolina-Columbia"
+  },
+  {
+    "rank": 142,
+    "id": "us-181464",
+    "name": "University of Nebraska-Lincoln"
+  },
+  {
+    "rank": 143,
+    "id": "us-169248",
+    "name": "Central Michigan University"
+  },
+  {
+    "rank": 144,
+    "id": "us-110608",
+    "name": "California State University-Northridge"
+  },
+  {
+    "rank": 145,
+    "id": "us-164924",
+    "name": "Boston College"
+  },
+  {
+    "rank": 146,
+    "id": "us-166638",
+    "name": "University of Massachusetts-Boston"
+  },
+  {
+    "rank": 147,
+    "id": "us-206604",
+    "name": "Wright State University-Main Campus"
+  },
+  {
+    "rank": 148,
+    "id": "us-131113",
+    "name": "Wilmington University"
+  },
+  {
+    "rank": 149,
+    "id": "us-110583",
+    "name": "California State University-Long Beach"
+  },
+  {
+    "rank": 150,
+    "id": "us-207388",
+    "name": "Oklahoma State University-Main Campus"
+  },
+  {
+    "rank": 151,
+    "id": "us-220862",
+    "name": "University of Memphis"
+  },
+  {
+    "rank": 152,
+    "id": "us-196468",
+    "name": "Teachers College at Columbia University"
+  },
+  {
+    "rank": 153,
+    "id": "us-228459",
+    "name": "Texas State University"
+  },
+  {
+    "rank": 154,
+    "id": "us-486840",
+    "name": "Kennesaw State University"
+  },
+  {
+    "rank": 155,
+    "id": "us-133881",
+    "name": "Florida Institute of Technology"
+  },
+  {
+    "rank": 156,
+    "id": "us-182670",
+    "name": "Dartmouth College"
+  },
+  {
+    "rank": 157,
+    "id": "us-130253",
+    "name": "Sacred Heart University"
+  },
+  {
+    "rank": 158,
+    "id": "us-153658",
+    "name": "University of Iowa"
+  },
+  {
+    "rank": 159,
+    "id": "us-221759",
+    "name": "The University of Tennessee-Knoxville"
+  },
+  {
+    "rank": 160,
+    "id": "us-178396",
+    "name": "University of Missouri-Columbia"
+  },
+  {
+    "rank": 161,
+    "id": "us-206084",
+    "name": "University of Toledo"
+  },
+  {
+    "rank": 162,
+    "id": "us-146612",
+    "name": "Lewis University"
+  },
+  {
+    "rank": 163,
+    "id": "us-151111",
+    "name": "Indiana University-Indianapolis"
+  },
+  {
+    "rank": 164,
+    "id": "us-184782",
+    "name": "Rowan University"
+  },
+  {
+    "rank": 165,
+    "id": "us-169716",
+    "name": "University of Detroit Mercy"
+  },
+  {
+    "rank": 166,
+    "id": "us-165334",
+    "name": "Clark University"
+  },
+  {
+    "rank": 167,
+    "id": "us-228796",
+    "name": "The University of Texas at El Paso"
+  },
+  {
+    "rank": 168,
+    "id": "us-240453",
+    "name": "University of Wisconsin-Milwaukee"
+  },
+  {
+    "rank": 169,
+    "id": "us-206695",
+    "name": "Youngstown State University"
+  },
+  {
+    "rank": 170,
+    "id": "us-173920",
+    "name": "Minnesota State University-Mankato"
+  },
+  {
+    "rank": 171,
+    "id": "us-122409",
+    "name": "San Diego State University"
+  },
+  {
+    "rank": 172,
+    "id": "us-122931",
+    "name": "Santa Clara University"
+  },
+  {
+    "rank": 173,
+    "id": "us-113333",
+    "name": "De Anza College"
+  },
+  {
+    "rank": 174,
+    "id": "us-226091",
+    "name": "Lamar University"
+  },
+  {
+    "rank": 175,
+    "id": "us-164580",
+    "name": "Babson College"
+  },
+  {
+    "rank": 176,
+    "id": "us-172644",
+    "name": "Wayne State University"
+  },
+  {
+    "rank": 177,
+    "id": "us-142522",
+    "name": "Brigham Young University-Idaho"
+  },
+  {
+    "rank": 178,
+    "id": "us-160755",
+    "name": "Tulane University of Louisiana"
+  },
+  {
+    "rank": 179,
+    "id": "us-236939",
+    "name": "Washington State University"
+  },
+  {
+    "rank": 180,
+    "id": "us-174783",
+    "name": "Saint Cloud State University"
+  },
+  {
+    "rank": 181,
+    "id": "us-165015",
+    "name": "Brandeis University"
+  },
+  {
+    "rank": 182,
+    "id": "us-106458",
+    "name": "Arkansas State University"
+  },
+  {
+    "rank": 183,
+    "id": "us-192448",
+    "name": "Long Island University"
+  },
+  {
+    "rank": 184,
+    "id": "us-230038",
+    "name": "Brigham Young University"
+  },
+  {
+    "rank": 185,
+    "id": "us-179557",
+    "name": "Southeast Missouri State University"
+  },
+  {
+    "rank": 186,
+    "id": "us-141574",
+    "name": "University of Hawaii at Manoa"
+  },
+  {
+    "rank": 187,
+    "id": "us-157085",
+    "name": "University of Kentucky"
+  },
+  {
+    "rank": 188,
+    "id": "us-100830",
+    "name": "Auburn University at Montgomery"
+  },
+  {
+    "rank": 189,
+    "id": "us-106397",
+    "name": "University of Arkansas"
+  },
+  {
+    "rank": 190,
+    "id": "us-100751",
+    "name": "The University of Alabama"
+  },
+  {
+    "rank": 191,
+    "id": "us-193973",
+    "name": "Niagara University"
+  },
+  {
+    "rank": 192,
+    "id": "us-178402",
+    "name": "University of Missouri-Kansas City"
+  },
+  {
+    "rank": 193,
+    "id": "us-238616",
+    "name": "Concordia University-Wisconsin"
+  },
+  {
+    "rank": 194,
+    "id": "us-110714",
+    "name": "University of California-Santa Cruz"
+  },
+  {
+    "rank": 195,
+    "id": "us-128744",
+    "name": "University of Bridgeport"
+  },
+  {
+    "rank": 196,
+    "id": "us-202480",
+    "name": "University of Dayton"
+  },
+  {
+    "rank": 197,
+    "id": "us-168421",
+    "name": "Worcester Polytechnic Institute"
+  },
+  {
+    "rank": 198,
+    "id": "us-234030",
+    "name": "Virginia Commonwealth University"
+  },
+  {
+    "rank": 199,
+    "id": "us-172699",
+    "name": "Western Michigan University"
+  },
+  {
+    "rank": 200,
+    "id": "us-183026",
+    "name": "Southern New Hampshire University"
+  }
+]

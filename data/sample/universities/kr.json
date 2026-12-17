@@ -1,0 +1,26 @@
+[
+  {
+    "id": "kr-sample-h",
+    "cc": "kr",
+    "slug": "sample-university-h",
+    "name": "Sample University H",
+    "city": "Seoul",
+    "region": null,
+    "website": "https://example.org/kr",
+    "control": "public",
+    "degrees": [
+      "bachelor",
+      "master"
+    ],
+    "tuition_intl_ug": 7400000,
+    "tuition_intl_grad": 7402000,
+    "app_fee_ug": 95000,
+    "app_fee_grad": null,
+    "acceptance_rate": null,
+    "enrollment_total": null,
+    "intl_students": null,
+    "scholarships_url": null,
+    "source": "https://example.org/kr/directory",
+    "checked": "2026-12-17"
+  }
+]

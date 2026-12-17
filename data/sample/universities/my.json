@@ -1,0 +1,26 @@
+[
+  {
+    "id": "my-sample-e",
+    "cc": "my",
+    "slug": "sample-university-e",
+    "name": "Sample University E",
+    "city": "Kuala Lumpur",
+    "region": null,
+    "website": "https://example.org/my",
+    "control": "public",
+    "degrees": [
+      "bachelor",
+      "master"
+    ],
+    "tuition_intl_ug": 28000,
+    "tuition_intl_grad": 30000,
+    "app_fee_ug": 0,
+    "app_fee_grad": null,
+    "acceptance_rate": null,
+    "enrollment_total": null,
+    "intl_students": null,
+    "scholarships_url": null,
+    "source": "https://example.org/my/directory",
+    "checked": "2026-12-17"
+  }
+]

@@ -1,0 +1,33 @@
+---
+import Result from '../components/Result.astro';
+import Layout from '../components/Layout.astro';
+import { universities } from '../lib/data';
+import Icon from '../components/Icon.astro';
+const free = universities.flatMap((u) => u.programs.filter((r) => r.fee === 0).map((r) => ({ r, u })));
+---
+
+<Layout
+  title="No application fee"
+  sample={free.some(({ u }) => u.sample) && free.every(({ u }) => u.sample)}
+>
+  <div class="wrap content narrow">
+    <h1>No application fee</h1>
+    <p class="lede">
+      These degrees list a zero application fee. Conditional waivers and unknown fees are excluded.
+      Tuition and other charges may still apply.
+    </p>
+    <a class="action" href="/search/?free=1">
+      Filter by score and country <Icon name="arrow" />
+    </a>
+    <h2>
+      {free.length} degree {free.length === 1 ? 'option' : 'options'}
+    </h2>
+    {!free.length && <p>We haven’t verified any zero application fees yet.</p>}
+    {free.some(({ u }) => u.sample) && free.some(({ u }) => !u.sample) && (
+      <p class="notice">Sample University entries are fictional test data.</p>
+    )}
+    {free.map(({ u, r }) => (
+      <Result u={u} r={r} />
+    ))}
+  </div>
+</Layout>

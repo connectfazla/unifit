@@ -1,0 +1,593 @@
+[
+  {
+    "id": "de-bauhaus-university-weimar",
+    "name": "Bauhaus University Weimar",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 6.5,
+    "toefl_ibt": 85,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": false,
+    "conditional_admission": null,
+    "app_fee_intl": 75,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester",
+      "Summer semester"
+    ],
+    "source_url": "https://www.uni-weimar.de/en/studies/degree-programmes/computer-science-for-digital-media-msc/",
+    "notes": "English-taught MSc Computer Science for Digital Media. There is no tuition, but a semester administration fee applies. Minimum IELTS component score of 6.0. TOEFL also accepts 4.5 on the new scale. Non-EU degrees go through uni-assist. The first evaluation fee is shown."
+  },
+  {
+    "id": "de-brandenburg-university-of-technology-cottbus-senftenberg",
+    "name": "Brandenburg University of Technology Cottbus-Senftenberg",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 6,
+    "toefl_ibt": 79,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester",
+      "Summer semester"
+    ],
+    "source_url": "https://www-docs.b-tu.de/zulassung/public/universitaere/Merkblaetter_BA_MA/Sprachnachweise/MB_Sprachnachweis_Englisch_Language_Certificate_English.pdf",
+    "notes": "English-taught MSc Artificial Intelligence. Main campus. A separate semester fee applies."
+  },
+  {
+    "id": "de-chemnitz-university-of-technology",
+    "name": "Chemnitz University of Technology",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": null,
+    "toefl_ibt": null,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester"
+    ],
+    "source_url": "https://www.tu-chemnitz.de/informatik/studium/studiengaenge/ma_web_engineering.php.en",
+    "notes": "English-taught MSc Web Engineering. English B2 is required. A semester contribution applies. Long-term study fees may apply beyond the standard duration. The university directs applicants to EduApplication for this program."
+  },
+  {
+    "id": "de-deggendorf-institute-of-technology",
+    "name": "Deggendorf Institute of Technology",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 5.5,
+    "toefl_ibt": 72,
+    "duolingo": null,
+    "pte": 59,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": 60,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Summer semester",
+      "Winter semester"
+    ],
+    "source_url": "https://www.th-deg.de/Studieninteressierte/Bewerbung/thd_sprachanforderungen_language%20requirements_deg.pdf",
+    "notes": "English-taught MSc Artificial Intelligence and Data Science. Each IELTS section must meet B2. The joint degree includes study in the Czech Republic. Non-EU applicants pay an application fee, then EUR 500 per semester for services plus student union charges."
+  },
+  {
+    "id": "de-friedrich-schiller-university-jena",
+    "name": "Friedrich Schiller University Jena",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 6.5,
+    "toefl_ibt": 85,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": true,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester"
+    ],
+    "source_url": "https://www.asp.uni-jena.de/74/application",
+    "notes": "English-taught MSc Photonics. The Abbe School accepts confirmation of relevant higher education in English. The university lists TOEFL 4.5 on the new scale. A semester contribution applies."
+  },
+  {
+    "id": "de-fulda-university-of-applied-sciences",
+    "name": "Fulda University of Applied Sciences",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 6.5,
+    "toefl_ibt": 85,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester",
+      "Summer semester"
+    ],
+    "source_url": "https://www.hs-fulda.de/en/studyprogramme/global-software-development-msc",
+    "notes": "English-taught MSc Global Software Development. German A1 is required for applicants without a German-speaking entrance qualification. A semester contribution applies."
+  },
+  {
+    "id": "de-hamburg-university-of-applied-sciences",
+    "name": "Hamburg University of Applied Sciences",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": null,
+    "toefl_ibt": null,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": true,
+    "conditional_admission": null,
+    "app_fee_intl": 75,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Summer semester",
+      "Winter semester"
+    ],
+    "source_url": "https://www.haw-hamburg.de/fileadmin/Studium/Studierendensekretariat/PDF/EnglischB2_Auszug_HAWAZO_English.pdf",
+    "notes": "English-taught MSc Information and Communications Engineering. English B2 may be documented by official confirmation of one successful year of English-medium study. The first uni-assist VPD fee and a semester contribution apply. Applicants with a bachelor's degree worth less than 210 ECTS also need German B2."
+  },
+  {
+    "id": "de-heidelberg-university",
+    "name": "Heidelberg University",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": null,
+    "toefl_ibt": null,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester",
+      "Summer semester"
+    ],
+    "source_url": "https://www.uni-heidelberg.de/en/study/all-subjects/computer-science/data-and-computer-science-master",
+    "notes": "English-taught MSc Data and Computer Science. The degree can be completed entirely in English. Non-EU tuition of EUR 1,500 per semester is separate from the semester contribution."
+  },
+  {
+    "id": "de-karlsruhe-institute-of-technology",
+    "name": "Karlsruhe Institute of Technology",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 6.5,
+    "toefl_ibt": 90,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester",
+      "Summer semester"
+    ],
+    "source_url": "https://www.sle.kit.edu/vorstudium/master-computer-science.php",
+    "notes": "English-taught MSc Computer Science. IELTS requires at least 5.5 in every section. Standard non-EU tuition is EUR 1,500 per semester plus semester charges."
+  },
+  {
+    "id": "de-leibniz-university-hannover",
+    "name": "Leibniz University Hannover",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": null,
+    "toefl_ibt": null,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": 75,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester",
+      "Summer semester"
+    ],
+    "source_url": "https://www.uni-hannover.de/en/studium/studienangebot/info/studiengang/detail/computational-methods-in-engineering/",
+    "notes": "English-taught MSc Computational Methods in Engineering. Compulsory modules are in English. International applicants need English C1 and German A1. The first uni-assist VPD evaluation fee is shown. The summer 2027 semester fee is EUR 478.16. Grants are available to eligible enrolled students."
+  },
+  {
+    "id": "de-otto-von-guericke-university-magdeburg",
+    "name": "Otto von Guericke University Magdeburg",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": null,
+    "toefl_ibt": null,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": 75,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester"
+    ],
+    "source_url": "https://www.ovgu.de/unimagdeburg/en/Study/Study+Programmes/Study+Programmes+in+English/Visual+Computing-p-17624.html",
+    "notes": "English-taught MSc Visual Computing. English C1. Applicants with international degrees apply via uni-assist. The fee covers the first evaluation."
+  },
+  {
+    "id": "de-rhine-waal-university-of-applied-sciences",
+    "name": "Rhine-Waal University of Applied Sciences",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": null,
+    "toefl_ibt": null,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": 75,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester",
+      "Summer semester"
+    ],
+    "source_url": "https://www.hochschule-rhein-waal.de/en/information-engineering-and-computer-science-msc",
+    "notes": "English-taught MSc Information Engineering and Computer Science. English B2. The first uni-assist evaluation fee is shown for qualifications obtained outside Germany. The separate semester fee is EUR 365.10 for winter 2026/27 and summer 2027."
+  },
+  {
+    "id": "de-rwth-aachen-university",
+    "name": "RWTH Aachen University",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 6,
+    "toefl_ibt": 90,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": false,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester",
+      "Summer semester"
+    ],
+    "source_url": "https://www.rwth-aachen.de/global/show_document.asp?id=aaaaaaaaabpixuo&download=1",
+    "notes": "English-taught MSc Data Science. Section 3(9) accepts TOEFL 4.5 on the new scale. Use academic IELTS. The department generally excludes MOI letters and lists exceptions."
+  },
+  {
+    "id": "de-technical-university-of-berlin",
+    "name": "Technical University of Berlin",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 6.5,
+    "toefl_ibt": 86,
+    "duolingo": null,
+    "pte": 65,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Summer semester",
+      "Winter semester"
+    ],
+    "source_url": "https://www.tu.berlin/en/eecs/academics-teaching/study-offer/masters-programs/english-proficiency-fac-iv-masters-programs",
+    "notes": "English-taught MSc Computer Science. Faculty IV requires B2. TOEFL also lists 4.5 on the new scale. Prior English-medium degrees qualify only from listed countries. A semester fee applies."
+  },
+  {
+    "id": "de-technical-university-of-munich",
+    "name": "Technical University of Munich",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 6.5,
+    "toefl_ibt": 88,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": 75,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester",
+      "Summer semester"
+    ],
+    "source_url": "https://www.tum.de/en/studies/application/application-info-portal/admission-requirements/language-certificates",
+    "notes": "English-taught MSc Informatics. Applicants with foreign degrees generally need a uni-assist VPD. The first evaluation fee is shown. Full-time tuition for students from third countries is EUR 6,800 per semester plus the semester fee."
+  },
+  {
+    "id": "de-th-cologne",
+    "name": "TH Cologne",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 6,
+    "toefl_ibt": 80,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": 75,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Summer semester",
+      "Winter semester"
+    ],
+    "source_url": "https://www.th-koeln.de/en/academics/digital-sciences-masters-program--how-to-apply_84162.php",
+    "notes": "English-taught MSc Digital Sciences. Covers Business Information Systems, Software Architecture, and Data and Information Science. Campus varies by specialization. The new TOEFL minimum is 4.0. The first uni-assist evaluation fee applies to non-EU applicants with qualifications from outside the EU/EEA."
+  },
+  {
+    "id": "de-trier-university",
+    "name": "Trier University",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 6.5,
+    "toefl_ibt": 80,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": false,
+    "conditional_admission": null,
+    "app_fee_intl": 70,
+    "app_fee_waiver_note": "Holders of qualifying scholarships, including Fulbright awards, are exempt.",
+    "intakes": [
+      "Winter semester",
+      "Summer semester"
+    ],
+    "source_url": "https://www.uni-trier.de/en/studies/application-admission/application-english-taught-master-programmes/proof-of-english-language-proficiency",
+    "notes": "English-taught MSc Data Science. English C1 is required. An MOI letter alone is insufficient. The evaluation fee for international credentials is charged once across programs. A semester contribution applies."
+  },
+  {
+    "id": "de-tu-dortmund-university",
+    "name": "TU Dortmund University",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": null,
+    "toefl_ibt": null,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester",
+      "Summer semester"
+    ],
+    "source_url": "https://www.tu-dortmund.de/en/students/degree-programs/english-taught-degree-programs/automation-and-robotics-695/",
+    "notes": "English-taught MSc Automation and Robotics. The winter 2026/27 semester contribution is EUR 339.70."
+  },
+  {
+    "id": "de-university-of-bamberg",
+    "name": "University of Bamberg",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 6.5,
+    "toefl_ibt": 90,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": false,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Summer semester",
+      "Winter semester"
+    ],
+    "source_url": "https://www.uni-bamberg.de/en/ma-isosysc/admission/",
+    "notes": "English-taught MSc International Software Systems Science. Language certificates must be no more than two years old. MOI letters are excluded."
+  },
+  {
+    "id": "de-university-of-bayreuth",
+    "name": "University of Bayreuth",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 6.5,
+    "toefl_ibt": 88,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": false,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester",
+      "Summer semester"
+    ],
+    "source_url": "https://www.uni-bayreuth.de/en/master/computer-science",
+    "notes": "English-taught MSc Computer Science. German A1 and a semester fee are required. English proficiency letters are excluded. GRE or GATE is required for degrees from outside the European Higher Education Area."
+  },
+  {
+    "id": "de-university-of-bonn",
+    "name": "University of Bonn",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": null,
+    "toefl_ibt": null,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester",
+      "Summer semester"
+    ],
+    "source_url": "https://www.uni-bonn.de/en/studying/degree-programs/degree-programs-a-z/computer-science-msc",
+    "notes": "English-taught MSc Computer Science. English at CEFR C1 is required. A semester fee applies."
+  },
+  {
+    "id": "de-university-of-bremen",
+    "name": "University of Bremen",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": null,
+    "toefl_ibt": null,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": null,
+    "source_url": "https://www.uni-bremen.de/en/studies/orientation-application/offered-study-program/international-degree-programs",
+    "notes": "English-taught MA International Relations, Global Politics and Social Theory. English at CEFR C1 is required. A semester fee applies."
+  },
+  {
+    "id": "de-university-of-freiburg",
+    "name": "University of Freiburg",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 7,
+    "toefl_ibt": 95,
+    "duolingo": null,
+    "pte": 76,
+    "moi_accepted": false,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester",
+      "Summer semester"
+    ],
+    "source_url": "https://www.tf.uni-freiburg.de/en/study-programs/computer-science/m-sc-computer-science",
+    "notes": "English-taught MSc Computer Science. TOEFL also accepts 5.0 on the new scale. An MOI letter alone is insufficient. Non-EU tuition is EUR 1,500 per semester plus EUR 190 in other charges."
+  },
+  {
+    "id": "de-university-of-gottingen",
+    "name": "University of Gottingen",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 5.5,
+    "toefl_ibt": 80,
+    "duolingo": null,
+    "pte": 59,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester"
+    ],
+    "source_url": "https://www.uni-goettingen.de/en/423219.html",
+    "notes": "English-taught MSc Applied Statistics. Entry is in October. A degree taught entirely in English can qualify. Test results must be no older than three years. TOEFL also accepts 4.0 on the new scale."
+  },
+  {
+    "id": "de-university-of-konstanz",
+    "name": "University of Konstanz",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 6.5,
+    "toefl_ibt": 92,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester"
+    ],
+    "source_url": "https://www.uni-konstanz.de/en/study/before-you-study/study-programmes/detail/economics-msc/",
+    "notes": "English-taught MSc Economics. A bachelor's degree taught entirely in English can meet the language requirement. Standard non-EU tuition is EUR 1,500 per semester plus semester charges."
+  },
+  {
+    "id": "de-university-of-mannheim",
+    "name": "University of Mannheim",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 6,
+    "toefl_ibt": 72,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "September",
+      "February"
+    ],
+    "source_url": "https://www.uni-mannheim.de/en/academics/before-your-studies/applying/the-a-to-z-of-applying/masters-programs-foreign-language-requirements/",
+    "notes": "English-taught Mannheim Master in Data Science. A first degree with at least 50% English instruction and examination can qualify. Non-EU tuition is EUR 1,500 per semester plus the semester fee."
+  },
+  {
+    "id": "de-university-of-marburg",
+    "name": "University of Marburg",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": null,
+    "toefl_ibt": null,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": false,
+    "conditional_admission": null,
+    "app_fee_intl": 75,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester",
+      "Summer semester"
+    ],
+    "source_url": "https://www.uni-marburg.de/en/studying/after-your-first-degree/masters-programs/degree-programs/datasciencems",
+    "notes": "English-taught MSc Data Science, English route. Applicants using the English route need a C1 test certificate. Some electives are in German. The first uni-assist evaluation fee is shown."
+  },
+  {
+    "id": "de-university-of-passau",
+    "name": "University of Passau",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 6,
+    "toefl_ibt": 72,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": true,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester",
+      "Summer semester"
+    ],
+    "source_url": "https://www.uni-passau.de/en/apply/requirements-for-study/english",
+    "notes": "English-taught MSc Computer Science, English module route. A wholly English first degree may be officially confirmed. German A1 is required by the end of year one. A semester fee applies. For uni-assist applications the first evaluation costs EUR 75."
+  },
+  {
+    "id": "de-university-of-potsdam",
+    "name": "University of Potsdam",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": null,
+    "toefl_ibt": null,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Summer semester",
+      "Winter semester"
+    ],
+    "source_url": "https://www.uni-potsdam.de/en/studium/what-to-study/master/computer-science",
+    "notes": "English-taught MSc Computer Science. English at CEFR C1 is required. Semester fees and charges apply."
+  },
+  {
+    "id": "de-university-of-stuttgart",
+    "name": "University of Stuttgart",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 6.5,
+    "toefl_ibt": 88,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester"
+    ],
+    "source_url": "https://www.waste.uni-stuttgart.de/about-us/application-requirements/",
+    "notes": "English-taught MSc Air Quality Control, Solid Waste and Waste Water Process Engineering. WASTE requires German A2 or the September intensive course. Standard non-EU tuition is EUR 1,500 per semester plus semester charges."
+  }
+]

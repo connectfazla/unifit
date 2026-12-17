@@ -1,0 +1,80 @@
+---
+import Layout from '../components/Layout.astro';
+import { countries } from '../lib/data';
+---
+
+<Layout title="About the data">
+  <article class="wrap content prose">
+    <h1>About Unifit</h1>
+    <p class="lede">
+      Unifit is a free, open-source university finder for international students, built with applicants
+      from Bangladesh and South Asia in mind.
+    </p>
+    {countries.some((c) => c.sample || c.guideSample) && (
+      <p class="notice">
+        This preview includes fictional sample data. Sample University entries and sample guides are for
+        testing only.
+      </p>
+    )}
+    <h2>Where the data comes from</h2>
+    <p>
+      English requirements come from university admissions pages. We use official university sources for
+      fees and institutional details. US records may also use{' '}
+      <a href="https://nces.ed.gov/ipeds/datacenter/DataFiles.aspx">IPEDS</a> or the{' '}
+      <a href="https://collegescorecard.ed.gov/data/">College Scorecard</a>. US out-of-state tuition is
+      an estimate for international undergraduates.
+    </p>
+    <p>
+      Each degree lists the sources and dates used to check it. A university appears only when we have a
+      requirements record for at least one degree. Coverage varies by country.
+    </p>
+    <p>
+      Each <a href="/#countries">country guide</a> lists its visa, work and currency sources. Check
+      current rules with the government before making plans.
+    </p>
+    <p>
+      Destination order uses 2023 student mobility from Bangladesh, adapted from the
+      <a href="https://download.uis.unesco.org/bdds/202611/OPRI.zip">
+        UNESCO Institute for Statistics (UIS)
+      </a>
+      , extracted on 17 December 2026 under
+      <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.
+    </p>
+    <h2>How matching works</h2>
+    <p>
+      Choose your test and enter your overall score. We show degrees whose published minimum is at or
+      below your score. A program may have higher minimums, individual section requirements or
+      restrictions on accepted tests. TOEFL iBT filters use the 0–120 scale. Check each degree’s notes
+      for published 1–6 scores for tests taken from January 2026.
+    </p>
+    <p>
+      The budget filter compares annual tuition in US dollars using the dated rate in the country guide.
+      Local amounts are shown alongside estimates. Living costs and other expenses are separate.
+    </p>
+    <p>
+      An international application fee takes priority over the general fee. Only an explicit zero
+      qualifies for the <a href="/no-application-fee/">no application fee list</a>. A waiver may depend
+      on your circumstances.
+    </p>
+    <p>
+      “Not verified yet” means we lack a confirmed value. A filter that needs that value excludes the
+      degree. An MOI letter documents that you studied in English. Eligibility for a test exemption
+      depends on the university.
+    </p>
+    <h2 id="corrections">Suggest a correction</h2>
+    <p>
+      <a href="https://github.com/connectfazla/unifit/issues/new?template=data-correction.yml">
+        Open a correction issue
+      </a>{' '}
+      or submit a pull request in the{' '}
+      <a href="https://github.com/connectfazla/unifit">Unifit repository</a>. Include the university or
+      guide URL, degree, current value, proposed change, official source link and date checked. Leave out
+      personal documents and application numbers.
+    </p>
+    <p>
+      For a data change, edit the country file under <code>data/requirements/</code> or{' '}
+      <code>data/universities/</code>, or the guide in <code>data/destinations.json</code>. Keep the
+      university ID unchanged.
+    </p>
+  </article>
+</Layout>

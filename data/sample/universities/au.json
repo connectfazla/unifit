@@ -1,0 +1,26 @@
+[
+  {
+    "id": "au-sample-d",
+    "cc": "au",
+    "slug": "sample-university-d",
+    "name": "Sample University D",
+    "city": "Melbourne",
+    "region": "Victoria",
+    "website": "https://example.org/au",
+    "control": "private_nonprofit",
+    "degrees": [
+      "bachelor",
+      "master"
+    ],
+    "tuition_intl_ug": 38500,
+    "tuition_intl_grad": 40500,
+    "app_fee_ug": 100,
+    "app_fee_grad": null,
+    "acceptance_rate": null,
+    "enrollment_total": null,
+    "intl_students": null,
+    "scholarships_url": null,
+    "source": "https://example.org/au/directory",
+    "checked": "2026-12-17"
+  }
+]

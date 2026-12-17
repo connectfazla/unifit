@@ -1,0 +1,26 @@
+[
+  {
+    "id": "jp-sample-g",
+    "cc": "jp",
+    "slug": "sample-university-g",
+    "name": "Sample University G",
+    "city": "Kyoto",
+    "region": null,
+    "website": "https://example.org/jp",
+    "control": "private_nonprofit",
+    "degrees": [
+      "bachelor",
+      "master"
+    ],
+    "tuition_intl_ug": 540000,
+    "tuition_intl_grad": 542000,
+    "app_fee_ug": 17000,
+    "app_fee_grad": null,
+    "acceptance_rate": null,
+    "enrollment_total": null,
+    "intl_students": null,
+    "scholarships_url": null,
+    "source": "https://example.org/jp/directory",
+    "checked": "2026-12-17"
+  }
+]

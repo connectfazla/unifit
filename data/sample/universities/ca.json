@@ -1,0 +1,26 @@
+[
+  {
+    "id": "ca-sample-c",
+    "cc": "ca",
+    "slug": "sample-university-c",
+    "name": "Sample University C",
+    "city": "Halifax",
+    "region": "Nova Scotia",
+    "website": "https://example.org/ca",
+    "control": "public",
+    "degrees": [
+      "bachelor",
+      "master"
+    ],
+    "tuition_intl_ug": 26300,
+    "tuition_intl_grad": null,
+    "app_fee_ug": 115,
+    "app_fee_grad": null,
+    "acceptance_rate": null,
+    "enrollment_total": null,
+    "intl_students": null,
+    "scholarships_url": null,
+    "source": "https://example.org/ca/directory",
+    "checked": "2026-12-17"
+  }
+]

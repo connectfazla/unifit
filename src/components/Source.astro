@@ -1,0 +1,24 @@
+---
+import { date, unknown, url } from '../lib/data';
+import Icon from './Icon.astro';
+interface Props {
+  href?: string | null;
+  checked: string;
+  label?: string;
+}
+const { href, checked, label = 'Source' } = Astro.props;
+---
+
+<span class="citation">
+  {(url(href) || href?.startsWith('/country/')) && checked ? (
+    <>
+      <a href={href!}>
+        {label}
+        <Icon name="external" size={13} />
+      </a>{' '}
+      · Checked <time datetime={checked}>{date(checked)}</time>
+    </>
+  ) : (
+    unknown
+  )}
+</span>

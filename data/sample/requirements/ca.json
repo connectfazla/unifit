@@ -1,0 +1,38 @@
+[
+  {
+    "id": "ca-sample-c",
+    "name": "Sample University C",
+    "level": "bachelor",
+    "ielts": 7,
+    "toefl_ibt": 85,
+    "duolingo": 115,
+    "pte": 55,
+    "moi_accepted": false,
+    "conditional_admission": true,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "September"
+    ],
+    "source_url": "https://example.org/ca/bachelor",
+    "checked": "2026-12-17",
+    "notes": null
+  },
+  {
+    "id": "ca-sample-c",
+    "name": "Sample University C",
+    "level": "master",
+    "ielts": 7.5,
+    "toefl_ibt": 90,
+    "duolingo": 115,
+    "pte": 60,
+    "moi_accepted": false,
+    "conditional_admission": null,
+    "app_fee_intl": 115,
+    "app_fee_waiver_note": null,
+    "intakes": null,
+    "source_url": "https://example.org/ca/master",
+    "checked": "2026-12-17",
+    "notes": null
+  }
+]

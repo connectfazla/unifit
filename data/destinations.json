@@ -1,0 +1,277 @@
+[
+  {
+    "cc": "gb",
+    "name": "United Kingdom",
+    "flag": "🇬🇧",
+    "currency": "GBP",
+    "usd_rate": 1.2760310331,
+    "usd_rate_date": "2026-12-16",
+    "popularity_rank_bd": 1,
+    "popularity_source": "https://download.uis.unesco.org/bdds/202611/OPRI.zip",
+    "typical_tuition_intl_usd": {
+      "bachelor": null,
+      "master": null
+    },
+    "student_visa": "Student visa",
+    "visa_url": "https://www.gov.uk/student-visa",
+    "post_study_work": "For eligible bachelor’s and master’s graduates, the Graduate visa lasts two years if applied for by 31 December 2026 or 18 months from 1 January 2027.",
+    "post_study_work_url": "https://www.gov.uk/graduate-visa",
+    "work_while_studying": "Full-time degree students sponsored by a compliant higher education provider can normally work up to 20 hours a week in term time and full time during vacations.",
+    "intakes": [
+      "September",
+      "January",
+      "May (selected courses)"
+    ],
+    "proof_of_funds_note": "Normally show outstanding course fees for one academic year and up to nine months of living costs. Funds usually need to be held for 28 consecutive days ending within 31 days of the application.",
+    "sources": [
+      "https://download.uis.unesco.org/bdds/202611/OPRI.zip",
+      "https://api.frankfurter.dev/v1/2026-12-16?base=USD&symbols=GBP,CAD,AUD,MYR,EUR,JPY,KRW",
+      "https://www.gov.uk/student-visa",
+      "https://www.gov.uk/graduate-visa",
+      "https://www.gov.uk/student-visa/money",
+      "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-student",
+      "https://www.uel.ac.uk/undergraduate/courses/bsc-hons-computer-science",
+      "https://www.uel.ac.uk/postgraduate/courses/msc-computer-science"
+    ],
+    "checked": "2026-12-17"
+  },
+  {
+    "cc": "us",
+    "name": "United States",
+    "flag": "🇺🇸",
+    "currency": "USD",
+    "usd_rate": 1.0,
+    "usd_rate_date": "2026-12-16",
+    "popularity_rank_bd": 2,
+    "popularity_source": "https://download.uis.unesco.org/bdds/202611/OPRI.zip",
+    "typical_tuition_intl_usd": {
+      "bachelor": null,
+      "master": null
+    },
+    "student_visa": "F-1 student visa",
+    "visa_url": "https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors/students-and-employment",
+    "post_study_work": "Eligible F-1 students may receive up to 12 months of Optional Practical Training in their field, reduced by any pre-completion OPT used.",
+    "post_study_work_url": "https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors/optional-practical-training-opt-for-f-1-students",
+    "work_while_studying": "F-1 students may generally work on campus for up to 20 hours a week while classes are in session and full time during official breaks.",
+    "intakes": [
+      "Fall (August/September)",
+      "Spring (January)"
+    ],
+    "proof_of_funds_note": "Provide evidence that you can cover tuition, living expenses, books and travel before the school issues Form I-20.",
+    "sources": [
+      "https://download.uis.unesco.org/bdds/202611/OPRI.zip",
+      "https://api.frankfurter.dev/v1/2026-12-16?base=USD&symbols=GBP,CAD,AUD,MYR,EUR,JPY,KRW",
+      "https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors/students-and-employment",
+      "https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors/optional-practical-training-opt-for-f-1-students",
+      "https://www.ice.gov/sevis/employment",
+      "https://studyinthestates.dhs.gov/students/prepare/financial-ability",
+      "https://www.bu.edu/reg/calendars/",
+      "https://www.registrar.illinois.edu/fall-2026-academic-calendar/"
+    ],
+    "checked": "2026-12-17"
+  },
+  {
+    "cc": "au",
+    "name": "Australia",
+    "flag": "🇦🇺",
+    "currency": "AUD",
+    "usd_rate": 0.6400819305,
+    "usd_rate_date": "2026-12-16",
+    "popularity_rank_bd": 3,
+    "popularity_source": "https://download.uis.unesco.org/bdds/202611/OPRI.zip",
+    "typical_tuition_intl_usd": {
+      "bachelor": null,
+      "master": null
+    },
+    "student_visa": "Student visa (subclass 500)",
+    "visa_url": "https://www.studyaustralia.gov.au/en/plan-your-move/your-guide-to-visas/student-visa-subclass-500",
+    "post_study_work": "Eligible degree graduates can apply to stay and work temporarily under the Post-Higher Education Work stream of the Temporary Graduate visa (subclass 485).",
+    "post_study_work_url": "https://www.studyaustralia.gov.au/en/plan-your-move/your-guide-to-visas/temporary-graduate-visa-subclass-485",
+    "work_while_studying": "Most students can work up to 48 hours per fortnight while their course is in session, with no cap for research master’s and doctoral students after the course starts.",
+    "intakes": [
+      "Semester 1 (February/March)",
+      "Semester 2 (July)"
+    ],
+    "proof_of_funds_note": "You may need to show funds for travel, course fees and living expenses.",
+    "sources": [
+      "https://download.uis.unesco.org/bdds/202611/OPRI.zip",
+      "https://api.frankfurter.dev/v1/2026-12-16?base=USD&symbols=GBP,CAD,AUD,MYR,EUR,JPY,KRW",
+      "https://www.studyaustralia.gov.au/en/plan-your-move/your-guide-to-visas/student-visa-subclass-500",
+      "https://www.studyaustralia.gov.au/en/plan-your-move/your-guide-to-visas/temporary-graduate-visa-subclass-485",
+      "https://www.studyaustralia.gov.au/en/plan-your-move/visa-application-process",
+      "https://study.uq.edu.au/study-options/programs/bachelor-science-2461",
+      "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-computer-science/",
+      "https://www.flinders.edu.au/study/courses/bachelor-computer-science"
+    ],
+    "checked": "2026-12-17"
+  },
+  {
+    "cc": "ca",
+    "name": "Canada",
+    "flag": "🇨🇦",
+    "currency": "CAD",
+    "usd_rate": 0.6923289947,
+    "usd_rate_date": "2026-12-16",
+    "popularity_rank_bd": 4,
+    "popularity_source": "https://download.uis.unesco.org/bdds/202611/OPRI.zip",
+    "typical_tuition_intl_usd": {
+      "bachelor": null,
+      "master": null
+    },
+    "student_visa": "Study permit",
+    "visa_url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit.html",
+    "post_study_work": "Graduates of eligible programs at designated learning institutions may qualify for a post-graduation work permit (PGWP).",
+    "post_study_work_url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation.html",
+    "work_while_studying": "Eligible students can work off campus up to 24 hours a week during regular terms and full time during scheduled breaks.",
+    "intakes": [
+      "Fall (September)",
+      "Winter (January)",
+      "Summer (May)"
+    ],
+    "proof_of_funds_note": "Show funds for first-year tuition, living costs and transportation without working in Canada. For longer programs, explain how you will pay for the rest.",
+    "sources": [
+      "https://download.uis.unesco.org/bdds/202611/OPRI.zip",
+      "https://api.frankfurter.dev/v1/2026-12-16?base=USD&symbols=GBP,CAD,AUD,MYR,EUR,JPY,KRW",
+      "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit.html",
+      "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation.html",
+      "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/work-off-campus.html",
+      "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/financial-support.html",
+      "https://www.tru.ca/truworld/future-students/fees.html",
+      "https://www.trentu.ca/futurestudents/admissions/admission-requirements/international-students/english-proficiency"
+    ],
+    "checked": "2026-12-17"
+  },
+  {
+    "cc": "de",
+    "name": "Germany",
+    "flag": "🇩🇪",
+    "currency": "EUR",
+    "usd_rate": 1.0704002226,
+    "usd_rate_date": "2026-12-16",
+    "popularity_rank_bd": 5,
+    "popularity_source": "https://download.uis.unesco.org/bdds/202611/OPRI.zip",
+    "typical_tuition_intl_usd": {
+      "bachelor": null,
+      "master": null
+    },
+    "student_visa": "Residence permit for studies (Section 16b)",
+    "visa_url": "https://www.gesetze-im-internet.de/englisch_aufenthg/englisch_aufenthg.html",
+    "post_study_work": "Graduates can apply to stay for up to 18 months to find qualified employment and may work during the search.",
+    "post_study_work_url": "https://www.bamf.de/EN/Themen/MigrationAufenthalt/ZuwandererDrittstaaten/Bildung/Studium/studium-node.html",
+    "work_while_studying": "The annual allowance is 140 working days under Section 16b, with special rules for counting part-time work and exempt student jobs.",
+    "intakes": [
+      "Winter semester (September/October)",
+      "Summer semester (March/April)"
+    ],
+    "proof_of_funds_note": "You must be able to support yourself during your studies.",
+    "sources": [
+      "https://download.uis.unesco.org/bdds/202611/OPRI.zip",
+      "https://api.frankfurter.dev/v1/2026-12-16?base=USD&symbols=GBP,CAD,AUD,MYR,EUR,JPY,KRW",
+      "https://www.gesetze-im-internet.de/englisch_aufenthg/englisch_aufenthg.html",
+      "https://www.bamf.de/EN/Themen/MigrationAufenthalt/ZuwandererDrittstaaten/Bildung/Studium/studium-node.html",
+      "https://www.daad.de/en/studying-in-germany/requirements/application-process/"
+    ],
+    "checked": "2026-12-17"
+  },
+  {
+    "cc": "my",
+    "name": "Malaysia",
+    "flag": "🇲🇾",
+    "currency": "MYR",
+    "usd_rate": 0.2391772303,
+    "usd_rate_date": "2026-12-16",
+    "popularity_rank_bd": 6,
+    "popularity_source": "https://download.uis.unesco.org/bdds/202611/OPRI.zip",
+    "typical_tuition_intl_usd": {
+      "bachelor": null,
+      "master": null
+    },
+    "student_visa": "Student Pass",
+    "visa_url": "https://www.imi.gov.my/index.php/en/main-services/pass/student-pass/",
+    "post_study_work": "The 12-month Graduate Pass allows eligible graduates to work part time in permitted sectors, but Bangladesh is absent from the current list of eligible nationalities.",
+    "post_study_work_url": "https://visa.educationmalaysia.gov.my/graduate-pass",
+    "work_while_studying": "Eligible university students need immigration approval for part-time work, limited to 20 hours a week at approved locations.",
+    "intakes": [
+      "February or March",
+      "July",
+      "September or October"
+    ],
+    "proof_of_funds_note": null,
+    "sources": [
+      "https://download.uis.unesco.org/bdds/202611/OPRI.zip",
+      "https://api.frankfurter.dev/v1/2026-12-16?base=USD&symbols=GBP,CAD,AUD,MYR,EUR,JPY,KRW",
+      "https://www.imi.gov.my/index.php/en/main-services/pass/student-pass/",
+      "https://visa.educationmalaysia.gov.my/graduate-pass",
+      "https://www.monash.edu.my/study/undergraduate/information-technology/bachelor-computer-science",
+      "https://www.apu.edu.my/intake-calendar"
+    ],
+    "checked": "2026-12-17"
+  },
+  {
+    "cc": "jp",
+    "name": "Japan",
+    "flag": "🇯🇵",
+    "currency": "JPY",
+    "usd_rate": 0.0061724585,
+    "usd_rate_date": "2026-12-16",
+    "popularity_rank_bd": 7,
+    "popularity_source": "https://download.uis.unesco.org/bdds/202611/OPRI.zip",
+    "typical_tuition_intl_usd": {
+      "bachelor": null,
+      "master": null
+    },
+    "student_visa": "Student visa",
+    "visa_url": "https://www.studyinjapan.go.jp/en/planning/immigration-procedures/",
+    "post_study_work": "Eligible graduates can change to Designated Activities status to continue job hunting for six months, usually renewable once for another six months.",
+    "post_study_work_url": "https://www.studyinjapan.go.jp/en/work-in-japan/employment/",
+    "work_while_studying": "With permission, students can work up to 28 hours a week or eight hours a day during long school holidays.",
+    "intakes": [
+      "Spring (April)",
+      "Autumn (selected schools)"
+    ],
+    "proof_of_funds_note": "The student or financial sponsor may need to provide a savings balance certificate or other evidence of financial support.",
+    "sources": [
+      "https://download.uis.unesco.org/bdds/202611/OPRI.zip",
+      "https://api.frankfurter.dev/v1/2026-12-16?base=USD&symbols=GBP,CAD,AUD,MYR,EUR,JPY,KRW",
+      "https://www.studyinjapan.go.jp/en/planning/immigration-procedures/",
+      "https://www.studyinjapan.go.jp/en/work-in-japan/employment/",
+      "https://www.studyinjapan.go.jp/en/job/parttime-works/",
+      "https://www.studyinjapan.go.jp/en/planning/educational-system/"
+    ],
+    "checked": "2026-12-17"
+  },
+  {
+    "cc": "kr",
+    "name": "South Korea",
+    "flag": "🇰🇷",
+    "currency": "KRW",
+    "usd_rate": 0.0007399186,
+    "usd_rate_date": "2026-12-16",
+    "popularity_rank_bd": 8,
+    "popularity_source": "https://download.uis.unesco.org/bdds/202611/OPRI.zip",
+    "typical_tuition_intl_usd": {
+      "bachelor": null,
+      "master": null
+    },
+    "student_visa": "Study visa (D-2)",
+    "visa_url": "https://www.studyinkorea.go.kr/en/plan/visaAndStay.do",
+    "post_study_work": "Eligible graduates can apply to change to D-10 status to seek professional employment.",
+    "post_study_work_url": "https://www.studyinkorea.go.kr/en/work/aboutForeignerEmploymentSystem.do",
+    "work_while_studying": "Part-time work requires permission, with weekday limits of 10 to 30 hours per week for bachelor’s students and 15 to 35 for graduate students depending on language proficiency and other criteria.",
+    "intakes": [
+      "Spring (March)",
+      "Fall (late August at Sungkyunkwan University)"
+    ],
+    "proof_of_funds_note": "D-2 applicants must provide proof of financial ability.",
+    "sources": [
+      "https://download.uis.unesco.org/bdds/202611/OPRI.zip",
+      "https://api.frankfurter.dev/v1/2026-12-16?base=USD&symbols=GBP,CAD,AUD,MYR,EUR,JPY,KRW",
+      "https://www.studyinkorea.go.kr/en/plan/visaAndStay.do",
+      "https://www.studyinkorea.go.kr/en/work/aboutForeignerEmploymentSystem.do",
+      "https://www.studyinkorea.go.kr/en/life/residenceAndStayInfo.do",
+      "https://www.skku.edu/eng/edu/bachelor/ca_de_schedule.do?mode=view&articleNo=141290",
+      "https://www.skku.edu/eng/edu/bachelor/ca_de_schedule.do?mode=view&articleNo=141244"
+    ],
+    "checked": "2026-12-17"
+  }
+]

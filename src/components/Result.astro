@@ -1,0 +1,45 @@
+---
+import { unknown, type School, type Program } from '../lib/data';
+import { searchRow } from '../lib/search';
+import Source from './Source.astro';
+import Icon from './Icon.astro';
+import Flag from './Flag.astro';
+
+// With no props this is the inert template for the search island.
+type Props = { u: School; r: Program } | { u?: never; r?: never };
+const { u, r } = Astro.props;
+const row = u && r ? searchRow(u, r) : undefined;
+---
+
+<article class="result">
+  <div class="location">
+    {row && <Flag cc={row.cc} />}
+    <span class="city">{row?.location}</span>
+    <span class="level">{row?.label}</span>
+  </div>
+  <h3>
+    <a href={row?.href}>
+      <span>{row?.name}</span>
+      <Icon name="arrow" />
+    </a>
+  </h3>
+  <dl class="stats">
+    <div>
+      <dt class="test">IELTS minimum</dt>
+      <dd class="minimum">{row?.ielts ?? unknown}</dd>
+    </div>
+    <div>
+      <dt>Tuition / year</dt>
+      <dd class="tuition">{row?.tuition}</dd>
+    </div>
+    <div>
+      <dt>Application fee</dt>
+      <dd class="fee">{row?.fee}</dd>
+    </div>
+  </dl>
+  <div class="sources">
+    {row?.sources.map((source) => (
+      <Source {...source} />
+    ))}
+  </div>
+</article>

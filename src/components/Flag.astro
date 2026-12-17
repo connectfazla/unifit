@@ -1,0 +1,18 @@
+---
+interface Props {
+  cc: string;
+}
+const flags = import.meta.glob('/node_modules/flag-icons/flags/4x3/{us,gb,ca,au,my,de,jp,kr}.svg', {
+  eager: true,
+  query: '?url',
+  import: 'default',
+}) as Record<string, string>;
+---
+
+<img
+  class="flag"
+  width="28"
+  height="21"
+  alt=""
+  src={flags['/node_modules/flag-icons/flags/4x3/' + Astro.props.cc + '.svg']}
+/>

@@ -1,0 +1,249 @@
+---
+import Layout from '../components/Layout.astro';
+import Fields from '../components/Fields.astro';
+import Result from '../components/Result.astro';
+import Icon from '../components/Icon.astro';
+import { countries, universities } from '../lib/data';
+import Flag from '../components/Flag.astro';
+---
+
+<Layout title="Find universities" sample={countries.every((c) => c.sample)}>
+  <div class="wrap content">
+    <h1>Find universities</h1>
+    <p class="lede">
+      Compare minimum scores and annual tuition by degree. Individual programs may ask for more.
+    </p>
+    {countries.some((c) => c.sample) && !countries.every((c) => c.sample) && (
+      <p class="notice">Sample University entries are fictional test data.</p>
+    )}
+    <div class="search-grid" id="finder">
+      <button class="toggle" type="button" aria-expanded="false" aria-controls="filters">
+        <Icon name="filter" />
+        <span>Filters</span>
+        <Icon name="down" />
+      </button>
+      <form id="filters" action="/search/" aria-label="University filters" role="search" class="filters">
+        <h2>
+          <Icon name="filter" />
+          Filters <a href="/search/">Clear all</a>
+        </h2>
+        <div class="field wide">
+          <label for="country">Country</label>
+          <select id="country" name="country">
+            <option value="">All countries</option>
+            {countries.map((c) => (
+              <option value={c.cc}>{c.name}</option>
+            ))}
+          </select>
+        </div>
+        <Fields />
+        <p class="wide validation" role="alert" id="validation" hidden></p>
+        <div class="options">
+          <div>
+            <input type="checkbox" name="free" id="free" value="1" />
+            <label for="free">No application fee</label>
+          </div>
+          <div>
+            <input type="checkbox" name="moi" id="moi" value="1" aria-describedby="hint" />
+            <label for="moi">MOI accepted</label>
+          </div>
+          <p id="hint">An English medium of instruction letter can replace a test.</p>
+        </div>
+        <button class="button" type="submit">
+          <Icon name="search" />
+          Show results
+        </button>
+      </form>
+      <section class="results" id="results" tabindex="-1">
+        <h2>
+          <span id="count" role="status" aria-live="polite">
+            {universities.length} universities
+          </span>
+        </h2>
+        <noscript>
+          <p>Enable JavaScript to filter by degree, score or budget.</p>
+          <ul>
+            {universities.map((u) => (
+              <li>
+                <a href={u.href}>{u.name}</a>
+              </li>
+            ))}
+          </ul>
+        </noscript>
+        <p id="failure" role="alert" hidden>
+          Couldn’t load the university list. <button type="button">Try again</button>
+        </p>
+        <div class="empty" hidden>
+          <h3>No matching degrees</h3>
+          <p>Try fewer filters. We exclude unverified values when you filter on them.</p>
+          <a href="/search/">Clear all filters</a>
+        </div>
+        <div id="matches"></div>
+        <button id="more" type="button" class="button" hidden>
+          Show more results
+        </button>
+        <template id="card">
+          <Result />
+        </template>
+        <template id="citation">
+          <span class="citation">
+            <a>
+              <span></span>
+              <Icon name="external" size={13} />
+            </a>{' '}
+            · Checked <time></time>
+          </span>
+        </template>
+        {countries.map((c) => (
+          <template id={'flag-' + c.cc}>
+            <Flag cc={c.cc} />
+          </template>
+        ))}
+      </section>
+    </div>
+  </div>
+</Layout>
+<script>
+  import type { Test } from '../lib/data';
+  import type { SearchRow } from '../lib/search';
+  const form = document.querySelector<HTMLFormElement>('.filters')!;
+  const toggle = document.querySelector<HTMLButtonElement>('.toggle')!;
+  function showFilters(open: boolean) {
+    toggle.setAttribute('aria-expanded', String(open));
+  }
+  toggle.addEventListener('click', () => showFilters(toggle.getAttribute('aria-expanded') !== 'true'));
+  const results = document.querySelector<HTMLElement>('#results')!;
+  const test = document.querySelector<HTMLSelectElement>('#test')!;
+  const score = document.querySelector<HTMLInputElement>('#score')!;
+  const budget = document.querySelector<HTMLInputElement>('#budget')!;
+  const validation = document.querySelector<HTMLElement>('#validation')!;
+  const limits = { ielts: 9, toefl_ibt: 120, duolingo: 160, pte: 90 };
+  const list = document.querySelector<HTMLElement>('#matches')!;
+  const more = document.querySelector<HTMLButtonElement>('#more')!;
+  const count = document.querySelector<HTMLElement>('#count')!;
+  const failure = document.querySelector<HTMLElement>('#failure')!;
+  let rows: SearchRow[] | undefined;
+  let matches: SearchRow[] = [];
+  function clone(id: string) {
+    const template = document.getElementById(id) as HTMLTemplateElement;
+    return template.content.firstElementChild!.cloneNode(true) as HTMLElement;
+  }
+  function card(row: SearchRow) {
+    const node = clone('card');
+    const key = test.value as Test;
+    node.querySelector('.location')!.prepend(clone('flag-' + row.cc));
+    node.querySelector('.city')!.textContent = row.location;
+    node.querySelector('.level')!.textContent = row.label;
+    node.querySelector('h3 a')!.setAttribute('href', row.href);
+    node.querySelector('h3 span')!.textContent = row.name;
+    node.querySelector('.test')!.textContent = test.selectedOptions[0].text + ' minimum';
+    if (row[key] != null) node.querySelector('.minimum')!.textContent = String(row[key]);
+    node.querySelector('.tuition')!.textContent = row.tuition;
+    node.querySelector('.fee')!.textContent = row.fee;
+    for (const source of row.sources) {
+      if (!source.href) continue;
+      const citation = clone('citation');
+      citation.querySelector('a')!.href = source.href;
+      citation.querySelector('span')!.textContent = source.label;
+      citation.querySelector('time')!.dateTime = source.checked;
+      citation.querySelector('time')!.textContent = source.displayDate;
+      node.querySelector('.sources')!.append(citation);
+    }
+    return node;
+  }
+  const batchSize = 20;
+  function showBatch() {
+    const start = list.childElementCount;
+    const batch = matches.slice(start, start + batchSize).map(card);
+    list.append(...batch);
+    more.hidden = list.childElementCount >= matches.length;
+    if (start) batch[0]?.querySelector('a')?.focus({ preventScroll: true });
+  }
+  more.addEventListener('click', showBatch);
+  async function load() {
+    failure.hidden = true;
+    count.textContent = 'Loading degrees…';
+    try {
+      const response = await fetch('/search.json', { signal: AbortSignal.timeout(20000) });
+      if (!response.ok) throw new Error(String(response.status));
+      rows = await response.json();
+    } catch {
+      count.textContent = 'Results unavailable';
+      failure.hidden = false;
+      return;
+    }
+    apply();
+  }
+  failure.querySelector('button')!.addEventListener('click', load);
+  function apply() {
+    const data = new FormData(form);
+    const key = test.value as Test;
+    const active = [...data.entries()].filter(([k, v]) => v && (k !== 'test' || v !== 'ielts')).length;
+    toggle.querySelector('span')!.textContent = active ? 'Edit filters (' + active + ')' : 'Filters';
+    score.max = String(limits[key]);
+    score.step = key === 'ielts' ? '0.5' : 'any';
+    const invalid = !score.validity.valid || !budget.validity.valid;
+    validation.hidden = !invalid;
+    if (invalid) {
+      showFilters(true);
+      validation.textContent = !score.validity.valid
+        ? 'Score – ' + score.validationMessage
+        : 'Tuition – ' + budget.validationMessage;
+    }
+
+    if (!rows) return;
+    matches = rows.filter(
+      (row) =>
+        !invalid &&
+        (!data.get('country') || data.get('country') === row.cc) &&
+        (!data.get('degree') || data.get('degree') === row.degree) &&
+        (!data.get('score') || (row[key] != null && row[key] <= Number(data.get('score')))) &&
+        (!data.get('budget') || (row.budget != null && row.budget <= Number(data.get('budget')))) &&
+        (!data.has('free') || row.free) &&
+        (!data.has('moi') || row.moi),
+    );
+    list.replaceChildren(...matches.slice(0, batchSize).map(card));
+    more.hidden = matches.length <= batchSize;
+    document.querySelector<HTMLElement>('.empty')!.hidden = invalid || matches.length !== 0;
+    count.textContent = invalid
+      ? 'Check your filters'
+      : matches.length + ' degree option' + (matches.length === 1 ? '' : 's');
+  }
+  function restore() {
+    form.reset();
+    const params = new URLSearchParams(location.search);
+    for (const el of form.querySelectorAll<HTMLInputElement | HTMLSelectElement>('[name]')) {
+      const value = params.get(el.name);
+      if (value === null) continue;
+      if (el instanceof HTMLInputElement && el.type === 'checkbox') el.checked = value === '1';
+      else if (el instanceof HTMLInputElement || [...el.options].some((o) => o.value === value))
+        el.value = value;
+    }
+    apply();
+  }
+  function update() {
+    const params = new URLSearchParams();
+    new FormData(form).forEach((value, name) => {
+      if (value) params.set(name, String(value));
+    });
+    history.replaceState(null, '', location.pathname + '?' + params);
+    apply();
+  }
+  test.addEventListener('change', () => {
+    score.value = '';
+    update();
+  });
+  form.addEventListener('input', update);
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    update();
+    showFilters(false);
+    results.focus({ preventScroll: true });
+    results.scrollIntoView({ block: 'start' });
+  });
+  window.addEventListener('pageshow', (event) => {
+    if (event.persisted) restore();
+  });
+  restore();
+  load();
+</script>

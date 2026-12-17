@@ -1,0 +1,484 @@
+[
+  {
+    "id": "kr-ajou-university",
+    "name": "Ajou University",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 5.5,
+    "toefl_ibt": 71,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": 100000,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Spring",
+      "Fall"
+    ],
+    "source_url": "https://gsis.ajou.ac.kr/gsis/admissions/procedures.do",
+    "notes": "English-taught MA in International Trade. 2027 admission. Two semesters at the January 2026 rate before scholarships. Degree-based exemptions are restricted to the countries listed by GSIS."
+  },
+  {
+    "id": "kr-chung-ang-university",
+    "name": "Chung-Ang University",
+    "checked": "2026-12-17",
+    "level": "bachelor",
+    "ielts": 5.5,
+    "toefl_ibt": 60,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": 150000,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "March"
+    ],
+    "source_url": "https://oias.cau.ac.kr/cauoie/under/recruitment-guidelines.do?mode=download&articleNo=51296&attachNo=63339",
+    "notes": "English-taught Department of Game Convergence. Spring 2027 second round, first-choice fee. TOEFL also accepts 3.5. English-medium schooling exemptions require a qualifying country."
+  },
+  {
+    "id": "kr-dankook-university",
+    "name": "Dankook University",
+    "checked": "2026-12-17",
+    "level": "bachelor",
+    "ielts": 5.5,
+    "toefl_ibt": 71,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": null,
+    "source_url": "https://cms.dankook.ac.kr/web/international/-41",
+    "notes": "English-taught PRIMUS International College English tracks. The published English-track rules cover freshmen and transfers. Confirm the campus for the selected major."
+  },
+  {
+    "id": "kr-dongseo-university",
+    "name": "Dongseo University",
+    "checked": "2026-12-17",
+    "level": "bachelor",
+    "ielts": 5.5,
+    "toefl_ibt": 59,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Spring",
+      "Fall"
+    ],
+    "source_url": "https://uni.dongseo.ac.kr/eng/index.php?pCode=HowtoApply",
+    "notes": "English-taught Undergraduate tracks in Computer Science, Global Business Administration and other English programs. The new TOEFL minimum is 3.5. The costs page quotes USD."
+  },
+  {
+    "id": "kr-ewha-womans-university",
+    "name": "Ewha Womans University",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 6.5,
+    "toefl_ibt": 80,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": true,
+    "conditional_admission": null,
+    "app_fee_intl": 80000,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Spring"
+    ],
+    "source_url": "https://gsis.ewha.ac.kr/cms/etcResourceDown.do?site=%24cms%24OYZwliQ&key=%24cms%24MoBwTglgdg5gBAJgAwIOxwKIHcAWBDOAcWAElg4BBAEwFsIBneiAeynqIFcIqBTOACgywANgxwBKAHQgqAMyA",
+    "notes": "English-taught Graduate School of International Studies, International Studies. Spring 2027. An official letter documenting a degree taught entirely in English is accepted. Tuition covers two semesters at the fall 2026 out-of-quota rate."
+  },
+  {
+    "id": "kr-george-mason-university-korea",
+    "name": "George Mason University Korea",
+    "checked": "2026-12-17",
+    "level": "bachelor",
+    "ielts": 6.5,
+    "toefl_ibt": 80,
+    "duolingo": 110,
+    "pte": 59,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": null,
+    "source_url": "https://www.gmu.edu/international/english-language-requirements",
+    "notes": "English-taught Undergraduate programs outside the College of Engineering and Computing. IELTS requires 6.0 in every section. TOEFL requires 18 per section or 4.5 overall with 4.0 per section on the new scale. Curriculum-specific waivers are available."
+  },
+  {
+    "id": "kr-ghent-university-global-campus",
+    "name": "Ghent University Global Campus",
+    "checked": "2026-12-17",
+    "level": "bachelor",
+    "ielts": 6,
+    "toefl_ibt": null,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "September"
+    ],
+    "source_url": "https://admissions.ghent.ac.kr/user_en/",
+    "notes": "English-taught bachelor's programs in Environmental Technology, Food Technology and Molecular Biotechnology. Regular entry is in September. March is a preparatory semester. TOEFL requires 4.0 on the new scale. Tuition assumes 60 credits at KRW 300,000 each in 2026/27 plus a separate KRW 3,000,000 fixed fee. The credit rate rises to KRW 316,000 in 2027/28."
+  },
+  {
+    "id": "kr-gwangju-institute-of-science-and-technology",
+    "name": "Gwangju Institute of Science and Technology",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 6.5,
+    "toefl_ibt": 80,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": true,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Spring",
+      "Fall"
+    ],
+    "source_url": "https://www.gist.ac.kr/iadm/html/sub02/0201.html",
+    "notes": "English-taught Science and engineering graduate programs. Conditional admission without an initial score may be available when testing is impossible. The matriculation charge is separate from the application fee."
+  },
+  {
+    "id": "kr-handong-global-university",
+    "name": "Handong Global University",
+    "checked": "2026-12-17",
+    "level": "bachelor",
+    "ielts": null,
+    "toefl_ibt": null,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": 100000,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Spring",
+      "Fall"
+    ],
+    "source_url": "https://www.handong.edu/eng/admission/undergraduate/application/freshman/",
+    "notes": "English-taught Undergraduate programs including Global Management and Information Technology. Freshman tuition sums the first two semesters in the fall 2025 table. Scholarship test thresholds are separate."
+  },
+  {
+    "id": "kr-inha-university",
+    "name": "Inha University",
+    "checked": "2026-12-17",
+    "level": "bachelor",
+    "ielts": 5.5,
+    "toefl_ibt": 71,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "March",
+      "September"
+    ],
+    "source_url": "https://sgcs.inha.ac.kr/sgcs/9094/subview.do",
+    "notes": "English-taught International Business and Trade in the College of International Studies. Language documentation exemptions apply to students from countries with English as a first or official language."
+  },
+  {
+    "id": "kr-kdi-school-of-public-policy-and-management",
+    "name": "KDI School of Public Policy and Management",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 6,
+    "toefl_ibt": 72,
+    "duolingo": 100,
+    "pte": null,
+    "moi_accepted": false,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Spring"
+    ],
+    "source_url": "https://www.kdischool.ac.kr/boardDownload.es?bid=ATT&list_no=19840&seq=1",
+    "notes": "English-taught Master of Public Policy. Spring 2027. The new TOEFL minimum is 4.0. MOI certificates are excluded. Separate country-based exemptions apply."
+  },
+  {
+    "id": "kr-korea-advanced-institute-of-science-and-technology",
+    "name": "Korea Advanced Institute of Science and Technology",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 6.5,
+    "toefl_ibt": 83,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": true,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Spring",
+      "Fall"
+    ],
+    "source_url": "https://admission.kaist.ac.kr/intl-graduate/Admission/Eligibility",
+    "notes": "English-taught International graduate programs taught in English. TOEFL requires 4.5 on the new scale. English-medium certification is limited to listed countries where the degree was physically completed. Bangladesh is not on that list."
+  },
+  {
+    "id": "kr-korea-university",
+    "name": "Korea University",
+    "checked": "2026-12-17",
+    "level": "bachelor",
+    "ielts": null,
+    "toefl_ibt": null,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": true,
+    "conditional_admission": null,
+    "app_fee_intl": 150000,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Spring",
+      "Fall"
+    ],
+    "source_url": "https://oia.korea.ac.kr/_attach/file/2026/08/lpZzpFXiuEfpfIZPBrYB.pdf",
+    "notes": "English-taught Bachelor of International Studies. The Division of International Studies offers an all-English curriculum. Direct admission to the English track. The 2027 guide requires English proof. Applicants educated entirely in English at secondary level may document this with a transcript and school letter. Estimated tuition uses two semesters at the 2026 humanities rate."
+  },
+  {
+    "id": "kr-kyung-hee-university",
+    "name": "Kyung Hee University",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": null,
+    "toefl_ibt": null,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": 100000,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Spring"
+    ],
+    "source_url": "https://com.khu.ac.kr/upload/cross/files/000022/(ENG)2027_%EC%A0%84%EA%B8%B0(1%EC%B0%A8)%EA%B5%AD%EC%A0%9C%EB%8C%80%ED%95%99%EC%9B%90_%EC%8B%A0%EC%9E%85%ED%95%99_%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95(%EC%95%88)_v4_1.pdf",
+    "notes": "English-taught Graduate School of Pan-Pacific International Studies MA in International Relations. Spring 2027. Some classes may be bilingual. Test certificates can earn bonus points. Tuition uses two semesters at 2026 rates."
+  },
+  {
+    "id": "kr-pohang-university-of-science-and-technology",
+    "name": "Pohang University of Science and Technology",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 6,
+    "toefl_ibt": 79,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Fall",
+      "Spring"
+    ],
+    "source_url": "https://adm-g.postech.ac.kr/admission-guides/international-gift-2027-28.pdf",
+    "notes": "English-taught Graduate Institute of Ferrous and Eco Materials Technology. Fall 2027 and spring 2028. Tuition is the January 2026 annual estimate. TOEFL also accepts 4.5. Degree-based exemptions apply to specified countries."
+  },
+  {
+    "id": "kr-sejong-university",
+    "name": "Sejong University",
+    "checked": "2026-12-17",
+    "level": "bachelor",
+    "ielts": 5.5,
+    "toefl_ibt": 59,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": false,
+    "conditional_admission": null,
+    "app_fee_intl": 150000,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Spring"
+    ],
+    "source_url": "https://www.sejong.ac.kr/cms/etcResourceDown.do?site=$cms$KYOw5kA&key=$cms$EwBmHYH0GUAcCcCWA7A5jApgWwwZwC4byQCqyAJkavAIbkCuNhkAguVorrogPbKQBxeokqQAZj2IBJZIXjImvBQBsY+epVm5IoYADYAjGADMACgxoAlADpY5MUA",
+    "notes": "English-taught Business Administration English track. Spring 2027. New TOEFL minimum of 3.5. The guide requires test scores from applicants from non-English-speaking countries. Tuition period needs confirmation."
+  },
+  {
+    "id": "kr-seoul-national-university",
+    "name": "Seoul National University",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 6,
+    "toefl_ibt": 80,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": true,
+    "conditional_admission": null,
+    "app_fee_intl": 90000,
+    "app_fee_waiver_note": "The application fee cannot be waived.",
+    "intakes": [
+      "Spring",
+      "Fall"
+    ],
+    "source_url": "https://en.snu.ac.kr/webdata/uploads/eng/file/2026/06/2027Spring_graduate_eng.pdf",
+    "notes": "English-taught International Commerce courses in the Graduate School of International Studies. Choose the classes marked as taught in English. Spring 2027 graduate admission accepts official evidence of an entire bachelor's or master's curriculum in English. TOEFL also accepts 4.0. The guide lists KRW 3,278,000 for the first semester only."
+  },
+  {
+    "id": "kr-seoul-national-university-of-science-and-technology",
+    "name": "Seoul National University of Science and Technology",
+    "checked": "2026-12-17",
+    "level": "bachelor",
+    "ielts": 5.5,
+    "toefl_ibt": 71,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Spring",
+      "Fall"
+    ],
+    "source_url": "https://global.seoultech.ac.kr/apply/undergraduate",
+    "notes": "English-taught MSDE, IT Management, Business Administration and Global IT Convergence tracks. General undergraduate English-track minimums. Departments may require higher scores."
+  },
+  {
+    "id": "kr-sookmyung-women-s-university",
+    "name": "Sookmyung Women's University",
+    "checked": "2026-12-17",
+    "level": "bachelor",
+    "ielts": 5.5,
+    "toefl_ibt": null,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": 150000,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Spring"
+    ],
+    "source_url": "https://www.sookmyung.ac.kr:443/_res/sookmyung//etc/2027%20Spring%20Admission_Undergraduate_EN.pdf",
+    "notes": "English-taught School of Global Service, Global Cooperation and Entrepreneurship. Spring 2027. The guide specifies TOEFL 3.5 on the new scale."
+  },
+  {
+    "id": "kr-sungkyunkwan-university",
+    "name": "Sungkyunkwan University",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": null,
+    "toefl_ibt": null,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "August"
+    ],
+    "source_url": "https://gsb.skku.edu/Full-time_MBA/Admissions",
+    "notes": "English-taught SKK Graduate School of Business Full-Time MBA. Graduates of English-taught programs and native English speakers can qualify for a test exemption. August 2027 entry."
+  },
+  {
+    "id": "kr-suny-korea",
+    "name": "SUNY Korea",
+    "checked": "2026-12-17",
+    "level": "bachelor",
+    "ielts": 6.5,
+    "toefl_ibt": 80,
+    "duolingo": 105,
+    "pte": 53,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Spring",
+      "Fall"
+    ],
+    "source_url": "https://www.sunykorea.ac.kr/adm/html/sub02/02010103.html",
+    "notes": "English-taught Stony Brook University undergraduate programs. TOEFL requires 4.0 on the new scale. These requirements apply to the Stony Brook track."
+  },
+  {
+    "id": "kr-ulsan-national-institute-of-science-and-technology",
+    "name": "Ulsan National Institute of Science and Technology",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": null,
+    "toefl_ibt": null,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": true,
+    "conditional_admission": null,
+    "app_fee_intl": 50000,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Spring"
+    ],
+    "source_url": "https://admg-intl.unist.ac.kr/admg-eng/admission/secondary-electric.do?mode=download&articleNo=285676&attachNo=591666",
+    "notes": "English-taught Engineering and natural science graduate programs. Spring 2027 second round. A university certificate confirming English instruction for a bachelor's or higher degree can replace a test report."
+  },
+  {
+    "id": "kr-university-of-utah-asia-campus",
+    "name": "University of Utah Asia Campus",
+    "checked": "2026-12-17",
+    "level": "bachelor",
+    "ielts": 6.5,
+    "toefl_ibt": 80,
+    "duolingo": 110,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": null,
+    "source_url": "https://admissions.utah.edu/apply/international/english-proficiency/",
+    "notes": "English-taught Asia Campus undergraduate programs. The university also lists UAC-specific alternatives."
+  },
+  {
+    "id": "kr-woosong-university",
+    "name": "Woosong University",
+    "checked": "2026-12-17",
+    "level": "bachelor",
+    "ielts": null,
+    "toefl_ibt": null,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Spring",
+      "Fall"
+    ],
+    "source_url": "https://www.solbridge.ac.kr/story/page/index.jsp?code=solbridge_n070101",
+    "notes": "English-taught SolBridge Bachelor of Business Administration. SolBridge publishes its costs in USD. The KRW fields are unverified."
+  },
+  {
+    "id": "kr-yonsei-university",
+    "name": "Yonsei University",
+    "checked": "2026-12-17",
+    "level": "bachelor",
+    "ielts": null,
+    "toefl_ibt": null,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": true,
+    "conditional_admission": null,
+    "app_fee_intl": 150000,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Spring",
+      "Fall"
+    ],
+    "source_url": "https://uic.yonsei.ac.kr/admission.php?mid=m04_02_02",
+    "notes": "English-taught Underwood International College undergraduate programs. 2026 international track tuition combines the first semester and one regular semester. Miscellaneous student charges are additional. For 2027 entry there is no minimum test score. An MOI certificate can document a full high school curriculum in English except native language and history courses. The fee is for direct applications to UIC."
+  }
+]

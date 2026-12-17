@@ -1,0 +1,38 @@
+[
+  {
+    "id": "gb-99999991",
+    "name": "Sample University B",
+    "level": "bachelor",
+    "ielts": 6.5,
+    "toefl_ibt": 80,
+    "duolingo": 110,
+    "pte": null,
+    "moi_accepted": true,
+    "conditional_admission": true,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "September"
+    ],
+    "source_url": "https://example.org/gb/bachelor",
+    "checked": "2026-12-17",
+    "notes": null
+  },
+  {
+    "id": "gb-99999991",
+    "name": "Sample University B",
+    "level": "master",
+    "ielts": 7,
+    "toefl_ibt": 85,
+    "duolingo": 110,
+    "pte": null,
+    "moi_accepted": true,
+    "conditional_admission": null,
+    "app_fee_intl": 0,
+    "app_fee_waiver_note": null,
+    "intakes": null,
+    "source_url": "https://example.org/gb/master",
+    "checked": "2026-12-17",
+    "notes": null
+  }
+]

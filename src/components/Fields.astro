@@ -1,0 +1,62 @@
+---
+import { levels, tests } from '../lib/data';
+import Icon from './Icon.astro';
+---
+
+<div class="field">
+  <label for="degree">
+    <Icon name="cap" />
+    Degree
+  </label>
+  <select id="degree" name="degree">
+    <option value="">Any degree</option>
+    {Object.entries(levels).map(([v, l]) => (
+      <option value={v}>{l}</option>
+    ))}
+  </select>
+</div>
+<div class="field">
+  <label for="test">
+    <Icon name="test" />
+    English test
+  </label>
+  <select name="test" id="test">
+    {Object.entries(tests).map(([v, l]) => (
+      <option value={v}>{l}</option>
+    ))}
+  </select>
+</div>
+<div class="field">
+  <label for="score">
+    <Icon name="score" />
+    Your score
+  </label>
+  <input
+    type="number"
+    min="0"
+    step="any"
+    inputmode="decimal"
+    name="score"
+    id="score"
+    placeholder="Any score"
+  />
+</div>
+<div class="field">
+  <label for="budget">
+    <Icon name="wallet" />
+    Max tuition / year
+  </label>
+  <div class="amount">
+    <span>USD</span>
+    <input
+      type="number"
+      name="budget"
+      id="budget"
+      aria-label="Max tuition / year in USD"
+      min="0"
+      inputmode="numeric"
+      step="any"
+      placeholder="Any budget"
+    />
+  </div>
+</div>

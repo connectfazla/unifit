@@ -1,0 +1,38 @@
+[
+  {
+    "id": "au-sample-d",
+    "name": "Sample University D",
+    "level": "bachelor",
+    "ielts": 6,
+    "toefl_ibt": 90,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": true,
+    "conditional_admission": true,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "September"
+    ],
+    "source_url": "https://example.org/au/bachelor",
+    "checked": "2026-12-17",
+    "notes": null
+  },
+  {
+    "id": "au-sample-d",
+    "name": "Sample University D",
+    "level": "master",
+    "ielts": 6.5,
+    "toefl_ibt": 95,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": true,
+    "conditional_admission": null,
+    "app_fee_intl": 100,
+    "app_fee_waiver_note": null,
+    "intakes": null,
+    "source_url": "https://example.org/au/master",
+    "checked": "2026-12-17",
+    "notes": null
+  }
+]

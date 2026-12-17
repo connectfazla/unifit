@@ -1,0 +1,91 @@
+---
+import Icon from './Icon.astro';
+import '../styles/site.css';
+import sans from '@fontsource-variable/dm-sans/files/dm-sans-latin-wght-normal.woff2?url';
+import serif from '@fontsource/instrument-serif/files/instrument-serif-latin-400-normal.woff2?url';
+import { countries } from '../lib/data';
+import italic from '@fontsource/instrument-serif/files/instrument-serif-latin-400-italic.woff2?url';
+interface Props {
+  title: string;
+  description?: string;
+  sample?: boolean;
+}
+const {
+  title,
+  description = 'Compare international university English requirements, tuition and application fees by degree and destination.',
+  sample = false,
+} = Astro.props;
+const links = [
+  ['/search/', 'Find universities'],
+  ['/#countries', 'Country guides'],
+  ['/no-application-fee/', 'No application fee'],
+  ['/about/', 'About'],
+];
+const path = Astro.url.pathname;
+const demo =
+  sample || (!path.startsWith('/university/') && countries.some((c) => c.sample || c.guideSample));
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title} | Unifit</title>
+    <meta name="description" content={description} />
+    {demo && <meta name="robots" content="noindex" />}
+    <link rel="icon" href="/mark.svg" type="image/svg+xml" />
+    <link rel="preload" as="font" type="font/woff2" href={sans} crossorigin="anonymous" />
+    <link rel="preload" as="font" type="font/woff2" href={serif} crossorigin="anonymous" />
+    {path === '/' && (
+      <link rel="preload" as="font" type="font/woff2" href={italic} crossorigin="anonymous" />
+    )}
+  </head>
+  <body>
+    <a class="skip" href="#main">
+      Skip to content
+    </a>
+    <header>
+      <div class="wrap nav">
+        <a class="brand" href="/">
+          <img width="36" height="36" src="/mark.svg" alt="" />
+          Unifit
+        </a>
+        <nav aria-label="Main">
+          {links.map(([href, text]) => (
+            <a href={href} aria-current={path === href ? 'page' : undefined}>
+              {text}
+            </a>
+          ))}
+        </nav>
+        <details class="mobile-nav">
+          <summary>
+            Menu <Icon name="menu" />
+          </summary>
+          <nav aria-label="Mobile">
+            {links.map(([href, text]) => (
+              <a href={href}>{text}</a>
+            ))}
+          </nav>
+        </details>
+      </div>
+    </header>
+    <main id="main">
+      {sample && <div class="notice">Sample data for testing. Figures and links are fictional.</div>}
+      <slot />
+    </main>
+    <footer>
+      <div class="wrap bottom">
+        <a href="/" class="brand">
+          <img width="28" height="28" src="/mark.svg" alt="" />
+          Unifit
+        </a>
+        <span>Free and open source</span>
+        <a href="/about/">Data sources</a>
+        <a href="https://github.com/connectfazla/unifit/issues/new?template=data-correction.yml">
+          Suggest a correction
+        </a>
+      </div>
+    </footer>
+  </body>
+</html>

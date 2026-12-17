@@ -1,0 +1,155 @@
+---
+import Layout from '../../../components/Layout.astro';
+import Source from '../../../components/Source.astro';
+import Flag from '../../../components/Flag.astro';
+import Icon from '../../../components/Icon.astro';
+import {
+  date,
+  levels,
+  tests,
+  money,
+  unknown,
+  universities,
+  type School,
+  type Test,
+} from '../../../lib/data';
+export function getStaticPaths() {
+  return universities.map((u) => ({ params: { cc: u.cc, slug: u.slug }, props: { u } }));
+}
+interface Props {
+  u: School;
+}
+const { u } = Astro.props;
+const yesNo = (value: boolean | null) => (value == null ? unknown : value ? 'Yes' : 'No');
+---
+
+<Layout
+  description={
+    u.name +
+    ' international admissions. ' +
+    u.programs
+      .map(
+        (r) =>
+          levels[r.level] +
+          ' IELTS minimum – ' +
+          (r.ielts ?? unknown) +
+          '. Application fee – ' +
+          money(u, r.fee) +
+          '.',
+      )
+      .join(' ')
+  }
+  title={u.name + ' | English requirements and fees'}
+  sample={u.sample}
+>
+  <div class="wrap content">
+    <a class="back" href={'/country/' + u.cc + '/'}>
+      <Flag cc={u.cc} />
+      {u.country}
+    </a>
+    <h1>{u.name}</h1>
+    <p class="lede">{[u.city, u.region].filter(Boolean).join(', ')}</p>
+    <div class="columns">
+      <div>
+        {u.programs.map((r) => (
+          <section id={r.level} class="degree">
+            <h2>{levels[r.level]} requirements</h2>
+            <dl class="stats scores">
+              {Object.entries(tests).map(([key, label]) => (
+                <div>
+                  <dt>{label} minimum</dt>
+                  <dd>{r[key as Test] ?? unknown}</dd>
+                </div>
+              ))}
+            </dl>
+            {r.notes && (
+              <p class="degree-notes">
+                {r.notes
+                  .split(/(https:\/\/[^\s]+[^\s.,;])/g)
+                  .map((part, i) => (i % 2 ? <a href={part}>{part}</a> : part))}
+              </p>
+            )}
+            <dl class="facts">
+              <div>
+                <dt>English medium of instruction letter accepted</dt>
+                <dd>{yesNo(r.moi_accepted)}</dd>
+              </div>
+              <div>
+                <dt>Conditional admission</dt>
+                <dd>{yesNo(r.conditional_admission)}</dd>
+              </div>
+              <div>
+                <dt>Intakes</dt>
+                <dd>{r.intakes?.join(', ') || unknown}</dd>
+              </div>
+            </dl>
+            <Source href={r.source_url} checked={r.checked} label="English requirements" />
+            <h3>International fees</h3>
+            <dl class="facts">
+              <div>
+                <dt>Annual tuition</dt>
+                <dd>
+                  {money(u, r.tuition)}
+                  {r.tuition != null && (
+                    <Source href={u.source} checked={u.checked} label="Tuition source" />
+                  )}
+                </dd>
+              </div>
+              <div>
+                <dt>Application fee</dt>
+                <dd>
+                  {money(u, r.fee)}
+                  {r.fee != null && (
+                    <Source
+                      href={r.app_fee_intl != null ? r.source_url : u.source}
+                      checked={r.app_fee_intl != null ? r.checked : u.checked}
+                      label="Fee source"
+                    />
+                  )}
+                </dd>
+              </div>
+              <div>
+                <dt>Fee waivers</dt>
+                <dd>
+                  {r.app_fee_waiver_note || unknown}
+                  {r.app_fee_waiver_note && <Source href={r.source_url} checked={r.checked} />}
+                </dd>
+              </div>
+            </dl>
+          </section>
+        ))}
+      </div>
+      <aside class="panel">
+        <h2>On this page</h2>
+        {u.programs.map((r) => (
+          <a class="school" href={'#' + r.level}>
+            {levels[r.level]}
+            <Icon name="down" />
+          </a>
+        ))}
+        <p>
+          Check your program’s requirements before applying. Minimum scores alone do not guarantee
+          admission.
+        </p>
+        {u.website && (
+          <a class="button" href={u.website}>
+            University website <Icon name="external" />
+          </a>
+        )}
+        {u.scholarships_url && (
+          <a class="action" href={u.scholarships_url}>
+            Scholarships <Icon name="external" />
+          </a>
+        )}
+        <Source href={u.source} checked={u.checked} label="University data" />
+        {u.currency !== 'USD' && u.rate && (
+          <Source
+            href={u.rateSource}
+            checked={u.rateChecked!}
+            label={u.sample ? 'Sample USD rate' : 'USD rate · ' + date(u.rateDate!)}
+          />
+        )}
+      </aside>
+    </div>
+  </div>
+</Layout>

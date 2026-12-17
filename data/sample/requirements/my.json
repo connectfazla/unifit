@@ -1,0 +1,38 @@
+[
+  {
+    "id": "my-sample-e",
+    "name": "Sample University E",
+    "level": "bachelor",
+    "ielts": 5.5,
+    "toefl_ibt": 75,
+    "duolingo": 125,
+    "pte": 55,
+    "moi_accepted": false,
+    "conditional_admission": true,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "September"
+    ],
+    "source_url": "https://example.org/my/bachelor",
+    "checked": "2026-12-17",
+    "notes": null
+  },
+  {
+    "id": "my-sample-e",
+    "name": "Sample University E",
+    "level": "master",
+    "ielts": 6,
+    "toefl_ibt": 80,
+    "duolingo": 125,
+    "pte": 60,
+    "moi_accepted": false,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": null,
+    "source_url": "https://example.org/my/master",
+    "checked": "2026-12-17",
+    "notes": null
+  }
+]

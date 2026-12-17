@@ -1,0 +1,38 @@
+[
+  {
+    "id": "jp-sample-g",
+    "name": "Sample University G",
+    "level": "bachelor",
+    "ielts": 6,
+    "toefl_ibt": 85,
+    "duolingo": null,
+    "pte": 55,
+    "moi_accepted": null,
+    "conditional_admission": true,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "September"
+    ],
+    "source_url": "https://example.org/jp/bachelor",
+    "checked": "2026-12-17",
+    "notes": "Sample for English-taught programs only."
+  },
+  {
+    "id": "jp-sample-g",
+    "name": "Sample University G",
+    "level": "master",
+    "ielts": 6.5,
+    "toefl_ibt": 90,
+    "duolingo": null,
+    "pte": 60,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": 17000,
+    "app_fee_waiver_note": null,
+    "intakes": null,
+    "source_url": "https://example.org/jp/master",
+    "checked": "2026-12-17",
+    "notes": "Sample for English-taught programs only."
+  }
+]

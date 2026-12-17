@@ -1,0 +1,26 @@
+[
+  {
+    "id": "de-sample-f",
+    "cc": "de",
+    "slug": "sample-university-f",
+    "name": "Sample University F",
+    "city": "Berlin",
+    "region": null,
+    "website": "https://example.org/de",
+    "control": "public",
+    "degrees": [
+      "bachelor",
+      "master"
+    ],
+    "tuition_intl_ug": 0,
+    "tuition_intl_grad": 2000,
+    "app_fee_ug": 75,
+    "app_fee_grad": null,
+    "acceptance_rate": null,
+    "enrollment_total": null,
+    "intl_students": null,
+    "scholarships_url": null,
+    "source": "https://example.org/de/directory",
+    "checked": "2026-12-17"
+  }
+]

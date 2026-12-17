@@ -1,0 +1,130 @@
+---
+import Layout from '../../components/Layout.astro';
+import Source from '../../components/Source.astro';
+import Flag from '../../components/Flag.astro';
+import Icon from '../../components/Icon.astro';
+import {
+  exchangeSource,
+  date,
+  countries,
+  unknown,
+  levels,
+  format,
+  formatUsdEstimate,
+  type Country,
+  type Level,
+} from '../../lib/data';
+export function getStaticPaths() {
+  return countries.map((c) => ({ params: { cc: c.cc }, props: { c } }));
+}
+interface Props {
+  c: Country;
+}
+const { c } = Astro.props;
+const facts = [
+  ['Student visa', c.student_visa, c.visa_url],
+  ['Work while studying', c.work_while_studying, '#sources'],
+  ['After graduation', c.post_study_work, c.post_study_work_url],
+  ['Main intakes', c.intakes?.join(', '), '#sources'],
+  ['Proof of funds', c.proof_of_funds_note, '#sources'],
+];
+const sources = [
+  ...new Set([...c.sources, c.visa_url, c.post_study_work_url, c.popularity_source].filter(Boolean)),
+];
+function range(level: Level) {
+  const pair = c.typical_tuition_intl_usd[level];
+  if (!pair) return unknown;
+  const usd = 'USD ' + pair.map(c.currency === 'USD' ? format : formatUsdEstimate).join(' – ');
+  return c.currency === 'USD'
+    ? usd
+    : '≈ ' +
+        c.currency +
+        ' ' +
+        pair.map((value) => format(Math.round(value / c.usd_rate))).join(' – ') +
+        ' · ' +
+        usd;
+}
+---
+
+<Layout title={c.name + ' study guide'} sample={c.guideSample && c.sample}>
+  <div class="wrap content">
+    <a class="back" href="/#countries">
+      Country guides
+    </a>
+    <h1 class="country-title">
+      <Flag cc={c.cc} />
+      {c.name}
+    </h1>
+    <div class="columns">
+      <section>
+        <h2>Studying here</h2>
+        {c.guideSample && !c.sample && (
+          <p class="notice">
+            This guide uses fictional sample data. University entries use separate sources.
+          </p>
+        )}
+        <dl class="facts">
+          {facts.map(([label, value, href]) => (
+            <div>
+              <dt>{label}</dt>
+              <dd>
+                {value || unknown}
+                {value && (
+                  <Source
+                    href={href === '#sources' ? '/country/' + c.cc + '/#sources' : href}
+                    checked={c.checked}
+                    label={href === '#sources' ? 'Guide sources' : 'Source'}
+                  />
+                )}
+              </dd>
+            </div>
+          ))}
+        </dl>
+        <h2>Typical annual tuition</h2>
+        <dl class="facts">
+          {Object.keys(levels).map((k) => (
+            <div>
+              <dt>{levels[k as Level]}</dt>
+              <dd>{range(k as Level)}</dd>
+            </div>
+          ))}
+        </dl>
+        <Source href={'/country/' + c.cc + '/#sources'} label="Guide sources" checked={c.checked} />
+      </section>
+      <aside class="panel">
+        <h2>Universities</h2>
+        {c.sample && !c.guideSample && <p>Sample University entries are fictional.</p>}
+        {!c.universities.length && <p>Not verified yet</p>}
+        {c.universities.slice(0, 8).map((u) => (
+          <div class="directory">
+            <a class="school" href={u.href}>
+              <div>
+                {u.name}
+                <small>{[u.city, u.region].filter(Boolean).join(', ')}</small>
+              </div>
+              <Icon name="arrow" />
+            </a>
+            <Source href={u.source} checked={u.checked} label="University data" />
+          </div>
+        ))}
+        <a class="button" href={'/search/?country=' + c.cc}>
+          Search this country <Icon name="search" />
+        </a>
+      </aside>
+    </div>
+    <section id="sources">
+      <h2>Guide sources</h2>
+      <p>
+        USD conversion on {date(c.usd_rate_date)} · 1 {c.currency} = {c.usd_rate} USD
+      </p>
+      <Source href={exchangeSource(c)} label="Exchange rate source" checked={c.checked} />
+      <ol id="references">
+        {sources.map((href) => (
+          <li>
+            <Source href={href} label={href} checked={c.checked} />
+          </li>
+        ))}
+      </ol>
+    </section>
+  </div>
+</Layout>

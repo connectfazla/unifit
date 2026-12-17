@@ -1,0 +1,26 @@
+[
+  {
+    "id": "gb-99999991",
+    "cc": "gb",
+    "slug": "sample-university-b",
+    "name": "Sample University B",
+    "city": "Leeds",
+    "region": null,
+    "website": "https://example.org/gb",
+    "control": "public",
+    "degrees": [
+      "bachelor",
+      "master"
+    ],
+    "tuition_intl_ug": 20100,
+    "tuition_intl_grad": 22100,
+    "app_fee_ug": 0,
+    "app_fee_grad": null,
+    "acceptance_rate": null,
+    "enrollment_total": null,
+    "intl_students": null,
+    "scholarships_url": null,
+    "source": "https://example.org/gb/directory",
+    "checked": "2026-12-17"
+  }
+]
