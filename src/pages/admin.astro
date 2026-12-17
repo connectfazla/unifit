@@ -1,0 +1,26 @@
+---
+import Layout from '../components/Layout.astro';
+import '../styles/admin.css';
+---
+
+<Layout title="Administration">
+  <div class="wrap content console">
+    <p id="page-status" role="status">
+      Checking access…
+    </p>
+    <noscript>Enable JavaScript to manage the directory.</noscript>
+    <div hidden id="console">
+      <div class="toolbar">
+        <h1>Administration</h1>
+        <div id="publish"></div>
+      </div>
+      <p id="publish-status" role="status"></p>
+      <nav aria-label="Administration" id="sections"></nav>
+      <div id="view"></div>
+      <p role="status" id="feedback"></p>
+    </div>
+  </div>
+</Layout>
+<script>
+  import '../lib/admin';
+</script>

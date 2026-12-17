@@ -1,0 +1,19 @@
+[
+  {
+    "id": "sch-us-sample-award",
+    "name": "Sample International Award",
+    "provider": "university",
+    "university_id": "us-999991",
+    "countries": ["us"],
+    "levels": ["bachelor"],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "USD 5,000 per year",
+    "amount_usd_max": 5000,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://example.org/us/award",
+    "checked": "2026-12-17",
+    "notes": null
+  }
+]

@@ -2,6 +2,7 @@
 import { unknown, type School, type Program } from '../lib/data';
 import { searchRow } from '../lib/search';
 import Source from './Source.astro';
+import Save from './Save.astro';
 import Icon from './Icon.astro';
 import Flag from './Flag.astro';
 
@@ -16,6 +17,7 @@ const row = u && r ? searchRow(u, r) : undefined;
     {row && <Flag cc={row.cc} />}
     <span class="city">{row?.location}</span>
     <span class="level">{row?.label}</span>
+    <Save id={u?.id} name={u?.name} />
   </div>
   <h3>
     <a href={row?.href}>
@@ -23,6 +25,9 @@ const row = u && r ? searchRow(u, r) : undefined;
       <Icon name="arrow" />
     </a>
   </h3>
+  <a class="award-badge" href={u && u.href + '#scholarships'} hidden={!row?.scholarships}>
+    Scholarships for international students
+  </a>
   <dl class="stats">
     <div>
       <dt class="test">IELTS minimum</dt>

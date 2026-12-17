@@ -1,0 +1,132 @@
+---
+import Layout from '../components/Layout.astro';
+import Icon from '../components/Icon.astro';
+import Award from '../components/Award.astro';
+import { countries, awardLevels, providers, coverage, scholarships } from '../lib/data';
+
+const fields = [
+  ['country', 'Destination', 'All destinations', countries.map((c) => [c.cc, c.name])],
+  ['level', 'Degree level', 'All levels', Object.entries(awardLevels)],
+  ['provider', 'Provider', 'All providers', Object.entries(providers)],
+  ['coverage', 'Coverage', 'All coverage', Object.entries(coverage)],
+] as const;
+const countLabel = (n: number) => n + (n === 1 ? ' scholarship' : ' scholarships');
+---
+
+<Layout
+  title="Scholarships for international students"
+  description="Compare scholarship amounts, deadlines and eligibility for international students across eight destinations."
+  sample={countries.every((c) => c.sample)}
+>
+  <div class="wrap content">
+    <h1>Scholarships</h1>
+    <p class="lede">
+      Find funding for international students. Check the official page for current deadlines and
+      eligibility before you apply.
+    </p>
+    <div class="search-grid">
+      <button class="toggle" type="button" aria-expanded="false" aria-controls="filters">
+        <Icon name="filter" />
+        <span>Filters</span>
+        <Icon name="down" />
+      </button>
+      <form
+        id="filters"
+        action="/scholarships/"
+        aria-label="Scholarship filters"
+        role="search"
+        class="filters"
+      >
+        <h2>
+          <Icon name="filter" />
+          Filters <a href="/scholarships/">Clear all</a>
+        </h2>
+        {fields.map(([key, label, placeholder, options]) => (
+          <div class="field">
+            <label for={key}>{label}</label>
+            <select id={key} name={key}>
+              <option value="">{placeholder}</option>
+              {options.map(([value, name]) => (
+                <option value={value}>{name}</option>
+              ))}
+            </select>
+          </div>
+        ))}
+        <div class="options">
+          <div>
+            <input
+              type="checkbox"
+              name="bangladesh"
+              id="bangladesh"
+              value="1"
+              aria-describedby="bd-hint"
+            />
+            <label for="bangladesh">Open to Bangladeshi citizens</label>
+          </div>
+          <p id="bd-hint">Only awards that confirm eligibility for Bangladesh.</p>
+          <div>
+            <input type="checkbox" name="automatic" id="automatic" value="1" />
+            <label for="automatic">Automatic consideration</label>
+          </div>
+        </div>
+        <button class="button" type="submit">
+          <Icon name="search" />
+          Show results
+        </button>
+      </form>
+      <section class="results" id="results" tabindex="-1">
+        <h2>
+          <span id="count" role="status">
+            {countLabel(scholarships.length)}
+          </span>
+        </h2>
+        <noscript>Enable JavaScript to filter these scholarships.</noscript>
+        <div class="empty" hidden>
+          <h3>No matching scholarships</h3>
+          <p>Try fewer filters. Only confirmed matches appear.</p>
+          <a href="/scholarships/">Clear all filters</a>
+        </div>
+        {scholarships.map((award) => (
+          <Award {award} />
+        ))}
+        <button id="more" class="button" type="button" hidden>
+          Show more scholarships
+        </button>
+      </section>
+    </div>
+  </div>
+</Layout>
+<script>
+  import { setupFilters } from '../lib/filters';
+  const { form, toggle, restore } = setupFilters(apply);
+  const cards = [...document.querySelectorAll<HTMLElement>('.award')];
+  const more = document.querySelector<HTMLButtonElement>('#more')!;
+  const count = document.querySelector<HTMLElement>('#count')!;
+  const empty = document.querySelector<HTMLElement>('.empty')!;
+  const batchSize = 20;
+  let matches: HTMLElement[] = [];
+  let shown = 0;
+  function showBatch() {
+    const batch = matches.slice(shown, shown + batchSize);
+    batch.forEach((card) => (card.hidden = false));
+    if (shown) batch[0]?.querySelector('a')?.focus({ preventScroll: true });
+    shown += batch.length;
+    more.hidden = shown >= matches.length;
+  }
+  function apply() {
+    const active = [...new FormData(form).entries()].filter(([, value]) => value);
+    toggle.querySelector('span')!.textContent = active.length
+      ? 'Edit filters (' + active.length + ')'
+      : 'Filters';
+    matches = cards.filter((card) => {
+      card.hidden = true;
+      return active.every(([key, value]) => card.dataset[key]?.split(' ').includes(String(value)));
+    });
+    shown = 0;
+    showBatch();
+    count.textContent = matches.length + (matches.length === 1 ? ' scholarship' : ' scholarships');
+    empty.hidden = matches.length !== 0;
+  }
+  more.addEventListener('click', showBatch);
+  restore();
+</script>

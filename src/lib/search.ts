@@ -27,6 +27,7 @@ export function searchRow(u: School, r: Program) {
     });
   }
   return {
+    id: u.id,
     cc: u.cc,
     name: u.name,
     location: [u.city, u.country].filter(Boolean).join(', '),
@@ -39,6 +40,7 @@ export function searchRow(u: School, r: Program) {
     pte: r.pte,
     budget: r.usd,
     free: r.fee === 0,
+    scholarships: u.awards.some((a) => a.levels.includes(r.level)),
     moi: r.moi_accepted === true,
     tuition: money(u, r.tuition),
     fee: money(u, r.fee),

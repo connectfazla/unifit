@@ -391,7 +391,7 @@
     "acceptance_rate": 0.7769443700330386,
     "enrollment_total": 9955,
     "intl_students": 310,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.jsu.edu/admissions/international-admissions/faqs.html",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -515,7 +515,7 @@
     "acceptance_rate": 0.8731195566112431,
     "enrollment_total": 10204,
     "intl_students": 452,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.una.edu/international/costs-and-scholarships/scholarships.html",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -589,7 +589,7 @@
     "acceptance_rate": 0.7095979047912494,
     "enrollment_total": 14003,
     "intl_students": 287,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.southalabama.edu/departments/globalusa/internationalscholarships.html",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -685,7 +685,7 @@
     "acceptance_rate": 0.9604179860671311,
     "enrollment_total": 13658,
     "intl_students": 510,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.troy.edu/international/scholarships-more.html",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -1073,7 +1073,7 @@
     "acceptance_rate": 0.7657570635112292,
     "enrollment_total": 3264,
     "intl_students": 273,
-    "scholarships_url": null,
+    "scholarships_url": "https://erau.edu/admissions/financial-aid/types-of-aid/scholarships/international-scholarships-and-financial-aid",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -1144,7 +1144,7 @@
     "acceptance_rate": 0.7891139191063024,
     "enrollment_total": 113257,
     "intl_students": 967,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.gcu.edu/financial-aid/scholarships-grants/international-students",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -1719,7 +1719,7 @@
     "acceptance_rate": 0.8948714306009377,
     "enrollment_total": 10112,
     "intl_students": 346,
-    "scholarships_url": null,
+    "scholarships_url": "https://uca.edu/internationaladmissions/scholarships/",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -1982,7 +1982,7 @@
     "acceptance_rate": 0.7533234859675036,
     "enrollment_total": 4732,
     "intl_students": 736,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.saumag.edu/international/scholarship/",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -2271,7 +2271,7 @@
     "acceptance_rate": 0.7434541126686062,
     "enrollment_total": 5434,
     "intl_students": 539,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.biola.edu/financial-aid/scholarships-and-aid/international",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -2345,7 +2345,7 @@
     "acceptance_rate": 0.848811013767209,
     "enrollment_total": 11902,
     "intl_students": 330,
-    "scholarships_url": null,
+    "scholarships_url": "https://calbaptist.edu/admissions-aid/international/finances/scholarships",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -2741,7 +2741,7 @@
     "acceptance_rate": 0.9738771382826326,
     "enrollment_total": 12326,
     "intl_students": 863,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.csueastbay.edu/iao/future-students/scholarships.html",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -3090,7 +3090,7 @@
     "acceptance_rate": null,
     "enrollment_total": 1145,
     "intl_students": 930,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.sofia.edu/admissions/financial-aid/scholarships/",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -3140,7 +3140,7 @@
     "acceptance_rate": 0.32335329341317365,
     "enrollment_total": 1277,
     "intl_students": 387,
-    "scholarships_url": null,
+    "scholarships_url": "https://calarts.edu/admissions-aid/financial-aid/aid-international-students/scholarships-international-students",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -3281,7 +3281,7 @@
     "acceptance_rate": 0.6543430983753358,
     "enrollment_total": 9760,
     "intl_students": 460,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.chapman.edu/admission/undergraduate/financing/international-financing.aspx",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -4429,7 +4429,7 @@
     "acceptance_rate": 0.45082073714755944,
     "enrollment_total": 10179,
     "intl_students": 907,
-    "scholarships_url": null,
+    "scholarships_url": "https://international.lmu.edu/apply/first-year/",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -4478,7 +4478,7 @@
     "acceptance_rate": 0.16650027731558514,
     "enrollment_total": 640,
     "intl_students": 219,
-    "scholarships_url": null,
+    "scholarships_url": "https://admissions.northeastern.edu/application-information/international-applicants/",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -4620,7 +4620,7 @@
     "acceptance_rate": 0.7794759825327511,
     "enrollment_total": 824,
     "intl_students": 361,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.mi.edu/admissions/international-students/",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -4764,7 +4764,7 @@
     "acceptance_rate": 0.8175755198116909,
     "enrollment_total": 1267,
     "intl_students": 238,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.otis.edu/admissions-aid/international/scholarship-funding-international-students.html",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -5392,7 +5392,7 @@
     "acceptance_rate": 0.6170845387335262,
     "enrollment_total": 8913,
     "intl_students": 977,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.usfca.edu/admission/undergraduate/international-cost-scholarship",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -5724,7 +5724,7 @@
     "acceptance_rate": null,
     "enrollment_total": 9572,
     "intl_students": 261,
-    "scholarships_url": null,
+    "scholarships_url": "https://skylinecollege.edu/international/scholarships.php",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -7180,7 +7180,7 @@
     "acceptance_rate": 0.864557846906676,
     "enrollment_total": 4605,
     "intl_students": 254,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.regis.edu/financial-aid/types-of-financial-aid/international-students",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -7884,7 +7884,7 @@
     "acceptance_rate": 0.16491764542358747,
     "enrollment_total": 4011,
     "intl_students": 356,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.wesleyan.edu:443/admission/undergraduate-admission/international/freeman-scholars.html",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -8055,7 +8055,7 @@
     "acceptance_rate": 0.8451417004048583,
     "enrollment_total": 1001,
     "intl_students": 241,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.gbc.edu/admissions-aid/international-admissions/",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -8105,7 +8105,7 @@
     "acceptance_rate": 0.6195772433471146,
     "enrollment_total": 12321,
     "intl_students": 1115,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.american.edu/admissions/international/",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -8449,7 +8449,7 @@
     "acceptance_rate": 0.7346602608098833,
     "enrollment_total": 3514,
     "intl_students": 572,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.lynn.edu/admission/tuition-aid/undergraduate",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -8733,7 +8733,7 @@
     "acceptance_rate": 0.6480591168091168,
     "enrollment_total": 11426,
     "intl_students": 1108,
-    "scholarships_url": null,
+    "scholarships_url": "https://erau.edu/admissions/financial-aid/types-of-aid/scholarships/international-scholarships-and-financial-aid",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -9120,7 +9120,7 @@
     "acceptance_rate": null,
     "enrollment_total": 21483,
     "intl_students": 409,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.hcfl.edu/academics/center-international-education/international-admission-requirements/f-1-financial-assistance.php",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -9857,7 +9857,7 @@
     "acceptance_rate": 0.9791402396053559,
     "enrollment_total": 7652,
     "intl_students": 456,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.stu.edu/financial-aid/scholarships/",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -10818,7 +10818,7 @@
     "acceptance_rate": 0.8789347408829175,
     "enrollment_total": 27423,
     "intl_students": 597,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.georgiasouthern.edu/admissions-aid/international-students/admission-requirements-for-international-students",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -11014,7 +11014,7 @@
     "acceptance_rate": 0.6888820951798634,
     "enrollment_total": 9196,
     "intl_students": 384,
-    "scholarships_url": null,
+    "scholarships_url": "https://undergrad.mercer.edu/international-admissions/",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -11546,7 +11546,7 @@
     "acceptance_rate": 0.8586512741095312,
     "enrollment_total": 4921,
     "intl_students": 314,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.hpu.edu/undergraduate-admissions/international/scholarships.html",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -11665,7 +11665,7 @@
     "acceptance_rate": 0.872093023255814,
     "enrollment_total": 27198,
     "intl_students": 371,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.boisestate.edu/global-international/cost-and-scholarships/graduate-funding/",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -11713,7 +11713,7 @@
     "acceptance_rate": null,
     "enrollment_total": 13061,
     "intl_students": 367,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.isu.edu/scholarships/apply-for-scholarships/new-incoming-international-students/",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -11738,7 +11738,7 @@
     "acceptance_rate": 0.7553373502938332,
     "enrollment_total": 12286,
     "intl_students": 830,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.uidaho.edu/financial-aid/scholarships/international-scholarship",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -11907,7 +11907,7 @@
     "acceptance_rate": 0.7746755206761243,
     "enrollment_total": 3394,
     "intl_students": 987,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.saic.edu/cost-financial-aid/international/financial-aid-scholarships",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -12222,7 +12222,7 @@
     "acceptance_rate": 0.8946178838819042,
     "enrollment_total": 5570,
     "intl_students": 282,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.colum.edu/admissions/requirements/international/undergraduate",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -12343,7 +12343,7 @@
     "acceptance_rate": 0.653481138846798,
     "enrollment_total": 8505,
     "intl_students": 663,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.eiu.edu/international/international_scholarships.php",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -12368,7 +12368,7 @@
     "acceptance_rate": 0.7364291433146517,
     "enrollment_total": 3997,
     "intl_students": 355,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.elmhurst.edu/admission/international-students/admission-requirements/first-year/",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -12778,7 +12778,7 @@
     "acceptance_rate": 0.70789957134109,
     "enrollment_total": 1136,
     "intl_students": 304,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.knox.edu/admission/apply-to-knox/international-applicants/financial-aid-and-visa-information",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -12802,7 +12802,7 @@
     "acceptance_rate": 0.5681478715459298,
     "enrollment_total": 1837,
     "intl_students": 358,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.lakeforest.edu/admissions/financial-aid/financial-aid-for-international-students",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -13141,7 +13141,7 @@
     "acceptance_rate": 0.9505291656411519,
     "enrollment_total": 8915,
     "intl_students": 536,
-    "scholarships_url": null,
+    "scholarships_url": "https://nl.edu/admissions/international-students/affordable-tuition-and-scholarships/",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -13265,7 +13265,7 @@
     "acceptance_rate": 0.6978563274280157,
     "enrollment_total": 15414,
     "intl_students": 972,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.niu.edu/international-admissions/paying-for-college/scholarships.shtml",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -13708,7 +13708,7 @@
     "acceptance_rate": 0.8687603610241297,
     "enrollment_total": 11790,
     "intl_students": 874,
-    "scholarships_url": null,
+    "scholarships_url": "https://siu.edu/international/scholarships.php",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -13733,7 +13733,7 @@
     "acceptance_rate": 0.9749753694581281,
     "enrollment_total": 11893,
     "intl_students": 948,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.siue.edu/admissions/international/costs-scholarships.shtml",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -14124,7 +14124,7 @@
     "acceptance_rate": 0.5718988478228341,
     "enrollment_total": 1917,
     "intl_students": 433,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.depauw.edu/admission-aid/apply/international-applicants/international-students/scholarships-and-financial-aid-for-international-students/",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -14393,7 +14393,7 @@
     "acceptance_rate": 0.664952713249472,
     "enrollment_total": 5000,
     "intl_students": 432,
-    "scholarships_url": null,
+    "scholarships_url": "https://uindy.edu/admissions-international-students/scholarships-grants-for-international-students",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -14418,7 +14418,7 @@
     "acceptance_rate": 0.7038809144072302,
     "enrollment_total": 2770,
     "intl_students": 704,
-    "scholarships_url": null,
+    "scholarships_url": "https://international.indianatech.edu/undergrad/finaid/",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -15414,7 +15414,7 @@
     "acceptance_rate": 0.1451117032178725,
     "enrollment_total": 1788,
     "intl_students": 366,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.grinnell.edu/admission/apply/international/faq",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -16357,7 +16357,7 @@
     "acceptance_rate": 0.8168805209878135,
     "enrollment_total": 20295,
     "intl_students": 982,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.k-state.edu/sfa/scholarships-aid/awards/international/",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -16526,7 +16526,7 @@
     "acceptance_rate": 0.894200127469726,
     "enrollment_total": 5755,
     "intl_students": 272,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.pittstate.edu/international/scholarships.html",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -16745,7 +16745,7 @@
     "acceptance_rate": null,
     "enrollment_total": 1689,
     "intl_students": 286,
-    "scholarships_url": null,
+    "scholarships_url": "https://asburyseminary.edu/admissions/international-students/",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -17232,7 +17232,7 @@
     "acceptance_rate": 0.7941026295634415,
     "enrollment_total": 23065,
     "intl_students": 885,
-    "scholarships_url": null,
+    "scholarships_url": "https://louisville.edu/cost-aid/undergraduate-scholarships-aid/international-scholarships-aid",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -17330,7 +17330,7 @@
     "acceptance_rate": 0.8567613961472439,
     "enrollment_total": 10020,
     "intl_students": 853,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.murraystate.edu/admissions/international/Costs.aspx",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -17355,7 +17355,7 @@
     "acceptance_rate": 0.6764608781776164,
     "enrollment_total": 15347,
     "intl_students": 446,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.nku.edu/international-students/student-resources/scholarships/index.html",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -17599,7 +17599,7 @@
     "acceptance_rate": 0.44859741060419234,
     "enrollment_total": 5150,
     "intl_students": 369,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.gram.edu/admissions/international.php",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -17697,7 +17697,7 @@
     "acceptance_rate": 0.5054773082942097,
     "enrollment_total": 10749,
     "intl_students": 427,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.lsus.edu/international-admissions/int-first-time-freshman",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -17746,7 +17746,7 @@
     "acceptance_rate": 0.8639736191261336,
     "enrollment_total": 11873,
     "intl_students": 551,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.latech.edu/student-life/international-affairs/undergaduate-admissions.php",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -17895,7 +17895,7 @@
     "acceptance_rate": 0.8475378787878788,
     "enrollment_total": 8601,
     "intl_students": 495,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.ulm.edu/scholarships/international.html",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -18043,7 +18043,7 @@
     "acceptance_rate": 0.9931254996003197,
     "enrollment_total": 14426,
     "intl_students": 296,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.southeastern.edu/admin/admissions/international/",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -18405,7 +18405,7 @@
     "acceptance_rate": 0.9663913414981486,
     "enrollment_total": 12029,
     "intl_students": 570,
-    "scholarships_url": null,
+    "scholarships_url": "https://umaine.edu/admissions/cost-aid/merit-scholarships/international-scholarships/",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -18996,7 +18996,7 @@
     "acceptance_rate": 0.767885035926273,
     "enrollment_total": 1687,
     "intl_students": 336,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.mica.edu/admissions/financial-aid/undergraduate-financial-aid/financing-options/scholarships/competitive-scholarships/competitive-scholarships-for-international-students/",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -19556,7 +19556,7 @@
     "acceptance_rate": 0.4505085361423901,
     "enrollment_total": 5333,
     "intl_students": 853,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.bentley.edu/undergraduate/apply/first-year-applicant",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -19894,7 +19894,7 @@
     "acceptance_rate": 0.5131046444401619,
     "enrollment_total": 5263,
     "intl_students": 687,
-    "scholarships_url": null,
+    "scholarships_url": "https://emerson.edu/admission-aid/undergraduate-admission/undergraduate-financial-aid/financial-aid-for-international-students/",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -20301,7 +20301,7 @@
     "acceptance_rate": 0.8304186924025833,
     "enrollment_total": 16598,
     "intl_students": 1001,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.uml.edu/grad/costs/scholarships-ay26/international-excellence-ay26.aspx",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -20620,7 +20620,7 @@
     "acceptance_rate": 0.36031381553769615,
     "enrollment_total": 2275,
     "intl_students": 430,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.mtholyoke.edu/admission/apply-undergraduate-first-year/application-process/international-admission",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -20959,7 +20959,7 @@
     "acceptance_rate": 0.210016155088853,
     "enrollment_total": 2857,
     "intl_students": 371,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.smith.edu/admission-aid/tuition-aid-applicants/international-applicants",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -21155,7 +21155,7 @@
     "acceptance_rate": 0.8348090392493722,
     "enrollment_total": 3674,
     "intl_students": 283,
-    "scholarships_url": null,
+    "scholarships_url": "https://wne.edu/admissions/international/intl-undergraduate-students",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -21711,7 +21711,7 @@
     "acceptance_rate": 0.7963631250878755,
     "enrollment_total": 12631,
     "intl_students": 703,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.emich.edu/admissions/international/costs-scholarships/undergraduate-cost-attendance.php",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -21834,7 +21834,7 @@
     "acceptance_rate": 0.8301858900920212,
     "enrollment_total": 22011,
     "intl_students": 625,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.gvsu.edu/admissions/international-scholarships-and-assistantships-24",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -22100,7 +22100,7 @@
     "acceptance_rate": 0.9242885736663475,
     "enrollment_total": 7403,
     "intl_students": 718,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.mtu.edu/finaid/students/international/",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -22125,7 +22125,7 @@
     "acceptance_rate": 0.5561148528890464,
     "enrollment_total": 8104,
     "intl_students": 963,
-    "scholarships_url": null,
+    "scholarships_url": "https://umdearborn.edu/admissions-aid/international-applicants/international-tuition-aid",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -22344,7 +22344,7 @@
     "acceptance_rate": 0.7207176709546378,
     "enrollment_total": 6822,
     "intl_students": 224,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.svsu.edu/officeofinternationalprograms/admissions/costsscholarships/",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -22874,7 +22874,7 @@
     "acceptance_rate": 0.2852363960749331,
     "enrollment_total": 2138,
     "intl_students": 321,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.macalester.edu/financial-aid/apply/international/",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -23335,7 +23335,7 @@
     "acceptance_rate": 0.48316472897478485,
     "enrollment_total": 3124,
     "intl_students": 330,
-    "scholarships_url": null,
+    "scholarships_url": "https://wp.stolaf.edu/financialaid/how-to-apply-for-financial-aid-international/",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -23409,7 +23409,7 @@
     "acceptance_rate": 0.8535911602209945,
     "enrollment_total": 9410,
     "intl_students": 487,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.stthomas.edu/admissions/international/undergraduate/merit-based-scholarships/",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -23629,7 +23629,7 @@
     "acceptance_rate": 0.4975350777398559,
     "enrollment_total": 4213,
     "intl_students": 728,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.belhaven.edu/admission/undergrad/apply/international/financial-support.html",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -24069,7 +24069,7 @@
     "acceptance_rate": 0.8779874213836478,
     "enrollment_total": 2768,
     "intl_students": 1052,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.avila.edu/admissions/international-students/costs-guidelines-and-requirements/",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -24696,7 +24696,7 @@
     "acceptance_rate": 0.9507936507936507,
     "enrollment_total": 9261,
     "intl_students": 251,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.maryville.edu/admissions/international/frequently-asked-questions/",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -24794,7 +24794,7 @@
     "acceptance_rate": 0.691844114102049,
     "enrollment_total": 1770,
     "intl_students": 429,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.moval.edu/international-students/",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -24893,7 +24893,7 @@
     "acceptance_rate": 0.7254549808429118,
     "enrollment_total": 7154,
     "intl_students": 974,
-    "scholarships_url": null,
+    "scholarships_url": "https://sfs.mst.edu/financialaid/typesofaid/scholarships/international/",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -24991,7 +24991,7 @@
     "acceptance_rate": 0.8376690946930281,
     "enrollment_total": 3664,
     "intl_students": 267,
-    "scholarships_url": null,
+    "scholarships_url": "https://international.truman.edu/new-students/requirements/",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -25015,7 +25015,7 @@
     "acceptance_rate": 0.8609450337512053,
     "enrollment_total": 9152,
     "intl_students": 716,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.nwmissouri.edu/admissions/international/finaid.htm",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -25086,7 +25086,7 @@
     "acceptance_rate": null,
     "enrollment_total": 5736,
     "intl_students": 513,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.park.edu/tuition-financial-aid/scholarships/international-student-scholarships/",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -25375,7 +25375,7 @@
     "acceptance_rate": 0.9053004143646409,
     "enrollment_total": 24360,
     "intl_students": 1101,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.MissouriState.edu/Policy/Chapter5/Op5_08_22_Scholarships_for_International_Students.htm",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -25689,7 +25689,7 @@
     "acceptance_rate": 0.8214483650471088,
     "enrollment_total": 17135,
     "intl_students": 419,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.montana.edu/international/admissions/INTL_UG_Scholarships.html",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -26054,7 +26054,7 @@
     "acceptance_rate": 0.8949460533787621,
     "enrollment_total": 5881,
     "intl_students": 290,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.unk.edu/international/international-admissions/scholarship-opportunities.php",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -26129,7 +26129,7 @@
     "acceptance_rate": 0.8697815271468743,
     "enrollment_total": 14972,
     "intl_students": 707,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.unomaha.edu/international-at-uno/student-support/scholarships-and-funding.php",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -26491,7 +26491,7 @@
     "acceptance_rate": 0.7371457661632446,
     "enrollment_total": 23024,
     "intl_students": 739,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.unr.edu/oiss/scholarships",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -26759,7 +26759,7 @@
     "acceptance_rate": 0.8815584415584415,
     "enrollment_total": 13554,
     "intl_students": 445,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.unh.edu/global/international-scholarship",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -27073,7 +27073,7 @@
     "acceptance_rate": 0.7133703545493378,
     "enrollment_total": 2005,
     "intl_students": 368,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.caldwell.edu/admissions/international-students/prospective-international-students/scholarships-for-international-students/",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -27123,7 +27123,7 @@
     "acceptance_rate": 0.678343949044586,
     "enrollment_total": 2232,
     "intl_students": 428,
-    "scholarships_url": null,
+    "scholarships_url": "https://drew.edu/admissions-and-aid/apply/",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -27148,7 +27148,7 @@
     "acceptance_rate": 0.9071404050806728,
     "enrollment_total": 8045,
     "intl_students": 848,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.fdu.edu/admissions/international/scholarships/",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -27321,7 +27321,7 @@
     "acceptance_rate": 0.7590413318025259,
     "enrollment_total": 13905,
     "intl_students": 761,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.kean.edu/offices/admissions/graduate/international-financial-aid-resources",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -27371,7 +27371,7 @@
     "acceptance_rate": 0.8788513539246677,
     "enrollment_total": 23375,
     "intl_students": 1143,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.montclair.edu/admissions-aid/financial-aid/international-scholarships-and-aid",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -27643,7 +27643,7 @@
     "acceptance_rate": 0.9030093923710945,
     "enrollment_total": 3572,
     "intl_students": 940,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.saintpeters.edu/international/",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -27988,7 +27988,7 @@
     "acceptance_rate": 0.9518298149808461,
     "enrollment_total": 23124,
     "intl_students": 1129,
-    "scholarships_url": null,
+    "scholarships_url": "https://international.unm.edu/undergraduate/scholarship-and-cost-of-attendance.html",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -28013,7 +28013,7 @@
     "acceptance_rate": 0.8896525391370752,
     "enrollment_total": 15408,
     "intl_students": 878,
-    "scholarships_url": null,
+    "scholarships_url": "https://isss.nmsu.edu/new-students/scholarships.html",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -28158,7 +28158,7 @@
     "acceptance_rate": 0.6590713017000761,
     "enrollment_total": 7603,
     "intl_students": 604,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.adelphi.edu/one-stop/financial-aid/applying-for-aid/international-students/",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -28374,7 +28374,7 @@
     "acceptance_rate": 0.5211657655281551,
     "enrollment_total": 2911,
     "intl_students": 503,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.bard.edu/sfs/prospective/international/",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -28682,7 +28682,7 @@
     "acceptance_rate": 0.7736075664314668,
     "enrollment_total": 3348,
     "intl_students": 541,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.clarkson.edu/admissions-aid/international/tuition-costs/scholarships",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -28951,7 +28951,7 @@
     "acceptance_rate": 0.9233680902728182,
     "enrollment_total": 11033,
     "intl_students": 227,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.csi.cuny.edu/admissions/applying-csi/international/cost-scholarship",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -29530,7 +29530,7 @@
     "acceptance_rate": 0.6808281043923105,
     "enrollment_total": 10685,
     "intl_students": 652,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.hofstra.edu/admission/international-faq.html",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -29968,7 +29968,7 @@
     "acceptance_rate": 0.8583661189539459,
     "enrollment_total": 8991,
     "intl_students": 264,
-    "scholarships_url": null,
+    "scholarships_url": "https://mercy.edu/admissions-aid/international-admissions/international-undergraduate-academic-merit-scholarships",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -30405,7 +30405,7 @@
     "acceptance_rate": 0.810228903830173,
     "enrollment_total": 6877,
     "intl_students": 932,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.nyit.edu/admissions/international/student-aid/",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -30740,7 +30740,7 @@
     "acceptance_rate": 0.6347016011644833,
     "enrollment_total": 7040,
     "intl_students": 937,
-    "scholarships_url": null,
+    "scholarships_url": "https://undergrad.admissions.rpi.edu/apply/international-applicants",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -31685,7 +31685,7 @@
     "acceptance_rate": 0.7770419426048565,
     "enrollment_total": 2832,
     "intl_students": 239,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.potsdam.edu/admissions/apply/international",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -32474,7 +32474,7 @@
     "acceptance_rate": 0.5561561561561561,
     "enrollment_total": 6965,
     "intl_students": 1037,
-    "scholarships_url": null,
+    "scholarships_url": "https://apply.yu.edu/international",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -33738,7 +33738,7 @@
     "acceptance_rate": 0.21669247610402093,
     "enrollment_total": 9322,
     "intl_students": 569,
-    "scholarships_url": null,
+    "scholarships_url": "https://admissions.wfu.edu/apply/international/",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -33810,7 +33810,7 @@
     "acceptance_rate": 0.9112693233132272,
     "enrollment_total": 3458,
     "intl_students": 293,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.wingate.edu/admissions/international",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -34126,7 +34126,7 @@
     "acceptance_rate": 0.9496402877697842,
     "enrollment_total": 11952,
     "intl_students": 823,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.ndsu.edu/international/apply/scholarships",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -34294,7 +34294,7 @@
     "acceptance_rate": 0.5966712898751734,
     "enrollment_total": 13332,
     "intl_students": 547,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.uakron.edu/international/scholarships/",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -34508,7 +34508,7 @@
     "acceptance_rate": 0.8095778376589609,
     "enrollment_total": 17594,
     "intl_students": 892,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.bgsu.edu/content/bgsu/en/admissions/international/tuition-and-scholarships.html",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -34653,7 +34653,7 @@
     "acceptance_rate": 0.9861209964412812,
     "enrollment_total": 2708,
     "intl_students": 253,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.centralstate.edu/scholarships-and-employment-international-students",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -35079,7 +35079,7 @@
     "acceptance_rate": 0.1739275246469491,
     "enrollment_total": 2394,
     "intl_students": 421,
-    "scholarships_url": null,
+    "scholarships_url": "https://denison.edu/campus/admission/international-applicant-financial-aid",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -35127,7 +35127,7 @@
     "acceptance_rate": 0.8337023370233703,
     "enrollment_total": 5016,
     "intl_students": 375,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.findlay.edu/admissions-aid/international-students/scholarships/",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -35817,7 +35817,7 @@
     "acceptance_rate": 0.7539919151086407,
     "enrollment_total": 18838,
     "intl_students": 716,
-    "scholarships_url": null,
+    "scholarships_url": "https://miamioh.edu/onestop/financial-aid/funding-opportunities/scholarships/international-scholarships.html",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -36060,7 +36060,7 @@
     "acceptance_rate": 0.3417805618830676,
     "enrollment_total": 2909,
     "intl_students": 286,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.oberlin.edu/admissions-and-aid/arts-and-sciences",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -36343,7 +36343,7 @@
     "acceptance_rate": 0.8498872153096122,
     "enrollment_total": 26323,
     "intl_students": 1102,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.ohio.edu/admissions/tuition/international-scholarships",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -36943,7 +36943,7 @@
     "acceptance_rate": 0.5952859492051891,
     "enrollment_total": 1738,
     "intl_students": 246,
-    "scholarships_url": null,
+    "scholarships_url": "https://wooster.edu/admissions/financial-aid/international-students",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -37140,7 +37140,7 @@
     "acceptance_rate": 0.7812126387702818,
     "enrollment_total": 12554,
     "intl_students": 830,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.uco.edu/students/oga/future-students/scholarships.PHP",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -37577,7 +37577,7 @@
     "acceptance_rate": 0.9890481879729192,
     "enrollment_total": 5936,
     "intl_students": 1099,
-    "scholarships_url": null,
+    "scholarships_url": "https://oru.edu/tuition-and-financial-aid/undergraduate/scholarships-and-grants/restricted/application-intl-quest-whole-person-scholarship.php",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -37746,7 +37746,7 @@
     "acceptance_rate": 0.6151142355008787,
     "enrollment_total": 3914,
     "intl_students": 410,
-    "scholarships_url": null,
+    "scholarships_url": "https://utulsa.edu/admissions/apply/international-students/international-scholarships/",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -38133,7 +38133,7 @@
     "acceptance_rate": 0.8829614452412483,
     "enrollment_total": 24404,
     "intl_students": 824,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.uoregon.edu/admissions/undergraduate/find-your-path/international/documents-and-scholarships/international-scholarships/",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -38818,7 +38818,7 @@
     "acceptance_rate": 0.4209148525764673,
     "enrollment_total": 2314,
     "intl_students": 296,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.dickinson.edu/info/20045/admissions/1179/international_student_financial_aid",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -38868,7 +38868,7 @@
     "acceptance_rate": 0.8355696889785155,
     "enrollment_total": 8234,
     "intl_students": 457,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.duq.edu/admission-and-aid/how-to-apply/international/costs-and-scholarships.php",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -39187,7 +39187,7 @@
     "acceptance_rate": 0.9077445982034474,
     "enrollment_total": 9073,
     "intl_students": 373,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.iup.edu/international/students-scholars/students/new/international-student-scholarships.html",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -40691,7 +40691,7 @@
     "acceptance_rate": 0.8988893696812347,
     "enrollment_total": 5275,
     "intl_students": 609,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.rmu.edu/admissions/international/requirements",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -40838,7 +40838,7 @@
     "acceptance_rate": 0.8123318849575832,
     "enrollment_total": 4724,
     "intl_students": 232,
-    "scholarships_url": null,
+    "scholarships_url": "https://admissions.scranton.edu/apply/international/index.shtml",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -40913,7 +40913,7 @@
     "acceptance_rate": 0.7147277227722773,
     "enrollment_total": 8376,
     "intl_students": 235,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.sru.edu/admissions/international-admissions/international-costs-and-scholarships",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -41104,7 +41104,7 @@
     "acceptance_rate": 0.8096514745308311,
     "enrollment_total": 8238,
     "intl_students": 419,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.jefferson.edu/admissions/undergraduate/first-year/international.html",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -41176,7 +41176,7 @@
     "acceptance_rate": 0.2697798417612659,
     "enrollment_total": 10041,
     "intl_students": 374,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.villanova.edu/university/office-of-financial-assistance/financial-aid-process/international-students.html",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -41470,7 +41470,7 @@
     "acceptance_rate": 0.6545547073791349,
     "enrollment_total": 3636,
     "intl_students": 232,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.bryant.edu/undergraduate/undergraduate-admission/applying-bryant/international-students",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -41594,7 +41594,7 @@
     "acceptance_rate": 0.7216437544002668,
     "enrollment_total": 17210,
     "intl_students": 493,
-    "scholarships_url": null,
+    "scholarships_url": "https://web.uri.edu/admission/international/",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -42594,7 +42594,7 @@
     "acceptance_rate": 0.6774941995359629,
     "enrollment_total": 2390,
     "intl_students": 239,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.augie.edu/admission-financial-aid/financial-aid-costs-scholarships/comprehensive-costs/international-student",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -42840,7 +42840,7 @@
     "acceptance_rate": 0.9833950871414848,
     "enrollment_total": 12056,
     "intl_students": 826,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.sdstate.edu/office-financial-aid-scholarships/financial-assistance-international-students",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -42937,7 +42937,7 @@
     "acceptance_rate": 0.9877619446772842,
     "enrollment_total": 10619,
     "intl_students": 820,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.usd.edu/Admissions-and-Aid/Tuition-and-Costs/International-Tuition-and-Costs",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -43132,7 +43132,7 @@
     "acceptance_rate": 0.8670212765957447,
     "enrollment_total": 1772,
     "intl_students": 460,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.cbu.edu/admissions-aid/application-resources/international/international-undergraduate-admissions/international-undergraduate-admissions-faq/",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -43936,7 +43936,7 @@
     "acceptance_rate": 0.6944444444444444,
     "enrollment_total": 3195,
     "intl_students": 236,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.trevecca.edu/admissions/international-students",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -44130,7 +44130,7 @@
     "acceptance_rate": 0.8300857365549493,
     "enrollment_total": 11542,
     "intl_students": 277,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.angelo.edu/life-on-campus/explore/center-for-international-studies/apply/",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -44296,7 +44296,7 @@
     "acceptance_rate": null,
     "enrollment_total": 1774,
     "intl_students": 239,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.bcm.edu/education/school-of-health-professions/genetic-counseling-program/admissions",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -44321,7 +44321,7 @@
     "acceptance_rate": 0.5128232437268351,
     "enrollment_total": 20626,
     "intl_students": 895,
-    "scholarships_url": null,
+    "scholarships_url": "https://admissions.web.baylor.edu/admission/international/financial-assistance-international-students",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -44418,7 +44418,7 @@
     "acceptance_rate": 0.8857996514233546,
     "enrollment_total": 11266,
     "intl_students": 639,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.tamucc.edu/cost-and-aid/scholarships/international-students.php",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -44443,7 +44443,7 @@
     "acceptance_rate": 0.888366055492455,
     "enrollment_total": 4124,
     "intl_students": 511,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.dbu.edu/financial-aid/aid-types/scholarships/academic-international.html",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -44614,7 +44614,7 @@
     "acceptance_rate": 0.9224470588235294,
     "enrollment_total": 13252,
     "intl_students": 460,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.etamu.edu/international/grad/scholarships/",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -45044,7 +45044,7 @@
     "acceptance_rate": 0.9813538352774832,
     "enrollment_total": 7047,
     "intl_students": 329,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.uiw.edu/admissions/internationaladmissions/scholarships.html",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -45648,7 +45648,7 @@
     "acceptance_rate": 0.8992355802640722,
     "enrollment_total": 4301,
     "intl_students": 257,
-    "scholarships_url": null,
+    "scholarships_url": "https://stthom.edu/admissions/",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -46332,7 +46332,7 @@
     "acceptance_rate": 0.4449276012014166,
     "enrollment_total": 12938,
     "intl_students": 632,
-    "scholarships_url": null,
+    "scholarships_url": "https://admissions.tcu.edu/afford/scholarship-aid/international.php",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -46429,7 +46429,7 @@
     "acceptance_rate": 0.9488817891373802,
     "enrollment_total": 5585,
     "intl_students": 386,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.utpb.edu/admissions-aid/scholarships/graduate-scholarships",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -46871,7 +46871,7 @@
     "acceptance_rate": null,
     "enrollment_total": 13167,
     "intl_students": 223,
-    "scholarships_url": null,
+    "scholarships_url": "https://international.utahtech.edu/prospective-faq/",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -46941,7 +46941,7 @@
     "acceptance_rate": null,
     "enrollment_total": 5577,
     "intl_students": 247,
-    "scholarships_url": null,
+    "scholarships_url": "https://snow.edu/international/scholarship.html",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -46991,7 +46991,7 @@
     "acceptance_rate": 0.9246801782377462,
     "enrollment_total": 28904,
     "intl_students": 550,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.usu.edu/admissions/international/undergraduate-costs",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -47065,7 +47065,7 @@
     "acceptance_rate": null,
     "enrollment_total": 32701,
     "intl_students": 864,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.weber.edu/financialaid/scholarships-new-international.html",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -47355,7 +47355,7 @@
     "acceptance_rate": 0.6530326479475275,
     "enrollment_total": 14476,
     "intl_students": 452,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.uvm.edu/studentfinancialservices/scholarships-prospective-out-state-resident-and-international-students",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -48012,7 +48012,7 @@
     "acceptance_rate": 0.9036423841059603,
     "enrollment_total": 23743,
     "intl_students": 761,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.odu.edu/admission/international/process/answers",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -48133,7 +48133,7 @@
     "acceptance_rate": 0.22195393759286774,
     "enrollment_total": 3722,
     "intl_students": 403,
-    "scholarships_url": null,
+    "scholarships_url": "https://financialaid.richmond.edu/undergraduate/apply/international.html",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -48826,7 +48826,7 @@
     "acceptance_rate": null,
     "enrollment_total": 6549,
     "intl_students": 520,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.edmonds.edu/international/scholarships.html",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -48921,7 +48921,7 @@
     "acceptance_rate": 0.816874072382692,
     "enrollment_total": 7470,
     "intl_students": 404,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.gonzaga.edu/admission/international-admission/costs-scholarships-international-students",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -48967,7 +48967,7 @@
     "acceptance_rate": null,
     "enrollment_total": 7967,
     "intl_students": 854,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.greenriver.edu/international/scholarships.html",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -49419,7 +49419,7 @@
     "acceptance_rate": null,
     "enrollment_total": 4477,
     "intl_students": 615,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.shoreline.edu/international/admission/default.aspx",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -49726,7 +49726,7 @@
     "acceptance_rate": 0.3814717658428828,
     "enrollment_total": 1561,
     "intl_students": 220,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.whitman.edu/admission-and-aid/applying-to-whitman/international-students/financial-aid",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -51016,7 +51016,7 @@
     "acceptance_rate": 0.8766901027582477,
     "enrollment_total": 6926,
     "intl_students": 343,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.uwstout.edu/academics/office-international-education/international-student-scholarships",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -51329,7 +51329,7 @@
     "acceptance_rate": 0.968795238861187,
     "enrollment_total": 10813,
     "intl_students": 586,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.uwyo.edu/sfa/scholarships/international/brown-and-gold-commitment.html",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -60242,7 +60242,7 @@
     "acceptance_rate": null,
     "enrollment_total": 983,
     "intl_students": 460,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.na.edu/admissions/undergraduate/scholarships/",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },
@@ -61620,7 +61620,7 @@
     "acceptance_rate": 0.6794254775154158,
     "enrollment_total": 19291,
     "intl_students": 243,
-    "scholarships_url": null,
+    "scholarships_url": "https://ung.edu/international-student-scholar-services/international-student-scholarships.php",
     "source": "NCES IPEDS HD2025, IC2025, C2025_A, EF2024A, ADM2024. Tuition and fees from https://nces.ed.gov/ipeds/complete-data-files/COST1_2024.zip",
     "checked": "2026-12-17"
   },

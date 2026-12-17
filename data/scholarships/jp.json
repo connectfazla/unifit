@@ -1,0 +1,916 @@
+[
+  {
+    "id": "sch-jp-hiroshima-university-igs-scholarship",
+    "name": "IGS Scholarship",
+    "provider": "university",
+    "university_id": "jp-hiroshima-university",
+    "countries": [
+      "jp"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "JPY 300,000 as a one-time first-year award",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.hiroshima-u.ac.jp/en/igs/fees-scholarships",
+    "checked": "2026-12-17",
+    "notes": "Integrated Global Studies students with non-Japanese nationality holding or applying for a student visa."
+  },
+  {
+    "id": "sch-jp-hokkaido-university-special-grant-for-self-supported-international-students",
+    "name": "Special Grant for Self-Supported International Students",
+    "provider": "university",
+    "university_id": "jp-hokkaido-university",
+    "countries": [
+      "jp"
+    ],
+    "levels": [
+      "phd"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "Tuition waiver",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.global.hokudai.ac.jp/admissions/scholarships/",
+    "checked": "2026-12-17",
+    "notes": "Eligible doctoral courses only. Recipients work as research assistants."
+  },
+  {
+    "id": "sch-jp-international-university-of-japan-s-nakayama-memorial-scholarship",
+    "name": "S. Nakayama Memorial Scholarship",
+    "provider": "university",
+    "university_id": "jp-international-university-of-japan",
+    "countries": [
+      "jp"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "30–100% tuition waiver depending on tier",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.iuj.ac.jp/admissions/cost/",
+    "checked": "2026-12-17",
+    "notes": "The Premium tier also includes JPY 250,000 toward admission and a JPY 100,000 monthly stipend. The 100 tier covers tuition only."
+  },
+  {
+    "id": "sch-jp-keio-university-keio-university-scholarship-for-undergraduate-students",
+    "name": "Keio University Scholarship for Undergraduate Students",
+    "provider": "university",
+    "university_id": "jp-keio-university",
+    "countries": [
+      "jp"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "JPY 250,000 or 500,000 per year",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.keio.ac.jp/en/sfc-pem/admission/financial-aid/undergrad/",
+    "checked": "2026-12-17",
+    "notes": "From the second year. Students may reapply each year."
+  },
+  {
+    "id": "sch-jp-keio-university-keio-university-degree-completion-scholarship",
+    "name": "Keio University Degree Completion Scholarship",
+    "provider": "university",
+    "university_id": "jp-keio-university",
+    "countries": [
+      "jp"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Average JPY 300,000 as a lump sum",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.keio.ac.jp/en/sfc-pem/admission/financial-aid/undergrad/",
+    "checked": "2026-12-17",
+    "notes": "Capped at the academic fees for that year."
+  },
+  {
+    "id": "sch-jp-kyoto-university-of-advanced-science-super-kuas-e-scholarship",
+    "name": "Super KUAS-E Scholarship",
+    "provider": "university",
+    "university_id": "jp-kyoto-university-of-advanced-science",
+    "countries": [
+      "jp"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "full",
+    "amount_text": "School and admission fees plus JPY 1,200,000 per year",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.kuas.ac.jp/en/admission/scholarship/",
+    "checked": "2026-12-17",
+    "notes": "Assessed using admission documents."
+  },
+  {
+    "id": "sch-jp-kyoto-university-of-advanced-science-kuas-e-scholarship",
+    "name": "KUAS-E Scholarship",
+    "provider": "university",
+    "university_id": "jp-kyoto-university-of-advanced-science",
+    "countries": [
+      "jp"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "20%, 50% or 100% reduction in school and admission fees",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.kuas.ac.jp/en/admission/scholarship/",
+    "checked": "2026-12-17",
+    "notes": "Undergraduate award tiers."
+  },
+  {
+    "id": "sch-jp-kyoto-university-of-advanced-science-kuas-e-postgraduate-scholarship",
+    "name": "KUAS-E Postgraduate Scholarship",
+    "provider": "university",
+    "university_id": "jp-kyoto-university-of-advanced-science",
+    "countries": [
+      "jp"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "30%, 50% or 100% reduction in school and admission fees",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.kuas.ac.jp/en/admission/scholarship/",
+    "checked": "2026-12-17",
+    "notes": "Check program restrictions for partial awards."
+  },
+  {
+    "id": "sch-jp-meiji-university-special-grant-for-privately-financed-international-students",
+    "name": "Special Grant for Privately Financed International Students",
+    "provider": "university",
+    "university_id": "jp-meiji-university",
+    "countries": [
+      "jp"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "Tuition for four years",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.meiji.ac.jp/cip/english/admissions/financial.html",
+    "checked": "2026-12-17",
+    "notes": "2026 entry, including the Global Japanese Studies English track. Annual review."
+  },
+  {
+    "id": "sch-jp-meiji-university-scholarship-for-privately-financed-international-students",
+    "name": "Scholarship for Privately Financed International Students",
+    "provider": "university",
+    "university_id": "jp-meiji-university",
+    "countries": [
+      "jp"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "stipend",
+    "amount_text": "JPY 50,000 per month",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://www.meiji.ac.jp/cip/english/admissions/financial.html",
+    "checked": "2026-12-17",
+    "notes": "Financial need. Apply after enrollment."
+  },
+  {
+    "id": "sch-jp-nagoya-university-g30-undergraduate-scholarship",
+    "name": "G30 Undergraduate Scholarship",
+    "provider": "university",
+    "university_id": "jp-nagoya-university",
+    "countries": [
+      "jp"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "full",
+    "amount_text": "Four years of tuition, registration fee reimbursement and a stipend",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://admissions.g30.nagoya-u.ac.jp/studentlife/scholarships/",
+    "checked": "2026-12-17",
+    "notes": "Registration is paid before reimbursement. Continuation criteria apply."
+  },
+  {
+    "id": "sch-jp-nagoya-university-of-commerce-and-business-pre-admission-tuition-reduction-scholarship",
+    "name": "Pre-Admission Tuition Reduction Scholarship",
+    "provider": "university",
+    "university_id": "jp-nagoya-university-of-commerce-and-business",
+    "countries": [
+      "jp"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "JPY 300,000, 600,000 or 900,000 per year",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.nucba.ac.jp/en/scholarship/scholar.html",
+    "checked": "2026-12-17",
+    "notes": "For academically outstanding applicants."
+  },
+  {
+    "id": "sch-jp-nagoya-university-of-commerce-and-business-international-baccalaureate-scholarship",
+    "name": "International Baccalaureate Scholarship",
+    "provider": "university",
+    "university_id": "jp-nagoya-university-of-commerce-and-business",
+    "countries": [
+      "jp"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "Minimum JPY 300,000 per year for the first two years",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.nucba.ac.jp/en/scholarship/scholar.html",
+    "checked": "2026-12-17",
+    "notes": "IB Diploma score of at least 32 out of 42."
+  },
+  {
+    "id": "sch-jp-ritsumeikan-asia-pacific-university-apu-tuition-reduction-scholarship",
+    "name": "APU Tuition Reduction Scholarship",
+    "provider": "university",
+    "university_id": "jp-ritsumeikan-asia-pacific-university",
+    "countries": [
+      "jp"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "30%, 50%, 65%, 80% or 100% of tuition",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://apu-admissions.jp/en/costs/",
+    "checked": "2026-12-17",
+    "notes": "International applicants for 2027 enrollment."
+  },
+  {
+    "id": "sch-jp-ritsumeikan-university-ritsumeikan-university-tuition-reduction-scheme",
+    "name": "Ritsumeikan University Tuition Reduction Scheme",
+    "provider": "university",
+    "university_id": "jp-ritsumeikan-university",
+    "countries": [
+      "jp"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "Up to 100% of first-year tuition",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://en.ritsumei.ac.jp/e-ug/financial_info/scholarships.html/?version=English",
+    "checked": "2026-12-17",
+    "notes": "2027 entry. Student residence status required. The scheme changes for 2028."
+  },
+  {
+    "id": "sch-jp-soka-university-undergraduate-international-student-designated-country-grant",
+    "name": "Undergraduate International Student Designated Country Grant",
+    "provider": "university",
+    "university_id": "jp-soka-university",
+    "countries": [
+      "jp"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": true,
+    "coverage": "partial",
+    "amount_text": "JPY 200,000 at enrollment or JPY 300,000 per year after enrollment",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.soka.ac.jp/en/campuslife/fees/",
+    "checked": "2026-12-17",
+    "notes": "Bangladesh is on the designated list. Separate criteria apply at and after enrollment. Verify the current round."
+  },
+  {
+    "id": "sch-jp-soka-university-makiguchi-foundation-for-education-tuition-fee-reduction-scholarship",
+    "name": "Makiguchi Foundation for Education Tuition Fee Reduction Scholarship",
+    "provider": "university",
+    "university_id": "jp-soka-university",
+    "countries": [
+      "jp"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "50% of tuition for one academic year",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.soka.ac.jp/en/campuslife/fees/",
+    "checked": "2026-12-17",
+    "notes": "International undergraduate admission. Income conditions and annual reapplication apply."
+  },
+  {
+    "id": "sch-jp-sophia-university-sophia-university-new-student-scholarship",
+    "name": "Sophia University New Student Scholarship",
+    "provider": "university",
+    "university_id": "jp-sophia-university",
+    "countries": [
+      "jp"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "One-third, half or full tuition for the first year",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://piloti.sophia.ac.jp/eng/scholarships1/scholraship_e0005/",
+    "checked": "2026-12-17",
+    "notes": "First-choice applicants with excellent grades and financial hardship. Apply with admission."
+  },
+  {
+    "id": "sch-jp-sophia-university-sophia-university-benefactors-adachi-scholarship",
+    "name": "Sophia University Benefactors’ Adachi Scholarship",
+    "provider": "university",
+    "university_id": "jp-sophia-university",
+    "countries": [
+      "jp"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "Full tuition and the education enhancement fee for the first year",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://piloti.sophia.ac.jp/eng/scholarships1/scholraship_e0005/",
+    "checked": "2026-12-17",
+    "notes": "First-choice applicants with excellent grades and financial hardship."
+  },
+  {
+    "id": "sch-jp-temple-university-japan-campus-diamond-scholarship",
+    "name": "Diamond Scholarship",
+    "provider": "university",
+    "university_id": "jp-temple-university-japan-campus",
+    "countries": [
+      "jp"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "50% of full-time tuition for the first two semesters, renewable at 100% for up to six more semesters",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.tuj.ac.jp/ug/cost-financial-aid/scholarships/for-incoming-students",
+    "checked": "2026-12-17",
+    "notes": "Summer or fall entry. Renewal requires a 3.2 GPA."
+  },
+  {
+    "id": "sch-jp-temple-university-japan-campus-deans-scholarship",
+    "name": "Dean’s Scholarship",
+    "provider": "university",
+    "university_id": "jp-temple-university-japan-campus",
+    "countries": [
+      "jp"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "Half of full-time tuition for two consecutive semesters",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.tuj.ac.jp/ug/cost-financial-aid/scholarships/for-incoming-students",
+    "checked": "2026-12-17",
+    "notes": "Requires a 3.0 GPA."
+  },
+  {
+    "id": "sch-jp-the-university-of-tokyo-university-of-tokyo-fellowship",
+    "name": "University of Tokyo Fellowship",
+    "provider": "university",
+    "university_id": "jp-the-university-of-tokyo",
+    "countries": [
+      "jp"
+    ],
+    "levels": [
+      "master",
+      "phd"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "stipend",
+    "amount_text": "JPY 200,000 per month",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://www.u-tokyo.ac.jp/en/prospective-students/fellowship.html",
+    "checked": "2026-12-17",
+    "notes": "Apply through the prospective or current graduate school."
+  },
+  {
+    "id": "sch-jp-tohoku-university-tuition-fee-reduction-or-exemption",
+    "name": "Tuition Fee Reduction or Exemption",
+    "provider": "university",
+    "university_id": "jp-tohoku-university",
+    "countries": [
+      "jp"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.tohoku.ac.jp/en/admissions/financial_aid.html",
+    "checked": "2026-12-17",
+    "notes": "For students facing financial difficulty."
+  },
+  {
+    "id": "sch-jp-tokyo-international-university-tiu-tuition-reduction-scholarship",
+    "name": "TIU Tuition Reduction Scholarship",
+    "provider": "university",
+    "university_id": "jp-tokyo-international-university",
+    "countries": [
+      "jp"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "30%, 50%, 80% or 100% of tuition",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.tiu.ac.jp/etrack/admissions/reductions/",
+    "checked": "2026-12-17",
+    "notes": "E-Track. Based on application strength."
+  },
+  {
+    "id": "sch-jp-yamanashi-gakuin-university-icla-merit-scholarship",
+    "name": "iCLA Merit Scholarship",
+    "provider": "university",
+    "university_id": "jp-yamanashi-gakuin-university",
+    "countries": [
+      "jp"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "25%, 50%, 75% or 100% of tuition, facility and equipment fees",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.icla.ygu.ac.jp/en/fees-funding/",
+    "checked": "2026-12-17",
+    "notes": "International College of Liberal Arts."
+  },
+  {
+    "id": "sch-jp-akita-international-university-aiu-honors-program-for-academic-achievement",
+    "name": "AIU Honors Program for Academic Achievement",
+    "provider": "university",
+    "university_id": "jp-akita-international-university",
+    "countries": [
+      "jp"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "JPY 100,000 once",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://web.aiu.ac.jp/en/campuslife/scholarship/",
+    "checked": "2026-12-17",
+    "notes": "For undergraduate study-abroad candidates with the highest semester GPA."
+  },
+  {
+    "id": "sch-jp-miyazaki-international-university-international-student-scholarship-program",
+    "name": "International Student Scholarship Program",
+    "provider": "university",
+    "university_id": "jp-miyazaki-international-university",
+    "countries": [
+      "jp"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "40% of first-year tuition and facilities fees, or 50% for certain partner routes",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.miu.ac.jp/english/admissionsinformation/fees_and_scholarships/",
+    "checked": "2026-12-17",
+    "notes": "Subsequent reductions depend on academic performance."
+  },
+  {
+    "id": "sch-jp-okayama-university-discovery-program-tuition-reduction",
+    "name": "Discovery Program Tuition Reduction",
+    "provider": "university",
+    "university_id": "jp-okayama-university",
+    "countries": [
+      "jp"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "Reduction to the tuition rate for Japanese students",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://discovery.okayama-u.ac.jp/en/prospective_students/s/",
+    "checked": "2026-12-17",
+    "notes": "International students in the Discovery Program for Global Learners."
+  },
+  {
+    "id": "sch-jp-rikkyo-university-rikkyo-promising-future-scholarship",
+    "name": "Rikkyo Promising Future Scholarship",
+    "provider": "university",
+    "university_id": "jp-rikkyo-university",
+    "countries": [
+      "jp"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://www.rikkyo.ac.jp/admissions/undergraduate/guidelines/mknpps000001yiyx-att/mknpps000001zh6g.pdf",
+    "checked": "2026-12-17",
+    "notes": "Apply during admissions. Selection runs alongside the entrance examination."
+  },
+  {
+    "id": "sch-jp-rikkyo-university-rikkyo-exceptional-student-scholarship",
+    "name": "Rikkyo Exceptional Student Scholarship",
+    "provider": "university",
+    "university_id": "jp-rikkyo-university",
+    "countries": [
+      "jp"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://www.rikkyo.ac.jp/admissions/undergraduate/guidelines/mknpps000001yiyx-att/mknpps000001zh6g.pdf",
+    "checked": "2026-12-17",
+    "notes": "International students may apply each year for years two to four. GPA and residence requirements apply."
+  },
+  {
+    "id": "sch-jp-nagaoka-university-of-technology-sdg-professional-course-scholarship",
+    "name": "SDG Professional Course Scholarship",
+    "provider": "university",
+    "university_id": "jp-nagaoka-university-of-technology",
+    "countries": [
+      "jp"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "stipend",
+    "amount_text": "JPY 80,000 per month",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.nagaokaut.ac.jp/e/globality/sdgp/",
+    "checked": "2026-12-17",
+    "notes": "Tentative university award for successful course applicants. Recipients cover travel and education fees."
+  },
+  {
+    "id": "sch-jp-toyohashi-university-of-technology-admission-and-tuition-fee-waiver",
+    "name": "Admission and Tuition Fee Waiver",
+    "provider": "university",
+    "university_id": "jp-toyohashi-university-of-technology",
+    "countries": [
+      "jp"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://www.tut.ac.jp/english/exam/applications/docs/2026_Master.pdf",
+    "checked": "2026-12-17",
+    "notes": "The 2026 guidelines describe an application for fee relief based on need and academic achievement."
+  },
+  {
+    "id": "sch-jp-doshisha-university-doshisha-merit-scholarship",
+    "name": "Doshisha Merit Scholarship",
+    "provider": "university",
+    "university_id": "jp-doshisha-university",
+    "countries": [
+      "jp"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "Up to full tuition",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://ila.doshisha.ac.jp/ila/en/admissions/fees_scholarships.html",
+    "checked": "2026-12-17",
+    "notes": "Student visa and academic conditions apply. All applicants are considered."
+  },
+  {
+    "id": "sch-jp-tokyo-university-of-the-arts-tuition-waiver-for-privately-financed-international-students",
+    "name": "Tuition Waiver for Privately Financed International Students",
+    "provider": "university",
+    "university_id": "jp-tokyo-university-of-the-arts",
+    "countries": [
+      "jp"
+    ],
+    "levels": [
+      "bachelor",
+      "master",
+      "phd"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "Full or half tuition",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": "Early April and early September",
+    "url": "https://www.geidai.ac.jp/english/wp-content/uploads/2026/07/NewTuitionWaiverProgram_Announcement__en.pdf",
+    "checked": "2026-12-17",
+    "notes": "Students enrolling from April 2027 with student residence status and no equivalent tuition support. Merit selection."
+  },
+  {
+    "id": "sch-jp-tokyo-university-of-the-arts-study-support-scholarship",
+    "name": "Study Support Scholarship",
+    "provider": "university",
+    "university_id": "jp-tokyo-university-of-the-arts",
+    "countries": [
+      "jp"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "stipend",
+    "amount_text": "JPY 50,000 per semester, JPY 100,000 per year",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://admissions.geidai.ac.jp/en/wp-content/uploads/2026/06/2027_finearts_gap_period1_en_guideline_0618.pdf",
+    "checked": "2026-12-17",
+    "notes": "The 2027 international MFA guide describes a financial need award for students below the tuition exemption academic threshold. Apply alongside the tuition exemption."
+  },
+  {
+    "id": "sch-jp-nara-institute-of-science-and-technology-naist-international-scholar-program",
+    "name": "NAIST International Scholar Program",
+    "provider": "university",
+    "university_id": "jp-nara-institute-of-science-and-technology",
+    "countries": [
+      "jp"
+    ],
+    "levels": [
+      "master",
+      "phd"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "Tuition and enrollment fees plus travel to Japan",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.naist.jp/en/international_students/current_students/privatelyfinanced/naist_international_scholar_program.html",
+    "checked": "2026-12-17",
+    "notes": "Privately financed students admitted through international special recommendation. Doctoral support lasts up to three years."
+  },
+  {
+    "id": "sch-jp-nara-institute-of-science-and-technology-enrollment-fee-and-tuition-exemption",
+    "name": "Enrollment Fee and Tuition Exemption",
+    "provider": "university",
+    "university_id": "jp-nara-institute-of-science-and-technology",
+    "countries": [
+      "jp"
+    ],
+    "levels": [
+      "master",
+      "phd"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://www.naist.jp/en/international_students/prospective_students/enrollment_fee.html",
+    "checked": "2026-12-17",
+    "notes": "Applicants facing financial difficulties must pass a screening process."
+  },
+  {
+    "id": "sch-jp-international-christian-university-icu-peace-bell-scholarship",
+    "name": "ICU Peace Bell Scholarship",
+    "provider": "university",
+    "university_id": "jp-international-christian-university",
+    "countries": [
+      "jp"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "Matriculation, tuition, facilities and dormitory admission fees plus campus housing except July and August",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://www.icu.ac.jp/en/admissions/finance/",
+    "checked": "2026-12-17",
+    "notes": "Listed for September English Language Based Admissions. Renewable for four years subject to eligibility."
+  },
+  {
+    "id": "sch-jp-international-christian-university-university-of-tomorrow-scholarship",
+    "name": "University of Tomorrow Scholarship",
+    "provider": "university",
+    "university_id": "jp-international-christian-university",
+    "countries": [
+      "jp"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "full",
+    "amount_text": "Matriculation, tuition, facilities, dormitory fees and living expenses for up to four years",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://www.icu.ac.jp/en/admissions/finance/",
+    "checked": "2026-12-17",
+    "notes": "September English Language Based Admissions. For students from UN-designated least developed countries facing economic or social barriers."
+  },
+  {
+    "id": "sch-jp-international-christian-university-icu-torch-relay-high-endeavor-scholarship",
+    "name": "ICU Torch Relay High Endeavor Scholarship",
+    "provider": "university",
+    "university_id": "jp-international-christian-university",
+    "countries": [
+      "jp"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "Matriculation and one term of tuition and facilities fees annually, or two terms under the Global Citizenship Quota",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://www.icu.ac.jp/en/admissions/finance/",
+    "checked": "2026-12-17",
+    "notes": "For applicants facing financial difficulties. Separate requirements apply to the Global Citizenship Quota. Renewable for up to four years."
+  },
+  {
+    "id": "sch-jp-international-christian-university-icu-scholarship-for-international-students",
+    "name": "ICU Scholarship for International Students",
+    "provider": "university",
+    "university_id": "jp-international-christian-university",
+    "countries": [
+      "jp"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "One-third or two-thirds of annual tuition and facilities fees",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://www.icu.ac.jp/en/admissions/finance/",
+    "checked": "2026-12-17",
+    "notes": "For enrolled international degree students. Selection is based on academic performance and financial need. Valid for one year."
+  },
+  {
+    "id": "sch-jp-tokyo-university-of-foreign-studies-tufs-fund-scholarship-for-international-students",
+    "name": "TUFS Fund Scholarship for International Students",
+    "provider": "university",
+    "university_id": "jp-tokyo-university-of-foreign-studies",
+    "countries": [
+      "jp"
+    ],
+    "levels": [
+      "bachelor",
+      "master",
+      "phd"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "stipend",
+    "amount_text": "JPY 30,000 per month for six months",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.tufs.ac.jp/student/tuition_scholarship/scholarship/scholarship01.html",
+    "checked": "2026-12-17",
+    "notes": "The university lists 10 undergraduate and 15 graduate places. Check current calls separately from exchange scholarships."
+  },
+  {
+    "id": "sch-jp-waseda-university-waseda-university-emergency-scholarship",
+    "name": "Waseda University Emergency Scholarship",
+    "provider": "university",
+    "university_id": "jp-waseda-university",
+    "countries": [
+      "jp"
+    ],
+    "levels": [
+      "bachelor",
+      "master",
+      "phd"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://www.waseda.jp/inst/scholarship/en/emergency/",
+    "checked": "2026-12-17",
+    "notes": "A sudden change in family finances in the past year and ability to graduate within the minimum course term are required. See the international guidelines for the relevant round."
+  }
+]

@@ -1,0 +1,1311 @@
+[
+  {
+    "id": "sch-us-stern-deans",
+    "name": "Stern Dean’s Scholarship",
+    "provider": "university",
+    "university_id": "us-193900",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "Full tuition and fees",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.stern.nyu.edu/programs-admissions/full-time-mba/financial-aid/scholarships",
+    "checked": "2026-12-17",
+    "notes": "For highly meritorious students entering the two-year full-time MBA."
+  },
+  {
+    "id": "sch-us-stern-faculty",
+    "name": "Stern Named Faculty Scholarship",
+    "provider": "university",
+    "university_id": "us-193900",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "Full tuition and fees",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.stern.nyu.edu/programs-admissions/full-time-mba/financial-aid/scholarships",
+    "checked": "2026-12-17",
+    "notes": "For the two-year full-time MBA. Recipients are paired with faculty members."
+  },
+  {
+    "id": "sch-us-stern-advancing-women",
+    "name": "Advancing Women in Business Scholarship",
+    "provider": "university",
+    "university_id": "us-193900",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "Full tuition and mandatory fees for two years",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.stern.nyu.edu/programs-admissions/full-time-mba/financial-aid/scholarships",
+    "checked": "2026-12-17",
+    "notes": "For full-time MBA applicants who demonstrate sustained commitment to advancing women in business."
+  },
+  {
+    "id": "sch-us-asu-new-american",
+    "name": "New American University Scholarship",
+    "provider": "university",
+    "university_id": "us-104151",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://admission.asu.edu/cost-aid/international",
+    "checked": "2026-12-17",
+    "notes": "For high-achieving international first-year and transfer students on F-1 visas."
+  },
+  {
+    "id": "sch-us-usc-merit",
+    "name": "USC Merit Scholarships",
+    "provider": "university",
+    "university_id": "us-123961",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Up to full tuition",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://admission.usc.edu/prospective-students/how-to-apply/international-students/",
+    "checked": "2026-12-17",
+    "notes": "International applicants must apply by the relevant admission deadline. Award range at https://admission.usc.edu/cost-and-financial-aid/scholarships/"
+  },
+  {
+    "id": "sch-us-northeastern-merit",
+    "name": "Northeastern Merit Scholarships",
+    "provider": "university",
+    "university_id": "us-167358",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://admissions.northeastern.edu/application-information/international-applicants/",
+    "checked": "2026-12-17",
+    "notes": "International applicants are considered with a complete admission application."
+  },
+  {
+    "id": "sch-us-bu-presidential",
+    "name": "Presidential Scholarship",
+    "provider": "university",
+    "university_id": "us-164988",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Half tuition each year",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": "1 December",
+    "url": "https://www.bu.edu/admissions/tuition-aid/scholarships-financial-aid/first-year-merit/",
+    "checked": "2026-12-17",
+    "notes": "For first-year students who demonstrate academic achievement and leadership. Half tuition applies from fall 2026 entry."
+  },
+  {
+    "id": "sch-us-johns-hopkins-merit",
+    "name": "Johns Hopkins Merit Scholarships",
+    "provider": "university",
+    "university_id": "us-162928",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://apply.jhu.edu/international-applicants/",
+    "checked": "2026-12-17",
+    "notes": "A limited number of awards recognise achievement in and outside the classroom."
+  },
+  {
+    "id": "sch-us-rady-mba",
+    "name": "Rady Full-Time MBA Merit Scholarships",
+    "provider": "university",
+    "university_id": "us-110680",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://rady.ucsd.edu/programs/mba/tuition-aid.html",
+    "checked": "2026-12-17",
+    "notes": "The published offer describes fall 2026 entrants. Confirm funding for subsequent intakes."
+  },
+  {
+    "id": "sch-us-wisconsin-king-morgridge",
+    "name": "King-Morgridge Scholars Program",
+    "provider": "university",
+    "university_id": "us-240444",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "full",
+    "amount_text": "Four years of tuition, fees, room and board, health insurance, airfare and a stipend",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": "1 November for Early Action, 15 November for the scholarship",
+    "url": "https://admissions.wisc.edu/international-scholarships/",
+    "checked": "2026-12-17",
+    "notes": "For first-time undergraduates with significant financial need and a commitment to poverty reduction. Bangladesh is an eligible secondary school location."
+  },
+  {
+    "id": "sch-us-unt-excellence",
+    "name": "UNT Excellence Scholarship",
+    "provider": "university",
+    "university_id": "us-227216",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Up to USD 12,000 per year",
+    "amount_usd_max": 12000,
+    "automatic": true,
+    "deadline_text": "Admission by 1 March 2027 for fall 2027",
+    "url": "https://financialaid.unt.edu/unt-excellence-scholarships",
+    "checked": "2026-12-17",
+    "notes": "For first-time freshmen. Award levels depend on class rank and unweighted high school GPA."
+  },
+  {
+    "id": "sch-us-haas-tahir",
+    "name": "Dr. Tahir Fellowship",
+    "provider": "university",
+    "university_id": "us-110635",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://mba.haas.berkeley.edu/costs-and-financial-aid/scholarships",
+    "checked": "2026-12-17",
+    "notes": "For international MBA students. Preference goes to those who completed their undergraduate studies in Asia."
+  },
+  {
+    "id": "sch-us-cornell-management",
+    "name": "MPS in Management Merit Scholarships",
+    "provider": "university",
+    "university_id": "us-190415",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://business.cornell.edu/admissions/graduate/mps-management/tuition-and-funding/",
+    "checked": "2026-12-17",
+    "notes": "Early applicants receive priority consideration at the SC Johnson College of Business."
+  },
+  {
+    "id": "sch-us-tepper-mba",
+    "name": "Tepper School MBA Scholarship",
+    "provider": "university",
+    "university_id": "us-211440",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.cmu.edu/tepper/programs/mba/admissions/tuition-and-scholarships-full-time-mba",
+    "checked": "2026-12-17",
+    "notes": "For full-time MBA students. The school considers the strength of the admission application."
+  },
+  {
+    "id": "sch-us-buffalo-flagship",
+    "name": "Flagship Scholarship",
+    "provider": "university",
+    "university_id": "us-196088",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.buffalo.edu/admissions/costs/scholarships.international.html",
+    "checked": "2026-12-17",
+    "notes": "For international first-year applicants. Renewable for up to four years subject to academic requirements."
+  },
+  {
+    "id": "sch-us-uc-davis-mba",
+    "name": "UC Davis Full-Time MBA Merit Scholarships",
+    "provider": "university",
+    "university_id": "us-110644",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://gsm.ucdavis.edu/full-time-mba/tuition-financial-aid",
+    "checked": "2026-12-17",
+    "notes": "Selection considers academic performance, professional promise and fit with the class."
+  },
+  {
+    "id": "sch-us-uchicago-merit",
+    "name": "University of Chicago Merit Scholarships",
+    "provider": "university",
+    "university_id": "us-144050",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Partial tuition or a lump sum",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://collegeadmissions.uchicago.edu/apply/first-year-applicants/international-applicants",
+    "checked": "2026-12-17",
+    "notes": "First-year applicants need no additional essay. Some awards are renewable."
+  },
+  {
+    "id": "sch-us-minnesota-global-excellence",
+    "name": "Global Excellence Scholarship",
+    "provider": "university",
+    "university_id": "us-174066",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://admissions.tc.umn.edu/cost-aid/cost-aid-scholarships/costs-scholarships-and-visas-international-students",
+    "checked": "2026-12-17",
+    "notes": "For first-year and transfer applicants who apply by the admission deadline."
+  },
+  {
+    "id": "sch-us-usf-green-gold-presidential",
+    "name": "Green and Gold Presidential Waiver Award",
+    "provider": "university",
+    "university_id": "us-137351",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "Up to USD 11,000 per year",
+    "amount_usd_max": 11000,
+    "automatic": true,
+    "deadline_text": "15 January 2027 for summer or fall 2027",
+    "url": "https://www.usf.edu/admissions/international/admission-information/cost-of-attendance/scholarships.aspx",
+    "checked": "2026-12-17",
+    "notes": "For first-year applicants. Applies to the non-resident portion of tuition."
+  },
+  {
+    "id": "sch-us-usf-green-gold-directors",
+    "name": "Green and Gold Directors Waiver Award",
+    "provider": "university",
+    "university_id": "us-137351",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "Up to USD 9,000 per year",
+    "amount_usd_max": 9000,
+    "automatic": true,
+    "deadline_text": "15 January 2027 for summer or fall 2027",
+    "url": "https://www.usf.edu/admissions/international/admission-information/cost-of-attendance/scholarships.aspx",
+    "checked": "2026-12-17",
+    "notes": "For first-year applicants. Applies to the non-resident portion of tuition."
+  },
+  {
+    "id": "sch-us-usf-green-gold-scholars",
+    "name": "Green and Gold Scholars Waiver Award",
+    "provider": "university",
+    "university_id": "us-137351",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "Up to USD 5,000 per year",
+    "amount_usd_max": 5000,
+    "automatic": true,
+    "deadline_text": "15 January 2027 for summer or fall 2027",
+    "url": "https://www.usf.edu/admissions/international/admission-information/cost-of-attendance/scholarships.aspx",
+    "checked": "2026-12-17",
+    "notes": "For first-year applicants. Applies to the non-resident portion of tuition."
+  },
+  {
+    "id": "sch-us-rutgers-international",
+    "name": "Rutgers–New Brunswick International Student Scholarships",
+    "provider": "university",
+    "university_id": "us-186380",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "USD 5,000–16,000 per year",
+    "amount_usd_max": 16000,
+    "automatic": true,
+    "deadline_text": "1 December for fall entry",
+    "url": "https://admissions.rutgers.edu/costs-and-aid/scholarships",
+    "checked": "2026-12-17",
+    "notes": "For admitted international students with valid non-immigrant visas."
+  },
+  {
+    "id": "sch-us-kellogg-jacobs",
+    "name": "Donald P. Jacobs International Scholarships",
+    "provider": "university",
+    "university_id": "us-147767",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.kellogg.northwestern.edu/admissions/financial-aid/ft-fin-aid/ft-scholarships/",
+    "checked": "2026-12-17",
+    "notes": "For international students in the two-year MBA and MMM programmes at Kellogg."
+  },
+  {
+    "id": "sch-us-ut-wilcox",
+    "name": "Jerry D. Wilcox Community Engagement Scholarship",
+    "provider": "university",
+    "university_id": "us-228778",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "USD 3,500 towards fall tuition",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": "1 March 2027 for fall 2027",
+    "url": "https://global.utexas.edu/isss/advising-services/scholarships",
+    "checked": "2026-12-17",
+    "notes": "Applicants need a GPA of at least 3.25, campus or community involvement and two full semesters at UT Austin by disbursement."
+  },
+  {
+    "id": "sch-us-houston-academic-excellence",
+    "name": "Academic Excellence Scholarship",
+    "provider": "university",
+    "university_id": "us-225511",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": "Priority by 2 November 2026",
+    "url": "https://www.uh.edu/undergraduate-admissions/apply/international/_files/international-scholarships-flyer.pdf",
+    "checked": "2026-12-17",
+    "notes": "For fall freshmen. Submit the complete admission file by the priority deadline."
+  },
+  {
+    "id": "sch-us-iu-bloomington-merit",
+    "name": "IU Bloomington International Freshman Merit Scholarships",
+    "provider": "university",
+    "university_id": "us-151351",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://bloomington.iu.edu/cost-aid/scholarships/apply/international/",
+    "checked": "2026-12-17",
+    "notes": "Incoming international first-year students can receive academic merit awards. Some named awards have country restrictions."
+  },
+  {
+    "id": "sch-us-uta-first-year",
+    "name": "UTA First-Year Merit Scholarships",
+    "provider": "university",
+    "university_id": "us-228769",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": "1 March",
+    "url": "https://www.uta.edu/admissions/apply/international-undergraduate/international-freshmen",
+    "checked": "2026-12-17",
+    "notes": "Submit your admission application and all required documents by the scholarship deadline."
+  },
+  {
+    "id": "sch-us-stanford-knight-hennessy",
+    "name": "Knight-Hennessy Scholars",
+    "provider": "university",
+    "university_id": "us-243744",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "master",
+      "phd"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "full",
+    "amount_text": "Tuition, associated fees, living and academic expenses and travel for up to three years",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": "2027 cohort closed. The 2028 application opens in June 2027.",
+    "url": "https://knight-hennessy.stanford.edu/program-overview/funding",
+    "checked": "2026-12-17",
+    "notes": "Apply separately for an eligible full-time Stanford graduate degree. Check the first-degree date requirement at https://knight-hennessy.stanford.edu/admission/before-you-apply/eligibility and application dates at https://knight-hennessy.stanford.edu/admission"
+  },
+  {
+    "id": "sch-us-fiu-gold-blue",
+    "name": "Gold and Blue Scholarships",
+    "provider": "university",
+    "university_id": "us-133951",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "USD 4,000–24,000 over four years for non-Florida residents",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": "16 December 2026 for overseas high schools",
+    "url": "https://admissions.fiu.edu/cost-and-aid/scholarships/",
+    "checked": "2026-12-17",
+    "notes": "For first-time college applicants. Eligible visas include F-1. Cannot be combined with other FIU merit aid."
+  },
+  {
+    "id": "sch-us-illinois-tech-international",
+    "name": "Illinois Tech International Undergraduate Scholarships",
+    "provider": "university",
+    "university_id": "us-145725",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "USD 60,000–80,000 over four years",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.iit.edu/admissions-aid/tuition-and-aid/scholarships/international-undergraduate-student-scholarships",
+    "checked": "2026-12-17",
+    "notes": "For first-year and transfer applicants. Academic achievement and community involvement count."
+  },
+  {
+    "id": "sch-us-cincinnati-outreach",
+    "name": "International Outreach Award",
+    "provider": "university",
+    "university_id": "us-201885",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "USD 5,000–15,000 per year at the main campus",
+    "amount_usd_max": 15000,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.admissions.uc.edu/information/international/finance/scholarship.html",
+    "checked": "2026-12-17",
+    "notes": "Applies only to the non-resident surcharge. First-year applicants need at least a 3.0 unweighted GPA. Transfer criteria differ."
+  },
+  {
+    "id": "sch-us-duke-karsh",
+    "name": "Karsh International Scholarship",
+    "provider": "university",
+    "university_id": "us-198419",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "full",
+    "amount_text": "Tuition, mandatory fees, room and board, additional demonstrated need and three summers of funding",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://ousf.duke.edu/merit-scholarships/karsh-international-scholars-program/",
+    "checked": "2026-12-17",
+    "notes": "Request financial aid with your Duke application. Strong academics and documented need are required. US dual citizens and previous bachelor’s degree holders are ineligible."
+  },
+  {
+    "id": "sch-us-washu-academic",
+    "name": "WashU Undergraduate Academic Scholarships",
+    "provider": "university",
+    "university_id": "us-179867",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Up to full tuition for four years",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://admissions.washu.edu/how-to-apply/first-year-international-applicants/",
+    "checked": "2026-12-17",
+    "notes": "Each undergraduate school reviews admission applications for academic awards."
+  },
+  {
+    "id": "sch-us-msu-non-resident",
+    "name": "MSU Non-resident Scholarship",
+    "provider": "university",
+    "university_id": "us-171100",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "USD 3,000–18,000",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://admissions.msu.edu/cost-aid/scholarships/international",
+    "checked": "2026-12-17",
+    "notes": "For incoming international first-year students. Award levels depend on academic performance and curriculum rigour."
+  },
+  {
+    "id": "sch-us-msu-honors-excellence",
+    "name": "Honors College Excellence Scholarship",
+    "provider": "university",
+    "university_id": "us-171100",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "USD 13,000 per year for eight semesters",
+    "amount_usd_max": 13000,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://admissions.msu.edu/cost-aid/scholarships/international",
+    "checked": "2026-12-17",
+    "notes": "Limited to selected Honors College invitees."
+  },
+  {
+    "id": "sch-us-mason-international",
+    "name": "George Mason International Merit Scholarships",
+    "provider": "university",
+    "university_id": "us-232186",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.gmu.edu/international/financial-aid",
+    "checked": "2026-12-17",
+    "notes": "For full-time F-1 students. Renewable for up to four years for freshmen and two for transfers."
+  },
+  {
+    "id": "sch-us-uic-kirstein",
+    "name": "Laurette Kirstein Scholarship",
+    "provider": "university",
+    "university_id": "us-145600",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "bachelor",
+      "master",
+      "phd"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://ois.uic.edu/programs/scholarships-and-awards/",
+    "checked": "2026-12-17",
+    "notes": "For full-time international students who have completed at least one semester at UIC with a cumulative GPA of 3.5 or above."
+  },
+  {
+    "id": "sch-us-virginia-tech-departmental",
+    "name": "Virginia Tech College and Departmental Merit Scholarships",
+    "provider": "university",
+    "university_id": "us-233921",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://finaid.vt.edu/undergraduate/international-students.html",
+    "checked": "2026-12-17",
+    "notes": "International applicants can access Scholarship Central after applying for admission. Some merit awards are available without a FAFSA. See https://finaid.vt.edu/university-scholarships-and-financial-aid-home-page-Virginia-Tech-Scholarships.html"
+  },
+  {
+    "id": "sch-us-stony-brook-global",
+    "name": "Global Excellence Scholarship",
+    "provider": "university",
+    "university_id": "us-196097",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.stonybrook.edu/commcms/finaid/scholarships/International",
+    "checked": "2026-12-17",
+    "notes": "For international high school seniors. Awards depend on academic qualifications and can renew for four consecutive years."
+  },
+  {
+    "id": "sch-us-yale-global-india",
+    "name": "Global Leaders from India MBA Scholarship",
+    "provider": "university",
+    "university_id": "us-130794",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "At least half of tuition",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://som.yale.edu/programs/mba/affording-your-mba/scholarships-yale-som",
+    "checked": "2026-12-17",
+    "notes": "Limited to full-time MBA candidates coming from India. Up to five awards per year."
+  },
+  {
+    "id": "sch-us-nc-state-merit",
+    "name": "NC State International Merit Scholarships",
+    "provider": "university",
+    "university_id": "us-199193",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://admissions.ncsu.edu/apply/international/first-year/",
+    "checked": "2026-12-17",
+    "notes": "Admitted students must apply through PACKASSIST."
+  },
+  {
+    "id": "sch-us-gw-merit",
+    "name": "George Washington University Merit Scholarships",
+    "provider": "university",
+    "university_id": "us-131469",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://undergraduate.admissions.gwu.edu/international-applicants",
+    "checked": "2026-12-17",
+    "notes": "Awards are communicated in the admission letter."
+  },
+  {
+    "id": "sch-us-webster-academic",
+    "name": "Webster Academic Scholarship",
+    "provider": "university",
+    "university_id": "us-179894",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.webster.edu/scholarship-applications.php",
+    "checked": "2026-12-17",
+    "notes": "Webster reviews international applicants’ high school scores and GPA."
+  },
+  {
+    "id": "sch-us-rochester-merit",
+    "name": "University of Rochester Merit Scholarships",
+    "provider": "university",
+    "university_id": "us-195030",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://admissions.rochester.edu/applying/international-students/",
+    "checked": "2026-12-17",
+    "notes": "No additional documentation is required for merit consideration."
+  },
+  {
+    "id": "sch-us-mit-sloan-fellowships",
+    "name": "MIT Sloan Merit Fellowships at Admission",
+    "provider": "university",
+    "university_id": "us-166683",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://mitsloan.mit.edu/mba/admissions/fellowships-assistantships",
+    "checked": "2026-12-17",
+    "notes": "For MBA applicants. Selection considers academic performance, professional achievements and potential contributions to the Sloan community."
+  },
+  {
+    "id": "sch-us-ucm-transfer-red-black",
+    "name": "Transfer Red and Black Scholarship",
+    "provider": "university",
+    "university_id": "us-176965",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "USD 1,000–2,000 per year",
+    "amount_usd_max": 2000,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.ucmo.edu/future-students/financing-your-education/scholarships/international-scholarships/index.php",
+    "checked": "2026-12-17",
+    "notes": "For eligible full-time transfer students with a cumulative college GPA of at least 3.0, starting in fall 2026 or later. Award levels at https://www.ucmo.edu/future-students/financing-your-education/scholarships/transfer-scholarships/index.php"
+  },
+  {
+    "id": "sch-us-syracuse-merit",
+    "name": "Syracuse Undergraduate Merit Scholarships",
+    "provider": "university",
+    "university_id": "us-196413",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.syracuse.edu/admissions-aid/apply/international/undergraduate/requirements/",
+    "checked": "2026-12-17",
+    "notes": "International undergraduate applicants are considered for merit funding."
+  },
+  {
+    "id": "sch-us-uconn-global-distinction",
+    "name": "Global Distinction Award",
+    "provider": "university",
+    "university_id": "us-129020",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": "1 December for priority consideration",
+    "url": "https://admissions.uconn.edu/cost-aid/scholarship/",
+    "checked": "2026-12-17",
+    "notes": "Renewable for four years. Selection considers academic achievement and leadership in and outside the classroom."
+  },
+  {
+    "id": "sch-us-uconn-global-leader",
+    "name": "Global Leader Award",
+    "provider": "university",
+    "university_id": "us-129020",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": "1 December for priority consideration",
+    "url": "https://admissions.uconn.edu/cost-aid/scholarship/",
+    "checked": "2026-12-17",
+    "notes": "Renewable for four years. Selection considers academic achievement and leadership in and outside the classroom."
+  },
+  {
+    "id": "sch-us-pitt-international",
+    "name": "International Freshmen Scholarships",
+    "provider": "university",
+    "university_id": "us-215293",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Up to USD 10,000 per year",
+    "amount_usd_max": 10000,
+    "automatic": true,
+    "deadline_text": "Complete your application by 1 February",
+    "url": "https://financialaid.pitt.edu/types-of-aid/scholarships/international-student-scholarships/",
+    "checked": "2026-12-17",
+    "notes": "Generally available for eight full-time undergraduate terms. Include a short answer, Common Application essay or personal statement."
+  },
+  {
+    "id": "sch-us-new-haven-deans",
+    "name": "Dean’s Scholarship",
+    "provider": "university",
+    "university_id": "us-129941",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Up to 50% tuition assistance",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": "Fall priority rounds on 30 March and 1 May. Spring rounds on 15 October and 15 November.",
+    "url": "https://www.newhaven.edu/admissions/graduate/graduate-assistantships-scholarships/index.php",
+    "checked": "2026-12-17",
+    "notes": "For full-time master’s applicants. Submit a complete admission packet for consideration."
+  },
+  {
+    "id": "sch-us-texas-tech-international-affairs",
+    "name": "International Affairs Undergraduate Scholarship",
+    "provider": "university",
+    "university_id": "us-229115",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Up to USD 1,000 for one academic year",
+    "amount_usd_max": 1000,
+    "automatic": false,
+    "deadline_text": "31 October 2026 for summer and fall 2027",
+    "url": "https://www.depts.ttu.edu/international/scholarships/",
+    "checked": "2026-12-17",
+    "notes": "For full-time undergraduates born outside the US who demonstrate financial need. Academic criteria differ for new and continuing students. Two references required."
+  },
+  {
+    "id": "sch-us-iowa-state-achievement",
+    "name": "International Merit Scholarship – Award of Achievement",
+    "provider": "university",
+    "university_id": "us-153603",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "USD 5,000–10,000 per year",
+    "amount_usd_max": 10000,
+    "automatic": false,
+    "deadline_text": "1 May for fall, 15 December for spring",
+    "url": "https://www.iastate.edu/admission-and-aid/admissions/international-admissions/international-merit-scholarships",
+    "checked": "2026-12-17",
+    "notes": "First-year applicants paying international tuition must complete the general and international scholarship applications in OneApp. Funding lasts up to eight semesters."
+  },
+  {
+    "id": "sch-us-iowa-state-distinction",
+    "name": "International Merit Scholarship – Award of Distinction",
+    "provider": "university",
+    "university_id": "us-153603",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "USD 2,000–4,000 per year",
+    "amount_usd_max": 4000,
+    "automatic": false,
+    "deadline_text": "1 May for fall, 15 December for spring",
+    "url": "https://www.iastate.edu/admission-and-aid/admissions/international-admissions/international-merit-scholarships",
+    "checked": "2026-12-17",
+    "notes": "First-year applicants paying international tuition must complete the general and international scholarship applications in OneApp. Funding lasts up to eight semesters."
+  },
+  {
+    "id": "sch-us-wichita-global-select",
+    "name": "Global Select Scholarship",
+    "provider": "university",
+    "university_id": "us-156125",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "bachelor",
+      "master",
+      "phd"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "Discount on academic tuition only",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.wichita.edu/admissions/international/undergraduate/globalselect.php",
+    "checked": "2026-12-17",
+    "notes": "For incoming international degree students. Minimum GPA is 3.0 for undergraduate applicants and 3.3 for graduates. Excludes online and certain fixed-fee programmes."
+  },
+  {
+    "id": "sch-us-emory-woodruff",
+    "name": "Woodruff Scholars Program",
+    "provider": "university",
+    "university_id": "us-139658",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Partial to full merit funding",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": "1 November for Early Decision I, 15 November for Early Decision II and Regular Decision",
+    "url": "https://apply.emory.edu/financial-aid/scholar-program",
+    "checked": "2026-12-17",
+    "notes": "First-year applicants must answer yes to the scholars question on the Emory application."
+  },
+  {
+    "id": "sch-us-delaware-international",
+    "name": "University of Delaware International Scholarships",
+    "provider": "university",
+    "university_id": "us-130943",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "USD 10,000–15,000 per year",
+    "amount_usd_max": 15000,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.udel.edu/apply/undergraduate-admissions/financing-your-degree/international-students/",
+    "checked": "2026-12-17",
+    "notes": "For first-year international applicants. Awards depend on availability."
+  },
+  {
+    "id": "sch-us-sjsu-global-spartan",
+    "name": "Global Spartan Scholarship",
+    "provider": "university",
+    "university_id": "us-122755",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://www.sjsu.edu/isss/resources/scholarships/index.php",
+    "checked": "2026-12-17",
+    "notes": "For incoming and continuing F-1 students with academic excellence, leadership, a commitment to international education and financial need."
+  },
+  {
+    "id": "sch-us-berklee-merit",
+    "name": "Berklee Merit-Based Scholarships",
+    "provider": "university",
+    "university_id": "us-164748",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.berklee.edu/admissions-and-financial-aid/scholarships",
+    "checked": "2026-12-17",
+    "notes": "Entering undergraduate and graduate students are considered during admission."
+  },
+  {
+    "id": "sch-us-stevens-merit",
+    "name": "Stevens International Merit Scholarships",
+    "provider": "university",
+    "university_id": "us-186867",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://www.stevens.edu/admissions/undergraduate-admissions/international-students",
+    "checked": "2026-12-17",
+    "notes": "Applicants seeking institutional scholarships must submit the CSS Profile to Stevens."
+  },
+  {
+    "id": "sch-us-depaul-graduate-presidential",
+    "name": "Graduate Presidential Scholarship for International Students",
+    "provider": "university",
+    "university_id": "us-144740",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "USD 12,000 over six quarters",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://csh.depaul.edu/admission/scholarships/grad-scholarships",
+    "checked": "2026-12-17",
+    "notes": "For selected full-time MS programmes in the College of Science and Health. Tuition only. Not renewable."
+  },
+  {
+    "id": "sch-us-darden-merit",
+    "name": "Darden Full-Time MBA Merit Scholarships",
+    "provider": "university",
+    "university_id": "us-234076",
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.darden.virginia.edu/mba/admissions/faq",
+    "checked": "2026-12-17",
+    "notes": "Admitted students are evaluated for competitive merit awards. International applicants are encouraged to apply in earlier rounds."
+  }
+]

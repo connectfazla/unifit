@@ -1,0 +1,4196 @@
+[
+  {
+    "id": "sch-gb-10007784-ucl-global-masters-scholarship-master",
+    "name": "UCL Global Master's Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007784",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£15,000",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.ucl.ac.uk/scholarships/ucl-global-masters-scholarship",
+    "checked": "2026-12-17",
+    "notes": "Some awards are reserved for specified countries."
+  },
+  {
+    "id": "sch-gb-10007784-ucl-global-undergraduate-scholarship-bachelor",
+    "name": "UCL Global Undergraduate Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007784",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "Full tuition, with maintenance for some recipients",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.ucl.ac.uk/scholarships/ucl-global-undergraduate-scholarship",
+    "checked": "2026-12-17",
+    "notes": "2026/27 reference terms. Check the next cycle before applying."
+  },
+  {
+    "id": "sch-gb-10007798-global-futures-scholarship-bachelor-master",
+    "name": "Global Futures Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007798",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.manchester.ac.uk/study/international/finance-and-scholarships/funding/global-futures-scholarship/",
+    "checked": "2026-12-17",
+    "notes": "Merit awards. Applicants must live in an eligible country."
+  },
+  {
+    "id": "sch-gb-10007144-uel-international-scholarship-bachelor-master",
+    "name": "UEL International Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007144",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£500–£5,000 off first-year tuition",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.uel.ac.uk/study/fees-funding/international-fees-funding/uel-international-scholarships",
+    "checked": "2026-12-17",
+    "notes": "Amount depends on the course. Foundation, pre-master's and franchised programmes are excluded."
+  },
+  {
+    "id": "sch-gb-10006840-postgraduate-high-fliers-scholarship-master",
+    "name": "Postgraduate High Fliers Scholarship",
+    "provider": "university",
+    "university_id": "gb-10006840",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£5,000",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.birmingham.ac.uk/study/international/fees/scholarships",
+    "checked": "2026-12-17",
+    "notes": null
+  },
+  {
+    "id": "sch-gb-10003270-global-leaders-scholarship-master",
+    "name": "Global Leaders Scholarship",
+    "provider": "university",
+    "university_id": "gb-10003270",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Up to 30% of tuition for Full-Time, Global Online and Weekend MBA or 40% for Executive MBA",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/",
+    "checked": "2026-12-17",
+    "notes": null
+  },
+  {
+    "id": "sch-gb-10007795-international-excellence-scholarships-bachelor",
+    "name": "International Excellence Scholarships",
+    "provider": "university",
+    "university_id": "gb-10007795",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£3,000, £6,000 or £16,000 in year one, or up to £8,000 a year for three years",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.leeds.ac.uk/international-scholarships",
+    "checked": "2026-12-17",
+    "notes": null
+  },
+  {
+    "id": "sch-gb-10007795-international-excellence-scholarships-master",
+    "name": "International Excellence Scholarships",
+    "provider": "university",
+    "university_id": "gb-10007795",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£3,000, £6,000 or £16,000",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.leeds.ac.uk/international-scholarships",
+    "checked": "2026-12-17",
+    "notes": null
+  },
+  {
+    "id": "sch-gb-10007795-international-regional-scholarships-bachelor",
+    "name": "International Regional Scholarships",
+    "provider": "university",
+    "university_id": "gb-10007795",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£5,000 fee reduction",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.leeds.ac.uk/international-scholarships",
+    "checked": "2026-12-17",
+    "notes": "Selected countries and regions only."
+  },
+  {
+    "id": "sch-gb-10007795-international-regional-scholarships-master",
+    "name": "International Regional Scholarships",
+    "provider": "university",
+    "university_id": "gb-10007795",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£6,000 fee reduction",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.leeds.ac.uk/international-scholarships",
+    "checked": "2026-12-17",
+    "notes": "Selected countries and regions only."
+  },
+  {
+    "id": "sch-gb-10007786-think-big-postgraduate-scholarships-master",
+    "name": "Think Big Postgraduate Scholarships",
+    "provider": "university",
+    "university_id": "gb-10007786",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£3,000, £6,500, £13,000 or £26,000 for the first year",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.bristol.ac.uk/international/fees-finance/scholarships/",
+    "checked": "2026-12-17",
+    "notes": null
+  },
+  {
+    "id": "sch-gb-10007786-think-big-undergraduate-scholarships-bachelor",
+    "name": "Think Big Undergraduate Scholarships",
+    "provider": "university",
+    "university_id": "gb-10007786",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£6,500 or £13,000 for up to four years",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.bristol.ac.uk/international/fees-finance/scholarships/",
+    "checked": "2026-12-17",
+    "notes": null
+  },
+  {
+    "id": "sch-gb-10004063-undergraduate-support-scheme-bachelor",
+    "name": "Undergraduate Support Scheme",
+    "provider": "university",
+    "university_id": "gb-10004063",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Usually £15,000–£25,000 per year",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.lse.ac.uk/study-at-lse/undergraduate/fees-and-funding/undergraduate-support-scheme",
+    "checked": "2026-12-17",
+    "notes": "Value depends on individual circumstances."
+  },
+  {
+    "id": "sch-gb-10007157-international-undergraduate-scholarship-2027-bachelor",
+    "name": "International Undergraduate Scholarship 2027",
+    "provider": "university",
+    "university_id": "gb-10007157",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£2,500 for each year",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://sheffield.ac.uk/international/fees-and-funding/scholarships/undergraduate",
+    "checked": "2026-12-17",
+    "notes": "Renewal requires a 60% average. Check the maximum duration."
+  },
+  {
+    "id": "sch-gb-10007775-global-excellence-scholarship-master",
+    "name": "Global Excellence Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007775",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£8,000",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.qmul.ac.uk/scholarships/items/global-excellence-scholarship-pgt-2027.html",
+    "checked": "2026-12-17",
+    "notes": "Postgraduate taught entry in September 2027. Check allocation and deposit deadlines."
+  },
+  {
+    "id": "sch-gb-10007775-global-merit-scholarship-master",
+    "name": "Global Merit Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007775",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£5,000",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.qmul.ac.uk/scholarships/items/global-merit-scholarship-pgt-2027.html",
+    "checked": "2026-12-17",
+    "notes": "Postgraduate taught entry in September 2027. Check allocation and deposit deadlines."
+  },
+  {
+    "id": "sch-gb-10007775-global-talent-scholarship-bachelor",
+    "name": "Global Talent Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007775",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Up to £20,000",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.qmul.ac.uk/scholarships/items/global-talent-scholarship-ug-2027.html",
+    "checked": "2026-12-17",
+    "notes": "September 2027 entry. Course exclusions apply."
+  },
+  {
+    "id": "sch-gb-10007154-international-postgraduate-scholarship-master",
+    "name": "International Postgraduate Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007154",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.nottingham.ac.uk/studywithus/international-applicants/scholarships-funding-finance/masters-scholarships.aspx",
+    "checked": "2026-12-17",
+    "notes": "Full-time master's programmes at UK campuses."
+  },
+  {
+    "id": "sch-gb-10007154-international-undergraduate-excellence-scholarships-bachelor",
+    "name": "International Undergraduate Excellence Scholarships",
+    "provider": "university",
+    "university_id": "gb-10007154",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.nottingham.ac.uk/studywithus/international-applicants/scholarships-funding-finance/undergraduate-scholarships.aspx",
+    "checked": "2026-12-17",
+    "notes": null
+  },
+  {
+    "id": "sch-gb-10006842-early-deposit-payment-award-master",
+    "name": "Early Deposit Payment Award",
+    "provider": "university",
+    "university_id": "gb-10006842",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£2,000 tuition discount",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": "Deposit by 11 June 2027",
+    "url": "https://www.liverpool.ac.uk/study/fees-and-funding/scholarships-and-bursaries/masters/",
+    "checked": "2026-12-17",
+    "notes": "September 2027 and January 2028 entrants."
+  },
+  {
+    "id": "sch-gb-10006842-liverpool-achievement-scholarship-for-india-master",
+    "name": "Liverpool Achievement Scholarship for India",
+    "provider": "university",
+    "university_id": "gb-10006842",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£5,000 tuition discount",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.liverpool.ac.uk/study/fees-and-funding/scholarships-and-bursaries/masters/",
+    "checked": "2026-12-17",
+    "notes": "High-achieving students from India."
+  },
+  {
+    "id": "sch-gb-10006842-liverpool-advancement-scholarship-master",
+    "name": "Liverpool Advancement Scholarship",
+    "provider": "university",
+    "university_id": "gb-10006842",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£5,000 tuition discount",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.liverpool.ac.uk/study/fees-and-funding/scholarships-and-bursaries/masters/",
+    "checked": "2026-12-17",
+    "notes": "January 2027. Indonesia, Malaysia, Nigeria, Pakistan, South Korea, Thailand, Turkey or Vietnam."
+  },
+  {
+    "id": "sch-gb-10006842-liverpool-attainment-scholarship-for-india-master",
+    "name": "Liverpool Attainment Scholarship for India",
+    "provider": "university",
+    "university_id": "gb-10006842",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£2,000 tuition discount",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.liverpool.ac.uk/study/fees-and-funding/scholarships-and-bursaries/masters/",
+    "checked": "2026-12-17",
+    "notes": "January 2027. Students from India meeting offer conditions."
+  },
+  {
+    "id": "sch-gb-10006842-liverpool-excellence-scholarship-for-postgraduates-master",
+    "name": "Liverpool Excellence Scholarship for Postgraduates",
+    "provider": "university",
+    "university_id": "gb-10006842",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£7,000 tuition discount",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.liverpool.ac.uk/study/fees-and-funding/scholarships-and-bursaries/masters/",
+    "checked": "2026-12-17",
+    "notes": "International students demonstrating outstanding academic achievement. January and September 2027 and January 2028."
+  },
+  {
+    "id": "sch-gb-10006842-liverpool-excellence-scholarship-for-undergraduates-bachelor",
+    "name": "Liverpool Excellence Scholarship for Undergraduates",
+    "provider": "university",
+    "university_id": "gb-10006842",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£7,500 tuition discount",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.liverpool.ac.uk/study/fees-and-funding/scholarships-and-bursaries/undergraduate/",
+    "checked": "2026-12-17",
+    "notes": "High-achieving international undergraduates."
+  },
+  {
+    "id": "sch-gb-10007792-exeter-excellence-postgraduate-taught-scholarships-master",
+    "name": "Exeter Excellence Postgraduate Taught Scholarships",
+    "provider": "university",
+    "university_id": "gb-10007792",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£15,000",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.exeter.ac.uk/study/funding/exeterexcellence/",
+    "checked": "2026-12-17",
+    "notes": "September 2027. An eligible programme offer is required."
+  },
+  {
+    "id": "sch-gb-10007792-exeter-excellence-undergraduate-scholarships-bachelor",
+    "name": "Exeter Excellence Undergraduate Scholarships",
+    "provider": "university",
+    "university_id": "gb-10007792",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£15,000 per year off tuition",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.exeter.ac.uk/study/funding/exeterexcellence/",
+    "checked": "2026-12-17",
+    "notes": "September 2027. An eligible programme offer is required."
+  },
+  {
+    "id": "sch-gb-10001883-global-access-scholarship-bachelor-master",
+    "name": "Global Access Scholarship",
+    "provider": "university",
+    "university_id": "gb-10001883",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.dmu.ac.uk/international/en/fees-and-scholarships/international-scholarships.aspx",
+    "checked": "2026-12-17",
+    "notes": "2026/27. Eligible full-time international students must meet the award conditions."
+  },
+  {
+    "id": "sch-gb-10007788-cambridge-trust-undergraduate-awards-bachelor",
+    "name": "Cambridge Trust Undergraduate Awards",
+    "provider": "university",
+    "university_id": "gb-10007788",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.undergraduate.study.cam.ac.uk/international-students/financial-support",
+    "checked": "2026-12-17",
+    "notes": "Overseas students must first be accepted by a Cambridge College. Most funding is partial and means-tested."
+  },
+  {
+    "id": "sch-gb-10007799-vice-chancellors-international-scholarships-bachelor",
+    "name": "Vice-Chancellor's International Scholarships",
+    "provider": "university",
+    "university_id": "gb-10007799",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£7,000 tuition fee award",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": "Throughout the academic year before the degree starts",
+    "url": "https://www.ncl.ac.uk/study/global-scholarships/",
+    "checked": "2026-12-17",
+    "notes": null
+  },
+  {
+    "id": "sch-gb-10004797-ntu-excellence-scholarships-bachelor-master",
+    "name": "NTU Excellence Scholarships",
+    "provider": "university",
+    "university_id": "gb-10004797",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Up to 50% off first-year fees, then £3,000 off each subsequent undergraduate year",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.ntu.ac.uk/international/scholarships",
+    "checked": "2026-12-17",
+    "notes": "Competitive awards."
+  },
+  {
+    "id": "sch-gb-10007155-chancellors-global-academic-merit-scholarship-bachelor-master",
+    "name": "Chancellor's Global Academic Merit Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007155",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£5,000 off first-year fees",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.port.ac.uk/form/chancellors-global-academic",
+    "checked": "2026-12-17",
+    "notes": null
+  },
+  {
+    "id": "sch-gb-10007776-international-excellence-scholarship-bachelor",
+    "name": "International Excellence Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007776",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Up to £4,000 per year for three years",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.roehampton.ac.uk/study/fees-and-funding/international-fees-and-financial-support/undergraduate-scholarships/",
+    "checked": "2026-12-17",
+    "notes": "High-achieving international bachelor's students."
+  },
+  {
+    "id": "sch-gb-10007776-international-excellence-scholarship-master",
+    "name": "International Excellence Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007776",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Up to £4,000 for one year",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.roehampton.ac.uk/international/undergraduate-scholarships/",
+    "checked": "2026-12-17",
+    "notes": "High-achieving international master's students."
+  },
+  {
+    "id": "sch-gb-10007156-global-gold-excellence-scholarship-bachelor-master",
+    "name": "Global Gold Excellence Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007156",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£3,500 per undergraduate year or £3,000 for postgraduate study",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.salford.ac.uk/international/scholarships/global-gold-excellence-scholarship",
+    "checked": "2026-12-17",
+    "notes": null
+  },
+  {
+    "id": "sch-gb-10007156-global-silver-excellence-scholarship-bachelor",
+    "name": "Global Silver Excellence Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007156",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£3,000 per undergraduate year",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.salford.ac.uk/international/scholarships/global-silver-excellence-scholarship",
+    "checked": "2026-12-17",
+    "notes": null
+  },
+  {
+    "id": "sch-gb-10007140-international-postgraduate-scholarship-master",
+    "name": "International Postgraduate Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007140",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£3,000",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.bcu.ac.uk/international/fees-costs-and-scholarships/pg-scholarships",
+    "checked": "2026-12-17",
+    "notes": null
+  },
+  {
+    "id": "sch-gb-10007140-international-undergraduate-scholarship-bachelor",
+    "name": "International Undergraduate Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007140",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£5,000",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.bcu.ac.uk/international/fees-costs-and-scholarships/scholarships",
+    "checked": "2026-12-17",
+    "notes": "2026/27. Full-time, self-funding students."
+  },
+  {
+    "id": "sch-gb-10007850-bath-global-excellence-scholarship-master",
+    "name": "Bath Global Excellence Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007850",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£10,000",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.bath.ac.uk/campaigns/bath-global-excellence-scholarship/",
+    "checked": "2026-12-17",
+    "notes": "Full-time taught master's entry in September 2027."
+  },
+  {
+    "id": "sch-gb-10007806-chancellors-international-scholarship-bachelor",
+    "name": "Chancellor's International Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007806",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£5,000",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": "30 April 2027 at 23:59",
+    "url": "https://www.sussex.ac.uk/study/fees-funding/undergraduate-scholarships/browse",
+    "checked": "2026-12-17",
+    "notes": "2027 entry. For excellent international applicants."
+  },
+  {
+    "id": "sch-gb-10007806-chancellors-international-scholarships-master",
+    "name": "Chancellor's International Scholarships",
+    "provider": "university",
+    "university_id": "gb-10007806",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£5,000",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": "11 June 2027 at 23:59",
+    "url": "https://www.sussex.ac.uk/study/fees-funding/masters-scholarships/browse",
+    "checked": "2026-12-17",
+    "notes": "International taught master's applicants."
+  },
+  {
+    "id": "sch-gb-10007794-glasgow-international-college-university-degree-progression-scholarship-bachelor",
+    "name": "Glasgow International College University Degree Progression Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007794",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£5,000 per year for up to three years",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.gla.ac.uk/scholarships/universityofglasgowglasgowinternationalcollegeuniversitydegreeprogressionscholarship/",
+    "checked": "2026-12-17",
+    "notes": "2027/28 progression from Glasgow International College. Based on foundation performance."
+  },
+  {
+    "id": "sch-gb-10007814-undergraduate-international-excellence-scholarship-bachelor",
+    "name": "Undergraduate International Excellence Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007814",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£10,000",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.cardiff.ac.uk/study/international/funding-and-fees/international-scholarships",
+    "checked": "2026-12-17",
+    "notes": null
+  },
+  {
+    "id": "sch-gb-10007814-vice-chancellors-postgraduate-international-scholarship-master",
+    "name": "Vice-Chancellor's Postgraduate International Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007814",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£4,000–£10,000",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.cardiff.ac.uk/study/international/funding-and-fees/international-scholarships",
+    "checked": "2026-12-17",
+    "notes": null
+  },
+  {
+    "id": "sch-gb-10007814-vice-chancellors-undergraduate-international-scholarship-bachelor",
+    "name": "Vice-Chancellor's Undergraduate International Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007814",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£3,500–£5,000",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.cardiff.ac.uk/study/international/funding-and-fees/international-scholarships",
+    "checked": "2026-12-17",
+    "notes": null
+  },
+  {
+    "id": "sch-gb-10001726-coventry-university-group-scholarship-bachelor-master",
+    "name": "Coventry University Group Scholarship",
+    "provider": "university",
+    "university_id": "gb-10001726",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£2,000 per eligible year",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.coventry.ac.uk/scholarships/",
+    "checked": "2026-12-17",
+    "notes": "Check the current Bangladesh recruitment pause before applying."
+  },
+  {
+    "id": "sch-gb-10007162-ual-international-postgraduate-10-000-scholarships-master",
+    "name": "UAL International Postgraduate £10,000 Scholarships",
+    "provider": "university",
+    "university_id": "gb-10007162",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£10,000 tuition fee waiver",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.arts.ac.uk/study-at-ual/fees-and-funding/scholarships-search",
+    "checked": "2026-12-17",
+    "notes": "Full-time or part-time taught master's study."
+  },
+  {
+    "id": "sch-gb-10007160-international-excellence-award-for-nursing-bachelor",
+    "name": "International Excellence Award for Nursing",
+    "provider": "university",
+    "university_id": "gb-10007160",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£5,000",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": "24 August 2027",
+    "url": "https://www.surrey.ac.uk/international/scholarships-and-fees",
+    "checked": "2026-12-17",
+    "notes": "Eligible international Nursing students."
+  },
+  {
+    "id": "sch-gb-10007167-york-international-undergraduate-scholarship-bachelor",
+    "name": "York International Undergraduate Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007167",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£5,000 for each year of full-time study",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.york.ac.uk/study/undergraduate/fees-funding/international/scholarships/",
+    "checked": "2026-12-17",
+    "notes": "2027/28. Limited to the listed countries."
+  },
+  {
+    "id": "sch-gb-10007759-international-community-scholarship-bachelor",
+    "name": "International Community Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007759",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£9,000 spread across the degree",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.aston.ac.uk/international-students/international-fees-and-funding/international-scholarships/",
+    "checked": "2026-12-17",
+    "notes": "September 2027 undergraduate entry."
+  },
+  {
+    "id": "sch-gb-10007759-international-community-scholarship-master",
+    "name": "International Community Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007759",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£4,000 off tuition",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.aston.ac.uk/international-students/international-fees-and-funding/international-scholarships/",
+    "checked": "2026-12-17",
+    "notes": "January 2027 entry. A deposit deadline applies."
+  },
+  {
+    "id": "sch-gb-10007759-sir-adrian-cadbury-chancellors-scholarship-bachelor-master",
+    "name": "Sir Adrian Cadbury Chancellor's Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007759",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£10,000 fee reduction",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.aston.ac.uk/international-students/international-fees-and-funding/international-scholarships/",
+    "checked": "2026-12-17",
+    "notes": "Check the application date and statement requirements for the intake."
+  },
+  {
+    "id": "sch-gb-10007158-75th-anniversary-global-postgraduate-excellence-scholarships-master",
+    "name": "75th Anniversary Global Postgraduate Excellence Scholarships",
+    "provider": "university",
+    "university_id": "gb-10007158",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£7,000 tuition fee reduction",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": "31 July 2027",
+    "url": "https://www.southampton.ac.uk/study/fees-funding/scholarships/global-excellence",
+    "checked": "2026-12-17",
+    "notes": "Full-time postgraduate taught courses."
+  },
+  {
+    "id": "sch-gb-10000886-deans-global-talent-awards-master",
+    "name": "Deans' Global Talent Awards",
+    "provider": "university",
+    "university_id": "gb-10000886",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£500–£1,000",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.brighton.ac.uk/international/applying-here/fees-and-scholarships/funding/index.aspx",
+    "checked": "2026-12-17",
+    "notes": "January 2027 only. Amount varies by academic school."
+  },
+  {
+    "id": "sch-gb-10000291-international-postgraduate-scholarship-master",
+    "name": "International Postgraduate Scholarship",
+    "provider": "university",
+    "university_id": "gb-10000291",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Up to £4,000",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.aru.ac.uk/international/international-scholarships/international-postgraduate-scholarship",
+    "checked": "2026-12-17",
+    "notes": "Eligibility and value depend on qualifications and course."
+  },
+  {
+    "id": "sch-gb-10007823-global-vice-chancellors-award-bachelor-master-phd",
+    "name": "Global Vice-Chancellor’s Award",
+    "provider": "university",
+    "university_id": "gb-10007823",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor",
+      "master",
+      "phd"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£3,000 off first-year tuition",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.edgehill.ac.uk/departments/support/international/fees-and-scholarships/",
+    "checked": "2026-12-17",
+    "notes": "2026/27, eligible full-time Ormskirk courses. Sponsorship and programme exclusions apply."
+  },
+  {
+    "id": "sch-gb-10007801-international-welcome-to-plymouth-scholarship-bachelor",
+    "name": "International Welcome to Plymouth Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007801",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.plymouth.ac.uk/study/funding/international/undergraduate",
+    "checked": "2026-12-17",
+    "notes": null
+  },
+  {
+    "id": "sch-gb-10007801-international-welcome-to-plymouth-scholarship-master",
+    "name": "International Welcome to Plymouth Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007801",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£4,000 off first-year tuition",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.plymouth.ac.uk/study/funding/international/postgraduate",
+    "checked": "2026-12-17",
+    "notes": "Postgraduate taught students must meet their offer conditions."
+  },
+  {
+    "id": "sch-gb-10007141-international-veterinary-excellence-scholarship-bachelor",
+    "name": "International Veterinary Excellence Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007141",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£5,000",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.lancashire.ac.uk/study/fees-and-finance/bursaries-and-scholarships/veterinary-excellence",
+    "checked": "2026-12-17",
+    "notes": "2027/28 veterinary entry."
+  },
+  {
+    "id": "sch-gb-10007149-international-undergraduate-fee-waivers-bachelor",
+    "name": "International Undergraduate Fee Waivers",
+    "provider": "university",
+    "university_id": "gb-10007149",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£2,000 annual fee waiver",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.hull.ac.uk/study/undergraduate/fees-and-funding/scholarships-and-awards/international-undergraduate-fee-waivers",
+    "checked": "2026-12-17",
+    "notes": "Selected countries only."
+  },
+  {
+    "id": "sch-gb-10007767-postgraduate-global-scholarship-master",
+    "name": "Postgraduate Global Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007767",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£3,000–£5,000 one-off tuition discount",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.keele.ac.uk/study/postgraduatestudy/tuitionfeesandfunding/postgraduatefunding/postgraduatebursariesandscholarshipsinternational/",
+    "checked": "2026-12-17",
+    "notes": "Based on academic achievement."
+  },
+  {
+    "id": "sch-gb-10007767-undergraduate-global-scholarship-bachelor",
+    "name": "Undergraduate Global Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007767",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£3,000 tuition discount",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.keele.ac.uk/study/undergraduate/tuitionfeesandfunding/undergraduatefunding/undergraduatebursariesandscholarshipsinternationalstudents/",
+    "checked": "2026-12-17",
+    "notes": "Based on academic achievement."
+  },
+  {
+    "id": "sch-gb-10007768-undergraduate-international-excellence-scholarship-bachelor",
+    "name": "Undergraduate International Excellence Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007768",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£3,000 fee reduction per year",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.lancaster.ac.uk/study/fees-and-funding/scholarships-and-bursaries/undergraduate-international-excellence-scholarship/",
+    "checked": "2026-12-17",
+    "notes": null
+  },
+  {
+    "id": "sch-gb-10007787-international-undergraduate-high-achiever-scholarship-bachelor",
+    "name": "International Undergraduate High Achiever Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007787",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£2,500",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.buckingham.ac.uk/study/fees-and-funding/scholarships/international-undergraduate-high-achiever-scholarship/",
+    "checked": "2026-12-17",
+    "notes": null
+  },
+  {
+    "id": "sch-gb-10001478-bayes-business-school-international-excellence-scholarship-bachelor",
+    "name": "Bayes Business School International Excellence Scholarship",
+    "provider": "university",
+    "university_id": "gb-10001478",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.citystgeorges.ac.uk/prospective-students/finance/funding",
+    "checked": "2026-12-17",
+    "notes": "Merit award for overseas students applying to Bayes undergraduate courses."
+  },
+  {
+    "id": "sch-gb-10001478-bayes-masters-scholarships-and-discounts-master",
+    "name": "Bayes Master's Scholarships and Discounts",
+    "provider": "university",
+    "university_id": "gb-10001478",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.citystgeorges.ac.uk/prospective-students/finance/funding",
+    "checked": "2026-12-17",
+    "notes": "Bayes Business School MSc students. Criteria vary by award."
+  },
+  {
+    "id": "sch-gb-10001478-city-star-scholarship-master",
+    "name": "City Star Scholarship",
+    "provider": "university",
+    "university_id": "gb-10001478",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Fee waiver",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.citystgeorges.ac.uk/prospective-students/finance/funding",
+    "checked": "2026-12-17",
+    "notes": "For eligible School of Science and Technology undergraduates progressing to a taught master's."
+  },
+  {
+    "id": "sch-gb-10001143-cccu-international-student-scholarship-bachelor-master",
+    "name": "CCCU International Student Scholarship",
+    "provider": "university",
+    "university_id": "gb-10001143",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£4,500 across a three-year undergraduate degree or £1,500 per postgraduate year",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.canterbury.ac.uk/study-here/fees-and-funding/scholarships-and-bursaries/international-student-scholarship",
+    "checked": "2026-12-17",
+    "notes": null
+  },
+  {
+    "id": "sch-gb-10007822-cranfield-excellence-international-scholarships-master",
+    "name": "Cranfield Excellence International Scholarships",
+    "provider": "university",
+    "university_id": "gb-10007822",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£10,000 or £15,000",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": "1 October 2026",
+    "url": "https://www.cranfield.ac.uk/som/funding/international-scholarships",
+    "checked": "2026-12-17",
+    "notes": "January 2027 intake. The published deadline has passed."
+  },
+  {
+    "id": "sch-gb-10003861-international-student-scholarship-bachelor-master-phd",
+    "name": "International Student Scholarship",
+    "provider": "university",
+    "university_id": "gb-10003861",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor",
+      "master",
+      "phd"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£1,000 per undergraduate year, £3,000 in the first postgraduate year or £1,500 per research year",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.leedsbeckett.ac.uk/scholarships/international-general-scholarship/",
+    "checked": "2026-12-17",
+    "notes": "Check eligibility by country."
+  },
+  {
+    "id": "sch-gb-10003861-lbu-global-award-scholarship-master",
+    "name": "LBU Global Award Scholarship",
+    "provider": "university",
+    "university_id": "gb-10003861",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "Full tuition fee waiver and university accommodation",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.leedsbeckett.ac.uk/scholarships/lbu-global-award-scholarship/",
+    "checked": "2026-12-17",
+    "notes": null
+  },
+  {
+    "id": "sch-gb-10005790-transform-together-scholarships-bachelor-master",
+    "name": "Transform Together Scholarships",
+    "provider": "university",
+    "university_id": "gb-10005790",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "50% tuition fee waiver",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.shu.ac.uk/funding/scholarships-and-bursaries/transform-together-scholarships",
+    "checked": "2026-12-17",
+    "notes": "Full-time undergraduate or taught postgraduate study. January 2027 applications have closed."
+  },
+  {
+    "id": "sch-gb-10000961-vice-chancellors-postgraduate-international-excellence-award-master",
+    "name": "Vice-Chancellor's Postgraduate International Excellence Award",
+    "provider": "university",
+    "university_id": "gb-10000961",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£6,000 towards tuition",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.brunel.ac.uk/international/scholarships",
+    "checked": "2026-12-17",
+    "notes": null
+  },
+  {
+    "id": "sch-gb-10004775-international-pg-scholarship-master",
+    "name": "International PG Scholarship",
+    "provider": "university",
+    "university_id": "gb-10004775",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£2,000",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://norwichuni.ac.uk/international-students/fees-finance-scholarships/",
+    "checked": "2026-12-17",
+    "notes": null
+  },
+  {
+    "id": "sch-gb-10004775-international-ug-scholarship-bachelor",
+    "name": "International UG Scholarship",
+    "provider": "university",
+    "university_id": "gb-10004775",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£2,000",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://norwichuni.ac.uk/international-students/fees-finance-scholarships/",
+    "checked": "2026-12-17",
+    "notes": null
+  },
+  {
+    "id": "sch-gb-10004775-vice-chancellors-pg-scholarship-master",
+    "name": "Vice-Chancellor’s PG Scholarship",
+    "provider": "university",
+    "university_id": "gb-10004775",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£3,500",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://norwichuni.ac.uk/international-students/fees-finance-scholarships/",
+    "checked": "2026-12-17",
+    "notes": null
+  },
+  {
+    "id": "sch-gb-10004775-vice-chancellors-ug-scholarship-bachelor",
+    "name": "Vice-Chancellor’s UG Scholarship",
+    "provider": "university",
+    "university_id": "gb-10004775",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£5,000",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://norwichuni.ac.uk/international-students/fees-finance-scholarships/",
+    "checked": "2026-12-17",
+    "notes": null
+  },
+  {
+    "id": "sch-gb-10005553-royal-holloway-international-masters-scholarship-master",
+    "name": "Royal Holloway International Masters Scholarship",
+    "provider": "university",
+    "university_id": "gb-10005553",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£2,000–£4,000 tuition reduction",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.royalholloway.ac.uk/studying-here/fees-and-funding/scholarships/royal-holloway-international-masters-scholarship",
+    "checked": "2026-12-17",
+    "notes": "Selected countries. September 2027 and January 2028."
+  },
+  {
+    "id": "sch-gb-10007164-uwe-bristol-global-success-scholarship-bachelor",
+    "name": "UWE Bristol Global Success Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007164",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Up to £9,000 over three years",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.uwe.ac.uk/courses/funding/scholarships-and-bursaries/uwe-bristol-global-success-scholarship",
+    "checked": "2026-12-17",
+    "notes": null
+  },
+  {
+    "id": "sch-gb-10004351-regional-awards-bachelor-master",
+    "name": "Regional Awards",
+    "provider": "university",
+    "university_id": "gb-10004351",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Around £2,000 off first-year tuition",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.mdx.ac.uk/international/course-fees-and-costs-for-international-students/scholarship-information-for-international-students/",
+    "checked": "2026-12-17",
+    "notes": "Regional and academic criteria apply."
+  },
+  {
+    "id": "sch-gb-10007713-undergraduate-international-scholarship-bachelor",
+    "name": "Undergraduate International Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007713",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£1,000",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.yorksj.ac.uk/international/funding-opportunities/",
+    "checked": "2026-12-17",
+    "notes": "York campus. International fee payers excluding UK nationals."
+  },
+  {
+    "id": "sch-gb-10007151-global-postgraduate-scholarship-master",
+    "name": "Global Postgraduate Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007151",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£2,000 off first-year tuition",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.lincoln.ac.uk/studywithus/scholarshipsandbursaries/globalpostgraduatescholarship/",
+    "checked": "2026-12-17",
+    "notes": "September 2026 and January 2027."
+  },
+  {
+    "id": "sch-gb-10007151-international-undergraduate-scholarship-bachelor",
+    "name": "International Undergraduate Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007151",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£2,000 tuition discount for each year",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.lincoln.ac.uk/studywithus/scholarshipsandbursaries/globalundergraduatescholarship/",
+    "checked": "2026-12-17",
+    "notes": "September 2027."
+  },
+  {
+    "id": "sch-gb-10005127-great-scholarship-for-china-master",
+    "name": "GREAT Scholarship for China",
+    "provider": "university",
+    "university_id": "gb-10005127",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£10,000 off international tuition",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.aup.ac.uk/international/great-scholarship",
+    "checked": "2026-12-17",
+    "notes": "2027 entry. Candidates from China studying full-time for one postgraduate year."
+  },
+  {
+    "id": "sch-gb-10003956-gold-scholarship-bachelor-master",
+    "name": "Gold Scholarship",
+    "provider": "university",
+    "university_id": "gb-10003956",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£2,000 off first-year tuition",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.hope.ac.uk/international/feesandscholarships/scholarships/",
+    "checked": "2026-12-17",
+    "notes": "2027/28. Restricted to listed passport countries and territories."
+  },
+  {
+    "id": "sch-gb-10007139-international-non-eu-merit-scholarship-bachelor",
+    "name": "International Non-EU Merit Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007139",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Up to £3,000 for each year with progression",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.worcester.ac.uk/study/International/international-applicants/fees-scholarships-and-loans/",
+    "checked": "2026-12-17",
+    "notes": "Full-time undergraduate study. Based on academic achievement."
+  },
+  {
+    "id": "sch-gb-10007139-international-non-eu-merit-scholarship-master",
+    "name": "International Non-EU Merit Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007139",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Up to £3,000 for each year with progression",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.worcester.ac.uk/study/International/international-applicants/fees-scholarships-and-loans/",
+    "checked": "2026-12-17",
+    "notes": "Full-time postgraduate study. Based on academic achievement."
+  },
+  {
+    "id": "sch-gb-10007166-academic-excellence-undergraduate-scholarship-bachelor",
+    "name": "Academic Excellence Undergraduate Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007166",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£5,000 in year one and £2,000 in each of years two and three",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.wlv.ac.uk/international/international-fees-scholarships",
+    "checked": "2026-12-17",
+    "notes": null
+  },
+  {
+    "id": "sch-gb-10004078-global-success-scholarship-bachelor-master",
+    "name": "Global Success Scholarship",
+    "provider": "university",
+    "university_id": "gb-10004078",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Up to £4,000 in the first year",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.lsbu.ac.uk/international/fees-and-funding/scholarships",
+    "checked": "2026-12-17",
+    "notes": "Subject-dependent. Requires offer acceptance and a deposit by the deadline. Check Bangladesh restrictions."
+  },
+  {
+    "id": "sch-gb-10004078-vice-chancellors-international-merit-award-bachelor",
+    "name": "Vice-Chancellor’s International Merit Award",
+    "provider": "university",
+    "university_id": "gb-10004078",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£2,000 per academic year",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.lsbu.ac.uk/international/fees-and-funding/scholarships",
+    "checked": "2026-12-17",
+    "notes": "Requires grades equivalent to AAB or above at A-level. Check the Bangladesh application restrictions."
+  },
+  {
+    "id": "sch-gb-10004113-undergraduate-excellence-scholarships-bachelor",
+    "name": "Undergraduate Excellence Scholarships",
+    "provider": "university",
+    "university_id": "gb-10004113",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Up to £3,000",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.lboro.ac.uk/study/undergraduate/fees-funding/scholarships/",
+    "checked": "2026-12-17",
+    "notes": null
+  },
+  {
+    "id": "sch-gb-10004113-undergraduate-future-leaders-scholarship-bachelor",
+    "name": "Undergraduate Future Leaders Scholarship",
+    "provider": "university",
+    "university_id": "gb-10004113",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£10,000 tuition fee discount",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.lboro.ac.uk/study/undergraduate/fees-funding/scholarships/",
+    "checked": "2026-12-17",
+    "notes": null
+  },
+  {
+    "id": "sch-gb-10005389-international-hardship-bursary-bachelor",
+    "name": "International Hardship Bursary",
+    "provider": "university",
+    "university_id": "gb-10005389",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.ravensbourne.ac.uk/bursaries-and-scholarships",
+    "checked": "2026-12-17",
+    "notes": "Small discretionary payments or food vouchers for current 2026/27 international undergraduate students facing an unexpected financial crisis."
+  },
+  {
+    "id": "sch-gb-10006022-solent-international-pioneers-scholarship-bachelor",
+    "name": "Solent International Pioneers Scholarship",
+    "provider": "university",
+    "university_id": "gb-10006022",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£2,000 off first-year tuition",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": "19 August 2026",
+    "url": "https://www.solent.ac.uk/finance/scholarships-and-bursaries/solent-international-pioneers-scholarship",
+    "checked": "2026-12-17",
+    "notes": "September 2026 entry. Applications closed."
+  },
+  {
+    "id": "sch-gb-10006022-solent-postgraduate-taught-international-excellence-scholarship-master",
+    "name": "Solent Postgraduate Taught International Excellence Scholarship",
+    "provider": "university",
+    "university_id": "gb-10006022",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£1,500 fee reduction",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.solent.ac.uk/finance/scholarships-and-bursaries/solent-postgraduate-taught-international-excellence-scholarship",
+    "checked": "2026-12-17",
+    "notes": "January and September 2027."
+  },
+  {
+    "id": "sch-gb-10003957-ljmu-international-scholarships-bachelor-master",
+    "name": "LJMU International Scholarships",
+    "provider": "university",
+    "university_id": "gb-10003957",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£3,000–£4,500 off tuition",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.ljmu.ac.uk/international/thinking-of-applying/international-scholarships",
+    "checked": "2026-12-17",
+    "notes": "Check eligibility for each award."
+  },
+  {
+    "id": "sch-gb-10007148-international-merit-scholarship-bachelor-master",
+    "name": "International Merit Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007148",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Up to £4,000",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.hud.ac.uk/international/scholarships/",
+    "checked": "2026-12-17",
+    "notes": null
+  },
+  {
+    "id": "sch-gb-10000571-international-recruitment-office-scholarship-bachelor-master",
+    "name": "International Recruitment Office Scholarship",
+    "provider": "university",
+    "university_id": "gb-10000571",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£2,000 at Bath-based campuses",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.bathspa.ac.uk/students/student-finance/scholarships-and-bursaries/international-recruitment-office-scholarship/",
+    "checked": "2026-12-17",
+    "notes": "Check campus and course eligibility. Bangladesh recruitment restrictions apply."
+  },
+  {
+    "id": "sch-gb-10006566-international-tuition-fee-bursary-bachelor-master",
+    "name": "International Tuition Fee Bursary",
+    "provider": "university",
+    "university_id": "gb-10006566",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Up to £5,000 off tuition",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.uwl.ac.uk/international/fees-and-funding-international-students/international-scholarships-and-bursaries",
+    "checked": "2026-12-17",
+    "notes": null
+  },
+  {
+    "id": "sch-gb-10000975-vice-chancellors-international-student-scholarship-bachelor-master",
+    "name": "Vice Chancellor’s International Student Scholarship",
+    "provider": "university",
+    "university_id": "gb-10000975",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£1,500 undergraduate or £3,000 postgraduate in year one",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.bucks.ac.uk/life/fees-and-funding/financial-support-bursaries-and-scholarships/international",
+    "checked": "2026-12-17",
+    "notes": "Self-funded overseas fee payers with an offer. Check Bangladesh entry restrictions."
+  },
+  {
+    "id": "sch-gb-10005545-vice-chancellors-global-impact-scholarship-master",
+    "name": "Vice-Chancellor’s Global Impact Scholarship",
+    "provider": "university",
+    "university_id": "gb-10005545",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Up to £1,500 towards tuition",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.rau.ac.uk/student-life/finance-scholarships-and-bursaries/vice-chancellors-scholarship",
+    "checked": "2026-12-17",
+    "notes": "New MSc students in September 2026 or January 2027."
+  },
+  {
+    "id": "sch-gb-10004930-international-student-scholarship-bachelor-master",
+    "name": "International Student Scholarship",
+    "provider": "university",
+    "university_id": "gb-10004930",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£2,000",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.brookes.ac.uk/study/join/fees-and-funding/funding-your-studies/international-student-scholarship-september-entry",
+    "checked": "2026-12-17",
+    "notes": "September 2026 entry only. Required a deposit by the stated date."
+  },
+  {
+    "id": "sch-gb-10007760-vice-chancellors-international-scholarship-bachelor-master",
+    "name": "Vice Chancellor's International Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007760",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£1,000 per undergraduate year for up to three years or £3,000 for a full-time master's",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.bbk.ac.uk/international/finance/vice-chancellors-international-scholarship",
+    "checked": "2026-12-17",
+    "notes": "Excludes third-party sponsorship."
+  },
+  {
+    "id": "sch-gb-10000712-continuation-scholarship-bachelor",
+    "name": "Continuation Scholarship",
+    "provider": "university",
+    "university_id": "gb-10000712",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£2,000 on return for each of the second and third years",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.ucb.ac.uk/international/international-scholarships/",
+    "checked": "2026-12-17",
+    "notes": null
+  },
+  {
+    "id": "sch-gb-10000712-deans-award-bachelor-master",
+    "name": "Dean’s Award",
+    "provider": "university",
+    "university_id": "gb-10000712",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "50% discount on first-year tuition",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.ucb.ac.uk/university/student-support/financial-support/scholarships-and-waivers/dean-s-award/",
+    "checked": "2026-12-17",
+    "notes": "Full-time overseas fee payers. Offer acceptance, academic and deposit conditions apply."
+  },
+  {
+    "id": "sch-gb-10000712-early-action-scholarship-bachelor",
+    "name": "Early Action Scholarship",
+    "provider": "university",
+    "university_id": "gb-10000712",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Up to £3,500",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.ucb.ac.uk/international/international-scholarships/",
+    "checked": "2026-12-17",
+    "notes": "Pay the deposit by the specified deadline."
+  },
+  {
+    "id": "sch-gb-10007848-international-scholarships-bachelor-master",
+    "name": "International Scholarships",
+    "provider": "university",
+    "university_id": "gb-10007848",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.chester.ac.uk/international/fees-scholarships-and-finance/scholarships/",
+    "checked": "2026-12-17",
+    "notes": "Any award will be shown on the offer letter."
+  },
+  {
+    "id": "sch-gb-10006299-vice-chancellors-scholarship-bachelor-master",
+    "name": "Vice Chancellor's Scholarship",
+    "provider": "university",
+    "university_id": "gb-10006299",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£3,000 per eligible year",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.staffs.ac.uk/international/your-application-journey/scholarships-fees/scholarships/vice-chancellors-scholarship",
+    "checked": "2026-12-17",
+    "notes": "Check the listed start dates and course exclusions."
+  },
+  {
+    "id": "sch-gb-10007851-vice-chancellors-scholarships-master",
+    "name": "Vice-Chancellor’s Scholarships",
+    "provider": "university",
+    "university_id": "gb-10007851",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£2,000",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.derby.ac.uk/study/fees-finance/scholarships/",
+    "checked": "2026-12-17",
+    "notes": "Full-time, self-funded overseas students at UK sites. Includes January 2027 entry."
+  },
+  {
+    "id": "sch-gb-10014001-suffolk-international-merit-scholarship-bachelor-master",
+    "name": "Suffolk International Merit Scholarship",
+    "provider": "university",
+    "university_id": "gb-10014001",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£1,000–£3,000",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.uos.ac.uk/international/fees-and-scholarships/",
+    "checked": "2026-12-17",
+    "notes": "2026/27. Ipswich or London Centre. Amount depends on achievement and study level."
+  },
+  {
+    "id": "sch-gb-10007138-university-of-northampton-international-scholarship-scheme-bachelor-master",
+    "name": "University of Northampton International Scholarship Scheme",
+    "provider": "university",
+    "university_id": "gb-10007138",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Up to £4,000 off tuition each year",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.northampton.ac.uk/student-life/bursaries-scholarships-and-awards/international-scholarships/",
+    "checked": "2026-12-17",
+    "notes": "Merit-based. Placement years excluded."
+  },
+  {
+    "id": "sch-gb-10007161-vice-chancellors-scholarship-bachelor-master",
+    "name": "Vice Chancellor's Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007161",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£7,000 one-off fee waiver in year one",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.tees.ac.uk/sections/international/scholarships.cfm",
+    "checked": "2026-12-17",
+    "notes": null
+  },
+  {
+    "id": "sch-gb-10003614-international-postgraduate-student-scholarship-master",
+    "name": "International Postgraduate Student Scholarship",
+    "provider": "university",
+    "university_id": "gb-10003614",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£5,000",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.winchester.ac.uk/Student-Life/Scholarships-bursaries-and-awards/International-scholarships-bursaries-and-awards/",
+    "checked": "2026-12-17",
+    "notes": null
+  },
+  {
+    "id": "sch-gb-10003614-international-undergraduate-student-scholarship-bachelor",
+    "name": "International Undergraduate Student Scholarship",
+    "provider": "university",
+    "university_id": "gb-10003614",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£4,000",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.winchester.ac.uk/Student-Life/Scholarships-bursaries-and-awards/International-scholarships-bursaries-and-awards/",
+    "checked": "2026-12-17",
+    "notes": null
+  },
+  {
+    "id": "sch-gb-10007165-international-postgraduate-excellence-award-master",
+    "name": "International Postgraduate Excellence Award",
+    "provider": "university",
+    "university_id": "gb-10007165",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£3,000 towards tuition",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.westminster.ac.uk/study/fees-and-funding/scholarships/international-postgraduate-excellence-award",
+    "checked": "2026-12-17",
+    "notes": "Full-time master's courses."
+  },
+  {
+    "id": "sch-gb-10007146-international-scholarship-award-bachelor-master",
+    "name": "International Scholarship Award",
+    "provider": "university",
+    "university_id": "gb-10007146",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Up to £2,500 off first-year tuition",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.gre.ac.uk/bursaries/international-scholarships-award",
+    "checked": "2026-12-17",
+    "notes": "University of Greenwich offer holders. Check the current application window."
+  },
+  {
+    "id": "sch-gb-10004048-south-asia-bright-future-scholarship-bachelor-master",
+    "name": "South Asia Bright Future Scholarship",
+    "provider": "university",
+    "university_id": "gb-10004048",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": true,
+    "coverage": "partial",
+    "amount_text": "£5,000 off first-year tuition",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.londonmet.ac.uk/applying/funding-your-studies/scholarships/south-asia-scholarships/",
+    "checked": "2026-12-17",
+    "notes": "Bangladeshi citizens are included. A full-time London campus offer and timely deposit are required."
+  },
+  {
+    "id": "sch-gb-10006841-international-excellence-scholarships-bachelor-master-phd",
+    "name": "International Excellence Scholarships",
+    "provider": "university",
+    "university_id": "gb-10006841",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor",
+      "master",
+      "phd"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Up to £4,000 tuition discount",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://greatermanchester.ac.uk/study/international/scholarship",
+    "checked": "2026-12-17",
+    "notes": "2026/27 entry."
+  },
+  {
+    "id": "sch-gb-10007785-global-scholar-award-bachelor-master",
+    "name": "Global Scholar Award",
+    "provider": "university",
+    "university_id": "gb-10007785",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£5,000 for Bangladesh",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.bradford.ac.uk/scholarships/the-global-scholar-award-2025-26",
+    "checked": "2026-12-17",
+    "notes": "Published for 2025/26. Full-time Bradford courses excluding MBA, distance and external study. Recruitment restrictions apply."
+  },
+  {
+    "id": "sch-gb-10007842-cumbria-international-ug-scholarship-bachelor",
+    "name": "Cumbria International UG Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007842",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Up to £4,500 over three years, £1,500 per year",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.cumbria.ac.uk/study/international-students/fees-and-finance/scholarships-bursaries-and-discounts/",
+    "checked": "2026-12-17",
+    "notes": null
+  },
+  {
+    "id": "sch-gb-10007797-llm-scholarships-and-bursaries-master",
+    "name": "LLM Scholarships and Bursaries",
+    "provider": "university",
+    "university_id": "gb-10007797",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "30–40% fee discounts",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.london.ac.uk/study/fees-funding/funding-study/scholarships-bursaries",
+    "checked": "2026-12-17",
+    "notes": "LLB alumni and residents of specified countries. Other awards are available for high-achieving current LLM students."
+  },
+  {
+    "id": "sch-gb-10007797-refugee-and-displaced-persons-scholarships-bachelor-master",
+    "name": "Refugee and Displaced Persons Scholarships",
+    "provider": "university",
+    "university_id": "gb-10007797",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.london.ac.uk/study/fees-funding/funding-study/scholarships-bursaries",
+    "checked": "2026-12-17",
+    "notes": "Eligible undergraduate and postgraduate programmes for refugees and displaced persons."
+  },
+  {
+    "id": "sch-gb-10007797-v-radi-scholarships-bachelor-master",
+    "name": "Váradi Scholarships",
+    "provider": "university",
+    "university_id": "gb-10007797",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Up to £10,900 towards programme fees",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.london.ac.uk/study/fees-funding/funding-study/scholarships-bursaries",
+    "checked": "2026-12-17",
+    "notes": "Only specified countries are eligible."
+  },
+  {
+    "id": "sch-gb-10006427-uca-merit-scholarship-bachelor-master-phd",
+    "name": "UCA Merit Scholarship",
+    "provider": "university",
+    "university_id": "gb-10006427",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor",
+      "master",
+      "phd"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£4,500 off first-year fees",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.uca.ac.uk/study-at-uca/scholarships/",
+    "checked": "2026-12-17",
+    "notes": "Full-time courses."
+  },
+  {
+    "id": "sch-gb-10039956-international-bursary-bachelor-master",
+    "name": "International Bursary",
+    "provider": "university",
+    "university_id": "gb-10039956",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£2,500 per academic year for listed LLB routes or £2,500 total for listed academic master's in law",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.law.ac.uk/students/international/why-study-with-us/financial-information/international-scholarships/",
+    "checked": "2026-12-17",
+    "notes": "Check course, intake, nationality and residence conditions."
+  },
+  {
+    "id": "sch-gb-10005451-arden-university-alumni-discount-master",
+    "name": "Arden University Alumni Discount",
+    "provider": "university",
+    "university_id": "gb-10005451",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "50% off master's tuition",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://arden.ac.uk/studying-with-us/fees-and-funding/all-scholarships",
+    "checked": "2026-12-17",
+    "notes": "Arden undergraduate alumni. Degree result and time since graduation conditions apply."
+  },
+  {
+    "id": "sch-gb-10080811-vice-chancellors-international-undergraduate-scholarship-bachelor",
+    "name": "Vice-Chancellor's International Undergraduate Scholarship",
+    "provider": "university",
+    "university_id": "gb-10080811",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£3,000 off first-year tuition",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.hartpury.ac.uk/university/international/international-students/international-merit-scholarships-undergraduate/",
+    "checked": "2026-12-17",
+    "notes": null
+  },
+  {
+    "id": "sch-gb-10007783-aberdeen-global-scholarship-bachelor",
+    "name": "Aberdeen Global Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007783",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£6,000 each year",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.abdn.ac.uk/study/funding/645",
+    "checked": "2026-12-17",
+    "notes": "Self-funded, on-campus students entering in 2026/27 or 2027/28. Check programme exclusions."
+  },
+  {
+    "id": "sch-gb-10007783-aberdeen-global-scholarship-master",
+    "name": "Aberdeen Global Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007783",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£8,000 tuition waiver",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.abdn.ac.uk/study/funding/644",
+    "checked": "2026-12-17",
+    "notes": "Self-funded, on-campus students entering in 2026/27 or 2027/28. Check programme exclusions."
+  },
+  {
+    "id": "sch-gb-10007849-abertay-international-scholarship-bachelor-master",
+    "name": "Abertay International Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007849",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Up to £3,000 per year for up to four years",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.abertay.ac.uk/study-apply/money-fees-and-funding/scholarships/abertay-international-scholarship/",
+    "checked": "2026-12-17",
+    "notes": "New full-time on-campus students. Taught postgraduate applicants need at least a UK 2:1 equivalent."
+  },
+  {
+    "id": "sch-gb-10007790-edinburgh-global-undergraduate-mathematics-scholarship-bachelor",
+    "name": "Edinburgh Global Undergraduate Mathematics Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007790",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "stipend",
+    "amount_text": "£5,000 towards living costs",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://registryservices.ed.ac.uk/student-funding/undergraduate/international/mathematics",
+    "checked": "2026-12-17",
+    "notes": "Awarded for academic achievement and paid in instalments."
+  },
+  {
+    "id": "sch-gb-10007772-south-asia-scholarship-master",
+    "name": "South Asia Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007772",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£3,000 for one-year courses or £1,000 for two-year courses",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.napier.ac.uk/study-with-us/bursaries/south-asia-scholarship",
+    "checked": "2026-12-17",
+    "notes": "Check the country-specific terms. Postgraduate funding applies to one academic year."
+  },
+  {
+    "id": "sch-gb-10007764-international-merit-scholarship-bachelor-master",
+    "name": "International Merit Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007764",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.hw.ac.uk/study/fees-and-funding/scholarships-and-bursaries/international-merit-scholarship",
+    "checked": "2026-12-17",
+    "notes": "International fee payers enrolling in January or September 2027."
+  },
+  {
+    "id": "sch-gb-10005337-qmu-international-scholarship-bachelor-master",
+    "name": "QMU International Scholarship",
+    "provider": "university",
+    "university_id": "gb-10005337",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£3,000 tuition reduction for one year",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.qmu.ac.uk/study-here/international-students/qmu-international-scholarship",
+    "checked": "2026-12-17",
+    "notes": "On-campus degrees only. Bangladesh applications are currently paused."
+  },
+  {
+    "id": "sch-gb-10005500-rgu-international-merit-based-scholarship-for-masters-students-master",
+    "name": "RGU International Merit Based Scholarship for Masters Students",
+    "provider": "university",
+    "university_id": "gb-10005500",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£8,000 off postgraduate fees",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": "1 June 2027",
+    "url": "https://www.rgu.ac.uk/study/finance-funding/funding-and-scholarships/rgu-international-merit-based-scholarship-for-masters-students",
+    "checked": "2026-12-17",
+    "notes": "Full-time on-campus master's study in September 2027."
+  },
+  {
+    "id": "sch-gb-10007803-international-excellence-scholarship-bachelor",
+    "name": "International Excellence Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007803",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "Full tuition fees each year for the duration of the undergraduate programme",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.st-andrews.ac.uk/study/scholarships/scholarships-catalogue/undergraduate-scholarships/international-excellence-scholarship/",
+    "checked": "2026-12-17",
+    "notes": "One award."
+  },
+  {
+    "id": "sch-gb-10007803-international-undergraduate-scholarship-bachelor",
+    "name": "International Undergraduate Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007803",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.st-andrews.ac.uk/study/scholarships/scholarships-catalogue/undergraduate-scholarships/international-undergraduate-scholarship/",
+    "checked": "2026-12-17",
+    "notes": "Paid annually for the duration of the undergraduate programme."
+  },
+  {
+    "id": "sch-gb-10007804-international-undergraduate-scholarship-bachelor",
+    "name": "International Undergraduate Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007804",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£2,500 per year, £10,000 over four years",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.stir.ac.uk/scholarships/general/undergraduate/international-undergraduate-scholarship/",
+    "checked": "2026-12-17",
+    "notes": null
+  },
+  {
+    "id": "sch-gb-10007800-uws-global-scholarships-bachelor-master",
+    "name": "UWS Global Scholarships",
+    "provider": "university",
+    "university_id": "gb-10007800",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Up to £2,000 per undergraduate year or up to £2,000 once for taught postgraduate study",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.uws.ac.uk/money-fees-funding/scholarships/uws-global-scholarships",
+    "checked": "2026-12-17",
+    "notes": null
+  },
+  {
+    "id": "sch-gb-10007856-global-citizens-scholarship-bachelor",
+    "name": "Global Citizens Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007856",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Up to £18,000 plus free accommodation for at least one year",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.aber.ac.uk/en/study-with-us/international/scholarships/",
+    "checked": "2026-12-17",
+    "notes": null
+  },
+  {
+    "id": "sch-gb-10007854-mba-scholarship-award-master",
+    "name": "MBA Scholarship Award",
+    "provider": "university",
+    "university_id": "gb-10007854",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Up to £4,000",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.cardiffmet.ac.uk/international-students/fees-and-finance/international-scholarships/",
+    "checked": "2026-12-17",
+    "notes": "Academic or professional experience is assessed."
+  },
+  {
+    "id": "sch-gb-10007854-undergraduate-scholarship-award-bachelor",
+    "name": "Undergraduate Scholarship Award",
+    "provider": "university",
+    "university_id": "gb-10007854",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£2,500",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.cardiffmet.ac.uk/international-students/fees-and-finance/international-scholarships/",
+    "checked": "2026-12-17",
+    "notes": null
+  },
+  {
+    "id": "sch-gb-10007854-vice-chancellor-scholarship-award-master",
+    "name": "Vice Chancellor Scholarship Award",
+    "provider": "university",
+    "university_id": "gb-10007854",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Up to £3,500",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.cardiffmet.ac.uk/international-students/fees-and-finance/international-scholarships/",
+    "checked": "2026-12-17",
+    "notes": "Selected MA and MSc programmes."
+  },
+  {
+    "id": "sch-gb-10007855-thrive-bursary-bachelor",
+    "name": "Thrive Bursary",
+    "provider": "university",
+    "university_id": "gb-10007855",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£4,000 off first-year tuition",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.swansea.ac.uk/international-students/my-finances/international-scholarships/ug-scholarships/",
+    "checked": "2026-12-17",
+    "notes": "Bangladesh is an eligible domicile. Progression funding of £2,000 applies in subsequent years."
+  },
+  {
+    "id": "sch-gb-10007855-thrive-bursary-master",
+    "name": "Thrive Bursary",
+    "provider": "university",
+    "university_id": "gb-10007855",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£4,000 tuition reduction",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.swansea.ac.uk/international-students/my-finances/international-scholarships/pg-scholarships/",
+    "checked": "2026-12-17",
+    "notes": "New self-funded international students. Bangladesh is an eligible domicile."
+  },
+  {
+    "id": "sch-gb-10007858-international-office-scholarship-master",
+    "name": "International Office Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007858",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Up to £3,000",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.uwtsd.ac.uk/study/fees-and-finance/international-fees/international-funding-and-support/international-scholarships",
+    "checked": "2026-12-17",
+    "notes": null
+  },
+  {
+    "id": "sch-gb-10007833-international-scholarships-bachelor",
+    "name": "International Scholarships",
+    "provider": "university",
+    "university_id": "gb-10007833",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "From £2,000",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://wrexham.ac.uk/international-students/international-fees/",
+    "checked": "2026-12-17",
+    "notes": "2027/28 entry. Bangladesh applicants must use an authorised representative."
+  },
+  {
+    "id": "sch-gb-10007833-international-scholarships-master",
+    "name": "International Scholarships",
+    "provider": "university",
+    "university_id": "gb-10007833",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "From £1,000",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://wrexham.ac.uk/international-students/international-fees/",
+    "checked": "2026-12-17",
+    "notes": "2027/28 entry. Bangladesh applicants must use an authorised representative."
+  },
+  {
+    "id": "sch-gb-10002681-great-scholarship-for-india-master",
+    "name": "GREAT Scholarship for India",
+    "provider": "university",
+    "university_id": "gb-10002681",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£10,000 one-off award",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.gsa.ac.uk/study-at-the-gsa/scholarships",
+    "checked": "2026-12-17",
+    "notes": "2027/28. One-year taught postgraduate courses for permanent residents of India."
+  },
+  {
+    "id": "sch-gb-10005561-international-scholarships-for-production-bachelor",
+    "name": "International Scholarships for Production",
+    "provider": "university",
+    "university_id": "gb-10005561",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "At least £2,500 per year",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.rcs.ac.uk/study/fees-funding/scholarships/",
+    "checked": "2026-12-17",
+    "notes": "Eligible BA Production programmes."
+  },
+  {
+    "id": "sch-gb-10007777-chris-garnham-prize-master",
+    "name": "Chris Garnham Prize",
+    "provider": "university",
+    "university_id": "gb-10007777",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£5,000 towards fees",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.rca.ac.uk/study/apply-to-study/funding-your-studies/rca-scholarships-and-awards/?show_all=1",
+    "checked": "2026-12-17",
+    "notes": "Visual Communication MA. Home and overseas fee status."
+  },
+  {
+    "id": "sch-gb-10007777-paolozzi-travel-scholarship-master",
+    "name": "Paolozzi Travel Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007777",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "stipend",
+    "amount_text": "£5,000 towards living costs",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.rca.ac.uk/study/apply-to-study/funding-your-studies/rca-scholarships-and-awards/?show_all=1",
+    "checked": "2026-12-17",
+    "notes": "Ceramics and Glass MA. Home and overseas fee status."
+  },
+  {
+    "id": "sch-gb-10007777-rca-president-vice-chancellors-international-master",
+    "name": "RCA President & Vice-Chancellor’s International",
+    "provider": "university",
+    "university_id": "gb-10007777",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£9,500 towards fees",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.rca.ac.uk/study/apply-to-study/funding-your-studies/rca-scholarships-and-awards/?show_all=1",
+    "checked": "2026-12-17",
+    "notes": "Selected countries and programmes. Automatic assessment in rounds 1 and 2."
+  },
+  {
+    "id": "sch-gb-10007777-the-anne-tyrell-design-award-master",
+    "name": "The Anne Tyrell Design Award",
+    "provider": "university",
+    "university_id": "gb-10007777",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£13,000 towards fees",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.rca.ac.uk/study/apply-to-study/funding-your-studies/rca-scholarships-and-awards/?show_all=1",
+    "checked": "2026-12-17",
+    "notes": "Fashion MA. Home and overseas fee status."
+  },
+  {
+    "id": "sch-gb-10007145-global-scholarship-bachelor-master",
+    "name": "Global Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007145",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£1,500 off first-year tuition",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.glos.ac.uk/finance/global-scholarships/",
+    "checked": "2026-12-17",
+    "notes": "2027/28. Full-time, self-funded students on campus for at least two semesters. Some nationalities and domiciles are covered by separate country awards."
+  },
+  {
+    "id": "sch-gb-10003854-international-vice-chancellors-scholarships-bachelor-master",
+    "name": "International Vice Chancellor’s Scholarships",
+    "provider": "university",
+    "university_id": "gb-10003854",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "From £2,000",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.leeds-art.ac.uk/international/international-scholarships",
+    "checked": "2026-12-17",
+    "notes": "Normally a first-year tuition discount. Academic merit and portfolio or audition quality may be assessed."
+  },
+  {
+    "id": "sch-gb-10007791-global-talent-masters-scholarship-master",
+    "name": "Global Talent Masters Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007791",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£5,000 off tuition",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.essex.ac.uk/scholarships/global-talent-masters-scholarship",
+    "checked": "2026-12-17",
+    "notes": "Self-funded students. Academic criteria apply."
+  },
+  {
+    "id": "sch-gb-10007791-international-undergraduate-scholarship-bachelor",
+    "name": "International Undergraduate Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007791",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£5,000 off first-year tuition",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.essex.ac.uk/scholarships/international-undergraduate-scholarship",
+    "checked": "2026-12-17",
+    "notes": "2027/28. Check the regional eligibility table."
+  },
+  {
+    "id": "sch-gb-10007802-global-sustainability-leaders-scholarship-bachelor",
+    "name": "Global Sustainability Leaders Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007802",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "stipend",
+    "amount_text": "£6,000 a year for up to four years towards maintenance and living costs",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": "18 January, 22 March, 25 June or 27 August 2027",
+    "url": "https://www.reading.ac.uk/ready-to-study/international-and-eu/international-scholarships",
+    "checked": "2026-12-17",
+    "notes": null
+  },
+  {
+    "id": "sch-gb-10007802-masters-excellence-scholarship-master",
+    "name": "Master's Excellence Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007802",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£4,000–£10,000 tuition fee reduction",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.reading.ac.uk/ready-to-study/international-and-eu/international-scholarships",
+    "checked": "2026-12-17",
+    "notes": "2027/28 international fee payers."
+  },
+  {
+    "id": "sch-gb-10007802-undergraduate-excellence-scholarship-bachelor",
+    "name": "Undergraduate Excellence Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007802",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£5,000 tuition reduction each year",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": "31 December 2026, 31 March, 30 June or 20 August 2027",
+    "url": "https://www.reading.ac.uk/ready-to-study/international-and-eu/international-scholarships",
+    "checked": "2026-12-17",
+    "notes": "International fee payers."
+  },
+  {
+    "id": "sch-gb-10000385-international-undergraduate-and-postgraduate-scholarships-bachelor-master",
+    "name": "International Undergraduate and Postgraduate Scholarships",
+    "provider": "university",
+    "university_id": "gb-10000385",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Up to £5,000 undergraduate or £3,000 postgraduate",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://aub.ac.uk/international/international-scholarships/international-undergraduate-and-postgraduate-scholarships",
+    "checked": "2026-12-17",
+    "notes": null
+  },
+  {
+    "id": "sch-gb-10007843-country-scholarship-bachelor",
+    "name": "Country Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007843",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Up to £1,500 per year",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.stmarys.ac.uk/content-hub/scholarships-for-international-students-in-the-uk",
+    "checked": "2026-12-17",
+    "notes": "International undergraduate offer holders."
+  },
+  {
+    "id": "sch-gb-10007843-country-scholarship-master",
+    "name": "Country Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007843",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Up to £1,500 off tuition, £1,000 for certain courses",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.stmarys.ac.uk/content-hub/scholarships-for-international-students-in-the-uk",
+    "checked": "2026-12-17",
+    "notes": "Postgraduate offer holders from listed countries."
+  },
+  {
+    "id": "sch-gb-10005470-richmond-international-futures-scholarship-bachelor-master",
+    "name": "Richmond International Futures Scholarship",
+    "provider": "university",
+    "university_id": "gb-10005470",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£4,500 tuition reduction",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.richmond.ac.uk/richmond-international-futures-scholarship/",
+    "checked": "2026-12-17",
+    "notes": "Selected countries. Postgraduate entry from September 2026 and undergraduate entry from January 2027."
+  },
+  {
+    "id": "sch-gb-10007762-regional-postgraduate-scholarship-master",
+    "name": "Regional Postgraduate Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007762",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.gcu.ac.uk/internationalstudy",
+    "checked": "2026-12-17",
+    "notes": "Bangladesh appears in the regional list. Check eligibility and the programme before applying."
+  },
+  {
+    "id": "sch-gb-10007114-eu-scholarship-bachelor",
+    "name": "EU Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007114",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£3,000 per year for BA or £4,000 for BSc and BEng",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.uhi.ac.uk/en/studying-at-uhi/international/international-fees/",
+    "checked": "2026-12-17",
+    "notes": "Full-time on-campus entry in 2026/27. Requires three previous years living in the EU, EEA or Switzerland."
+  },
+  {
+    "id": "sch-gb-10007857-deans-scholarship-bachelor",
+    "name": "Deans Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007857",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£6,000 per year",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.bangor.ac.uk/international/scholarship",
+    "checked": "2026-12-17",
+    "notes": "Check the eligible country list."
+  },
+  {
+    "id": "sch-gb-10007857-vice-chancellor-scholarship-bachelor",
+    "name": "Vice-Chancellor Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007857",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£10,000",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.bangor.ac.uk/international/scholarship",
+    "checked": "2026-12-17",
+    "notes": "Non-UK countries."
+  },
+  {
+    "id": "sch-gb-10007793-international-office-scholarships-bachelor-master",
+    "name": "International Office Scholarships",
+    "provider": "university",
+    "university_id": "gb-10007793",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Up to £2,000",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.southwales.ac.uk/international/fees-scholarships/international-scholarships/",
+    "checked": "2026-12-17",
+    "notes": "Self-funding students. Check the amount for each level."
+  },
+  {
+    "id": "sch-gb-10005343-global-undergraduate-scholarship-bachelor",
+    "name": "Global Undergraduate Scholarship",
+    "provider": "university",
+    "university_id": "gb-10005343",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£4,500–£5,000 per year",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.qub.ac.uk/Study/international-students/international-scholarships/ug/",
+    "checked": "2026-12-17",
+    "notes": "New full-time students in 2027/28. The amount depends on fee rate."
+  },
+  {
+    "id": "sch-gb-10005343-international-postgraduate-scholarship-master",
+    "name": "International Postgraduate Scholarship",
+    "provider": "university",
+    "university_id": "gb-10005343",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£4,000–£6,000",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.qub.ac.uk/Study/international-students/international-scholarships/pg/",
+    "checked": "2026-12-17",
+    "notes": "New full-time postgraduate taught students in 2027/28. Queen's Business School courses are excluded."
+  },
+  {
+    "id": "sch-gb-10005343-queens-business-school-scholarship-master",
+    "name": "Queen's Business School Scholarship",
+    "provider": "university",
+    "university_id": "gb-10005343",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£10,000",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.qub.ac.uk/Study/international-students/international-scholarships/pg/",
+    "checked": "2026-12-17",
+    "notes": "Specified taught postgraduate programmes."
+  },
+  {
+    "id": "sch-gb-10007807-country-scholarship-bachelor",
+    "name": "Country Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007807",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Up to £4,000 in year one and £2,000 per year in years two to four",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.ulster.ac.uk/global/apply/scholarships/the-global-excellence-scholarship",
+    "checked": "2026-12-17",
+    "notes": "Check the country page. Full-time Northern Ireland campus study in 2027. Placement years excluded."
+  },
+  {
+    "id": "sch-gb-10007807-country-scholarship-master",
+    "name": "Country Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007807",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Up to £4,000",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.ulster.ac.uk/global/apply/scholarships/the-global-excellence-scholarship",
+    "checked": "2026-12-17",
+    "notes": "Check the country page. Full-time Northern Ireland campus study in 2027."
+  },
+  {
+    "id": "sch-gb-10007807-global-excellence-scholarship-bachelor",
+    "name": "Global Excellence Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007807",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£5,000 in year one and £3,000 per year in years two to four",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.ulster.ac.uk/global/apply/scholarships/the-global-excellence-scholarship",
+    "checked": "2026-12-17",
+    "notes": "Equivalent of BBB or better at A-level. Full-time Northern Ireland campus study starting in January or September 2027."
+  },
+  {
+    "id": "sch-gb-10007807-global-excellence-scholarship-master",
+    "name": "Global Excellence Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007807",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£5,000",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.ulster.ac.uk/global/apply/scholarships/the-global-excellence-scholarship",
+    "checked": "2026-12-17",
+    "notes": "UK 2:1 equivalent or above. Full-time Northern Ireland campus study starting in January or September 2027."
+  },
+  {
+    "id": "sch-gb-10007796-africa-development-scholarship-master",
+    "name": "Africa Development Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007796",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "Full tuition waiver",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": "21 May 2027",
+    "url": "https://le.ac.uk/study/international-students/scholarships/",
+    "checked": "2026-12-17",
+    "notes": "Up to two awards for applicants from Sub-Saharan Africa entering in September 2027."
+  },
+  {
+    "id": "sch-gb-10007796-great-scholarships-for-bangladesh-and-kenya-master",
+    "name": "GREAT Scholarships for Bangladesh and Kenya",
+    "provider": "university",
+    "university_id": "gb-10007796",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£10,000 towards tuition",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://le.ac.uk/study/international-students/scholarships/",
+    "checked": "2026-12-17",
+    "notes": "September 2027. One award for a student from Bangladesh and one for a student from Kenya."
+  },
+  {
+    "id": "sch-gb-10007796-global-excellence-scholarship-master",
+    "name": "Global Excellence Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007796",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£7,000 tuition discount",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": "21 May 2027 for September 2027, 29 October 2027 for January or April 2028",
+    "url": "https://le.ac.uk/study/international-students/scholarships/",
+    "checked": "2026-12-17",
+    "notes": "Up to ten discounts over the 2026/27 and 2027/28 cycles."
+  },
+  {
+    "id": "sch-gb-10007796-international-citizens-of-change-scholarship-bachelor",
+    "name": "International Citizens of Change Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007796",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£10,000 off tuition per year",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": "25 July 2027",
+    "url": "https://le.ac.uk/study/international-students/scholarships/",
+    "checked": "2026-12-17",
+    "notes": "September 2027 entry."
+  },
+  {
+    "id": "sch-gb-10007796-international-merit-scholarship-bachelor-master",
+    "name": "International Merit Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007796",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£5,000 tuition discount per year",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://le.ac.uk/study/international-students/scholarships/",
+    "checked": "2026-12-17",
+    "notes": "Domicile and programme exclusions apply, including Medicine and foundation years."
+  },
+  {
+    "id": "sch-gb-10007796-international-undergraduate-tuition-fee-waiver-bachelor",
+    "name": "International Undergraduate Tuition Fee Waiver",
+    "provider": "university",
+    "university_id": "gb-10007796",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "Full tuition fees",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": "4 June 2027",
+    "url": "https://le.ac.uk/study/international-students/scholarships/",
+    "checked": "2026-12-17",
+    "notes": "Up to 30 awards for September 2027 entry."
+  },
+  {
+    "id": "sch-gb-10007774-holder-scholarships-master",
+    "name": "Holder Scholarships",
+    "provider": "university",
+    "university_id": "gb-10007774",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Home fee contribution plus living grant at the UKRI annual doctoral stipend rate",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": "January course deadline",
+    "url": "https://www.maths.ox.ac.uk/study-here/postgraduate-study/scholarships/holder-scholarships",
+    "checked": "2026-12-17",
+    "notes": "2026/27. MSc Mathematical Sciences or Mathematical Modelling and Scientific Computing. Overseas students must cover the remaining fees."
+  },
+  {
+    "id": "sch-gb-10007774-oxford-maryam-mirzakhani-scholarship-phd",
+    "name": "Oxford-Maryam Mirzakhani Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007774",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "phd"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Full tuition and 3.5 years of living expenses at UKRI rates",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": "January DPhil application deadline",
+    "url": "https://www.maths.ox.ac.uk/study-here/postgraduate-study/scholarships/oxford-maryam-mirzakhani-scholarship",
+    "checked": "2026-12-17",
+    "notes": "2026/27. For a woman of any nationality starting a four-year Mathematics DPhil."
+  },
+  {
+    "id": "sch-gb-10004180-business-school-international-postgraduate-scholarship-master",
+    "name": "Business School International Postgraduate Scholarship",
+    "provider": "university",
+    "university_id": "gb-10004180",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.mmu.ac.uk/study/international/before-you-apply/fees-and-funding/scholarships-and-funding",
+    "checked": "2026-12-17",
+    "notes": "Eligible taught master's programmes at the Business School."
+  },
+  {
+    "id": "sch-gb-10004180-general-international-scholarships-bachelor-master",
+    "name": "General International Scholarships",
+    "provider": "university",
+    "university_id": "gb-10004180",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.mmu.ac.uk/study/international/before-you-apply/fees-and-funding/scholarships-and-funding",
+    "checked": "2026-12-17",
+    "notes": "Eligible undergraduate and taught postgraduate applications are assessed without a separate submission."
+  },
+  {
+    "id": "sch-gb-10004180-vice-chancellors-international-regional-scholarships-bachelor",
+    "name": "Vice-Chancellor’s International Regional Scholarships",
+    "provider": "university",
+    "university_id": "gb-10004180",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.mmu.ac.uk/study/international/before-you-apply/fees-and-funding/scholarships-and-funding",
+    "checked": "2026-12-17",
+    "notes": "Exceptional international undergraduates enrolling on full-time taught courses."
+  },
+  {
+    "id": "sch-gb-10003678-international-merit-based-scholarship-bachelor-master",
+    "name": "International Merit-Based Scholarship",
+    "provider": "university",
+    "university_id": "gb-10003678",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£5,000 off tuition for one year",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://www.kingston.ac.uk/study/fees-and-funding/international-scholarships-and-bursaries",
+    "checked": "2026-12-17",
+    "notes": "Offer holders submit a 300-word statement. September 2027 applications open in spring 2027."
+  },
+  {
+    "id": "sch-gb-10007143-durham-inspiring-excellence-bachelor",
+    "name": "Durham Inspiring Excellence",
+    "provider": "university",
+    "university_id": "gb-10007143",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£5,000 or £10,000 off tuition per year",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.durham.ac.uk/study/scholarships/international/",
+    "checked": "2026-12-17",
+    "notes": "September 2026 entry. Check for a new cycle."
+  },
+  {
+    "id": "sch-gb-10007143-durham-inspiring-excellence-master",
+    "name": "Durham Inspiring Excellence",
+    "provider": "university",
+    "university_id": "gb-10007143",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£5,000 or £10,000 off tuition",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.durham.ac.uk/study/scholarships/international/",
+    "checked": "2026-12-17",
+    "notes": "September 2026 taught postgraduate entry. Check for a new cycle."
+  },
+  {
+    "id": "sch-gb-10007137-eu-and-eea-scholarship-bachelor",
+    "name": "EU and EEA Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007137",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Home fee rate of £10,050 per year in 2027/28",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.chi.ac.uk/study/international/fees-and-finance/international-scholarships/",
+    "checked": "2026-12-17",
+    "notes": "Self-funded EU and EEA nationals paying overseas fees."
+  },
+  {
+    "id": "sch-gb-10007137-global-distinction-scholarship-bachelor-master",
+    "name": "Global Distinction Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007137",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£2,750 off first-year fees",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.chi.ac.uk/study/international/fees-and-finance/international-scholarships/",
+    "checked": "2026-12-17",
+    "notes": "Self-funded overseas fee payers. Merit-based selection."
+  },
+  {
+    "id": "sch-gb-10007137-south-asia-scholarship-bachelor-master",
+    "name": "South Asia Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007137",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£3,500 undergraduate or £3,000 master's off first-year tuition",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.chi.ac.uk/study/international/fees-and-finance/international-scholarships/",
+    "checked": "2026-12-17",
+    "notes": "2026. Self-funded overseas fee payers who are nationals and residents of the region."
+  },
+  {
+    "id": "sch-gb-10007137-southeast-asia-scholarship-bachelor-master",
+    "name": "Southeast Asia Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007137",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£3,500 undergraduate or £3,000 master's off first-year tuition",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.chi.ac.uk/study/international/fees-and-finance/international-scholarships/",
+    "checked": "2026-12-17",
+    "notes": "2026. Self-funded overseas fee payers who are nationals and residents of the region."
+  },
+  {
+    "id": "sch-gb-10007137-sub-saharan-africa-scholarship-bachelor-master",
+    "name": "Sub-Saharan Africa Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007137",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£3,500 undergraduate or £3,000 master's off first-year tuition",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.chi.ac.uk/study/international/fees-and-finance/international-scholarships/",
+    "checked": "2026-12-17",
+    "notes": "2026. Self-funded overseas fee payers who are nationals and residents of the region."
+  },
+  {
+    "id": "sch-gb-10007137-turkey-scholarship-bachelor-master",
+    "name": "Turkey Scholarship",
+    "provider": "university",
+    "university_id": "gb-10007137",
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "£3,500 undergraduate or £3,000 master's off first-year tuition",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.chi.ac.uk/study/international/fees-and-finance/international-scholarships/",
+    "checked": "2026-12-17",
+    "notes": "2026. Self-funded overseas fee payers who are nationals and residents of the region."
+  }
+]

@@ -1,0 +1,347 @@
+[
+  {
+    "id": "sch-au-australia-awards-bangladesh",
+    "name": "Australia Awards Scholarships – Bangladesh",
+    "provider": "government",
+    "university_id": null,
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": true,
+    "coverage": "full",
+    "amount_text": "Full tuition, return flights, health insurance and a contribution to living costs",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": "30 April each year",
+    "url": "https://australiaawardssouthasiamongolia.org/scholarships/",
+    "checked": "2026-12-17",
+    "notes": "Full-time postgraduate study in priority fields. Scholars must return home for at least two years. Bangladesh programme information at https://australiaawardsbangladesh.org/opportunities/ and https://australiaawardsbangladesh.org/year-in-review-2025/"
+  },
+  {
+    "id": "sch-gb-chevening-bangladesh",
+    "name": "Chevening Scholarships – Bangladesh",
+    "provider": "government",
+    "university_id": null,
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": true,
+    "coverage": "full",
+    "amount_text": "Full funding for a one-year master’s degree",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": "2027–28 applications closed",
+    "url": "https://www.chevening.org/scholarship/bangladesh/",
+    "checked": "2026-12-17",
+    "notes": "Choose an eligible taught course in the UK. Funding details at https://www.chevening.org/scholarships/"
+  },
+  {
+    "id": "sch-gb-commonwealth-masters",
+    "name": "Commonwealth Master’s Scholarships",
+    "provider": "government",
+    "university_id": null,
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": true,
+    "coverage": "full",
+    "amount_text": "Full tuition and GBP 1,712 per month, or GBP 2,000 in London",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": "2027–28 applications closed",
+    "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/",
+    "checked": "2026-12-17",
+    "notes": "For full-time taught degrees. Apply to both the Commission and a nominating agency."
+  },
+  {
+    "id": "sch-gb-commonwealth-shared",
+    "name": "Commonwealth Shared Scholarships",
+    "provider": "government",
+    "university_id": null,
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": true,
+    "coverage": "full",
+    "amount_text": "Full tuition and a living allowance",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": "2027–28 applications closed",
+    "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships-applications/",
+    "checked": "2026-12-17",
+    "notes": "Apply separately for admission to an approved course at a participating university."
+  },
+  {
+    "id": "sch-gb-commonwealth-phd",
+    "name": "Commonwealth PhD Scholarships",
+    "provider": "government",
+    "university_id": null,
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "phd"
+    ],
+    "eligible_bangladesh": true,
+    "coverage": "full",
+    "amount_text": "Full tuition and GBP 1,712 per month, or GBP 2,000 in London",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": "2027–28 applications closed",
+    "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-phd-scholarships-for-least-developed-countries-and-vulnerable-states/",
+    "checked": "2026-12-17",
+    "notes": "Check the nominating agency’s eligibility rules before applying."
+  },
+  {
+    "id": "sch-gb-great-bangladesh",
+    "name": "GREAT Scholarships – Bangladesh",
+    "provider": "government",
+    "university_id": null,
+    "countries": [
+      "gb"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": true,
+    "coverage": "partial",
+    "amount_text": "At least GBP 10,000 towards tuition",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": "Varies by university for 2027–28",
+    "url": "https://study-uk.britishcouncil.org/scholarships-funding/great-scholarships/bangladesh",
+    "checked": "2026-12-17",
+    "notes": "For Bangladesh passport holders permanently resident in Bangladesh. Choose a participating one-year taught postgraduate course."
+  },
+  {
+    "id": "sch-us-fulbright-foreign-student",
+    "name": "Fulbright Foreign Student Program",
+    "provider": "government",
+    "university_id": null,
+    "countries": [
+      "us"
+    ],
+    "levels": [
+      "master",
+      "phd"
+    ],
+    "eligible_bangladesh": true,
+    "coverage": "partial",
+    "amount_text": "Funding support, J-1 visa sponsorship and a health benefit plan",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": "Varies by country and award",
+    "url": "https://foreign.fulbrightonline.org/apply",
+    "checked": "2026-12-17",
+    "notes": "Bangladesh participates. Check which degrees and benefits the local call offers. Applicants must live in the nominating country when applying. Country list at https://foreign.fulbrightonline.org/about/foreign-student-program"
+  },
+  {
+    "id": "sch-ca-graduate-research-doctoral",
+    "name": "Canada Graduate Research Scholarship – Doctoral",
+    "provider": "government",
+    "university_id": null,
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "phd"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "stipend",
+    "amount_text": "CAD 40,000 per year for 36 months",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": "Check your institution’s deadline",
+    "url": "https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program",
+    "checked": "2026-12-17",
+    "notes": "International applicants must be registered in an eligible Canadian doctoral programme by the application deadline. Up to 15% of awards are available to international applicants."
+  },
+  {
+    "id": "sch-ca-ontario-graduate-scholarship",
+    "name": "Ontario Graduate Scholarship at the University of Toronto",
+    "provider": "government",
+    "university_id": null,
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "master",
+      "phd"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "stipend",
+    "amount_text": "CAD 5,000 per session for two or three sessions",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": "Set by each graduate unit",
+    "url": "https://www.sgs.utoronto.ca/awards/ontario-graduate-scholarship/",
+    "checked": "2026-12-17",
+    "notes": "A limited number of awards are available to international students. A valid study permit is required by the unit’s deadline. Apply separately to each institution."
+  },
+  {
+    "id": "sch-de-daad-epos",
+    "name": "DAAD Development-Related Postgraduate Courses (EPOS)",
+    "provider": "other",
+    "university_id": null,
+    "countries": [
+      "de"
+    ],
+    "levels": [
+      "master",
+      "phd"
+    ],
+    "eligible_bangladesh": true,
+    "coverage": "stipend",
+    "amount_text": "EUR 992 per month for graduates or EUR 1,400 for doctoral candidates",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": "Varies by course",
+    "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?detail=50076777",
+    "checked": "2026-12-17",
+    "notes": "For English-taught options, check the individual course requirements. At least two years of relevant professional experience are required. Doctoral funding is exceptional. Eligible countries at https://static.daad.de/media/daad_de/pdfs_nicht_barrierefrei/in-deutschland-studieren-forschen-lehren/dac_laenderliste_epos.pdf"
+  },
+  {
+    "id": "sch-de-erasmus-mundus-emle",
+    "name": "Erasmus Mundus Joint Master – European Master in Law and Economics",
+    "provider": "government",
+    "university_id": null,
+    "countries": [
+      "de"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "full",
+    "amount_text": "Full scholarship including up to EUR 1,400 per month",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": "31 December 2026 for non-European applicants, 15 January 2027 for European applicants",
+    "url": "https://emle.org/application-2/",
+    "checked": "2026-12-17",
+    "notes": "This English-taught joint programme includes the University of Hamburg. Select the scholarship option on the application form. EU funding information at https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters"
+  },
+  {
+    "id": "sch-jp-mext",
+    "name": "Japanese Government (MEXT) Scholarship",
+    "provider": "government",
+    "university_id": null,
+    "countries": [
+      "jp"
+    ],
+    "levels": [
+      "bachelor",
+      "master",
+      "phd"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "full",
+    "amount_text": "Tuition exemption, round-trip airfare and JPY 117,000 per month for undergraduates or JPY 143,000–145,000 for research students",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/",
+    "checked": "2026-12-17",
+    "notes": "Apply through an embassy or a recommending university. Check the language and preparatory requirements for your route, including for English-taught programmes."
+  },
+  {
+    "id": "sch-jp-jasso-honors",
+    "name": "JASSO Honors Scholarship for Privately Financed International Students",
+    "provider": "government",
+    "university_id": null,
+    "countries": [
+      "jp"
+    ],
+    "levels": [
+      "bachelor",
+      "master",
+      "phd"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "stipend",
+    "amount_text": "JPY 48,000 per month, generally for six or twelve months",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://www.studyinjapan.go.jp/en/planning/scholarships/jasso-scholarships/",
+    "checked": "2026-12-17",
+    "notes": "For privately funded students with strong academic results and financial need. Ask your institution about recommendations. English proficiency at CEFR B2 or higher is a language option."
+  },
+  {
+    "id": "sch-my-malaysia-international-scholarship",
+    "name": "Malaysia International Scholarship (MIS)",
+    "provider": "government",
+    "university_id": null,
+    "countries": [
+      "my"
+    ],
+    "levels": [
+      "master",
+      "phd"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "full",
+    "amount_text": "Tuition fees and MYR 1,500 per month",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": "2026–27 applications closed",
+    "url": "https://biasiswa.mohe.gov.my/INTER/doc/MIS/Guidelines%20MIS%202026.pdf",
+    "checked": "2026-12-17",
+    "notes": "The 2026 guidelines include Commonwealth countries in Asia. Check the next call and eligible institutions at https://biasiswa.mohe.gov.my/INTER/index.php?r=scholarship%2Fmis"
+  },
+  {
+    "id": "sch-kr-gks-undergraduate",
+    "name": "Global Korea Scholarship (GKS) – Undergraduate",
+    "provider": "government",
+    "university_id": null,
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": true,
+    "coverage": "full",
+    "amount_text": "Tuition, airfare, Korean language training fees and monthly allowances",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": "30 September 2026 for the 2027 Bangladesh embassy track",
+    "url": "https://overseas.mofa.go.kr/bd-en/brd/m_2124/view.do?seq=760106",
+    "checked": "2026-12-17",
+    "notes": "Check Korean language training rules even for English-taught degrees. Scholarship benefits at https://www.studyinkorea.go.kr/en/plan/scholarship.do"
+  },
+  {
+    "id": "sch-kr-gks-graduate",
+    "name": "Global Korea Scholarship (GKS) – Graduate",
+    "provider": "government",
+    "university_id": null,
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "master",
+      "phd"
+    ],
+    "eligible_bangladesh": true,
+    "coverage": "full",
+    "amount_text": "Tuition, airfare, Korean language training fees and monthly allowances",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": "25 February 2026 for the 2026 Bangladesh embassy track",
+    "url": "https://overseas.mofa.go.kr/bd-en/brd/m_2124/view.do?seq=760090",
+    "checked": "2026-12-17",
+    "notes": "Check the current call for English-taught options and Korean language requirements. Scholarship benefits at https://www.studyinkorea.go.kr/en/plan/scholarship.do"
+  }
+]

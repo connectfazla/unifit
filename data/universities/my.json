@@ -19,7 +19,7 @@
     "acceptance_rate": null,
     "enrollment_total": null,
     "intl_students": null,
-    "scholarships_url": "https://www.apu.edu.my/merit-scholarships",
+    "scholarships_url": "https://www.apu.edu.my/apu-international-students-scholarships-merit-awards",
     "source": "https://www.apu.edu.my/course/bsc-hons-in-computer-science"
   },
   {
@@ -134,7 +134,7 @@
     "acceptance_rate": null,
     "enrollment_total": null,
     "intl_students": null,
-    "scholarships_url": "https://www.monash.edu.my/student-services/financial-assistance",
+    "scholarships_url": "https://www.monash.edu.my/student-services/financial-assistance/undergraduate-scholarships-and-bursaries/merit-scholarships",
     "source": "https://www.monash.edu.my/study/undergraduate/information-technology/bachelor-computer-science"
   },
   {
@@ -157,7 +157,7 @@
     "acceptance_rate": null,
     "enrollment_total": null,
     "intl_students": null,
-    "scholarships_url": "https://www.mmu.edu.my/financial-assistance/",
+    "scholarships_url": "https://www.mmu.edu.my/mmu-scholarship/",
     "source": "https://www.mmu.edu.my/fee-structure-international/"
   },
   {
@@ -226,7 +226,7 @@
     "acceptance_rate": null,
     "enrollment_total": null,
     "intl_students": null,
-    "scholarships_url": "https://scholarship.sunway.edu.my/",
+    "scholarships_url": "https://scholarship.sunway.edu.my/scholarship/sunway-entrance-scholarship",
     "source": "https://sunwayuniversity.edu.my/faculty-of-engineering-and-technology/courses/bachelor-of-science-honours-computer-science"
   },
   {
@@ -479,7 +479,7 @@
     "acceptance_rate": null,
     "enrollment_total": null,
     "intl_students": null,
-    "scholarships_url": "https://www.nottingham.edu.my/Study/Fees-and-Scholarships/Scholarships/Scholarships-financial-assistance.aspx",
+    "scholarships_url": "https://www.nottingham.edu.my/Study/Fees-and-Scholarships/Scholarships/Find-scholarships.aspx",
     "source": "https://www.nottingham.edu.my/ugstudy/course/computer-science-bsc-hons"
   },
   {
@@ -525,7 +525,7 @@
     "acceptance_rate": null,
     "enrollment_total": null,
     "intl_students": null,
-    "scholarships_url": null,
+    "scholarships_url": "https://www.southamptonmalaysia.edu.my/scholarships-financial-aid/undergraduate-scholarships",
     "source": "https://www.southampton.ac.uk/my/undergraduate/courses/bsc-computer-science.page"
   },
   {
@@ -573,5 +573,419 @@
     "intl_students": null,
     "scholarships_url": "https://www.xmu.edu.my/admissions/scholarships-financial-aid",
     "source": "https://www.xmu.edu.my/admissions/tuition-fees"
+  },
+  {
+    "id": "my-universiti-kebangsaan-malaysia",
+    "name": "Universiti Kebangsaan Malaysia",
+    "checked": "2026-12-17",
+    "cc": "my",
+    "slug": "universiti-kebangsaan-malaysia",
+    "city": "Bangi",
+    "region": null,
+    "website": "https://www.ukm.my/gsbukm/master-of-business-administration/",
+    "control": "public",
+    "degrees": [
+      "master"
+    ],
+    "tuition_intl_ug": null,
+    "tuition_intl_grad": 41160,
+    "app_fee_ug": null,
+    "app_fee_grad": null,
+    "acceptance_rate": null,
+    "enrollment_total": null,
+    "intl_students": null,
+    "scholarships_url": null,
+    "source": "https://www.ukm.my/gsbukm/master-of-business-administration/"
+  },
+  {
+    "id": "my-universiti-sains-islam-malaysia",
+    "name": "Universiti Sains Islam Malaysia",
+    "checked": "2026-12-17",
+    "cc": "my",
+    "slug": "universiti-sains-islam-malaysia",
+    "city": "Nilai",
+    "region": null,
+    "website": "https://gsmuamalat.usim.edu.my/program-details/?pid=46",
+    "control": "public",
+    "degrees": [
+      "master"
+    ],
+    "tuition_intl_ug": null,
+    "tuition_intl_grad": null,
+    "app_fee_ug": null,
+    "app_fee_grad": null,
+    "acceptance_rate": null,
+    "enrollment_total": null,
+    "intl_students": null,
+    "scholarships_url": null,
+    "source": "https://gsmuamalat.usim.edu.my/program-details/?pid=46"
+  },
+  {
+    "id": "my-al-madinah-international-university",
+    "name": "Al-Madinah International University",
+    "checked": "2026-12-17",
+    "cc": "my",
+    "slug": "al-madinah-international-university",
+    "city": "Shah Alam",
+    "region": null,
+    "website": "https://cps.mediu.edu.my/master-of-business-administration/",
+    "control": null,
+    "degrees": [
+      "master"
+    ],
+    "tuition_intl_ug": null,
+    "tuition_intl_grad": null,
+    "app_fee_ug": null,
+    "app_fee_grad": null,
+    "acceptance_rate": null,
+    "enrollment_total": null,
+    "intl_students": null,
+    "scholarships_url": null,
+    "source": "https://cps.mediu.edu.my/master-of-business-administration/"
+  },
+  {
+    "id": "my-globalnxt-university",
+    "name": "GlobalNxt University",
+    "checked": "2026-12-17",
+    "cc": "my",
+    "slug": "globalnxt-university",
+    "city": "Kuala Lumpur",
+    "region": null,
+    "website": "https://globalnxt.edu.my/our-programmes/bachelor-of-business-management-honours",
+    "control": null,
+    "degrees": [
+      "bachelor"
+    ],
+    "tuition_intl_ug": null,
+    "tuition_intl_grad": null,
+    "app_fee_ug": null,
+    "app_fee_grad": null,
+    "acceptance_rate": null,
+    "enrollment_total": null,
+    "intl_students": null,
+    "scholarships_url": "https://globalnxt.edu.my/faqs",
+    "source": "https://globalnxt.edu.my/our-programmes/bachelor-of-business-management-honours"
+  },
+  {
+    "id": "my-kpj-healthcare-university",
+    "name": "KPJ Healthcare University",
+    "checked": "2026-12-17",
+    "cc": "my",
+    "slug": "kpj-healthcare-university",
+    "city": "Nilai",
+    "region": null,
+    "website": "https://kpju.edu.my/course/master-of-business-administration-in-healthcare-management-odl/",
+    "control": null,
+    "degrees": [
+      "master"
+    ],
+    "tuition_intl_ug": null,
+    "tuition_intl_grad": null,
+    "app_fee_ug": null,
+    "app_fee_grad": null,
+    "acceptance_rate": null,
+    "enrollment_total": null,
+    "intl_students": null,
+    "scholarships_url": null,
+    "source": "https://kpju.edu.my/course/master-of-business-administration-in-healthcare-management-odl/"
+  },
+  {
+    "id": "my-kuala-lumpur-university-of-science-and-technology",
+    "name": "Kuala Lumpur University of Science and Technology",
+    "checked": "2026-12-17",
+    "cc": "my",
+    "slug": "kuala-lumpur-university-of-science-and-technology",
+    "city": "Kajang",
+    "region": null,
+    "website": "https://klust.edu.my/admissions/international-students/",
+    "control": null,
+    "degrees": [
+      "bachelor"
+    ],
+    "tuition_intl_ug": null,
+    "tuition_intl_grad": null,
+    "app_fee_ug": null,
+    "app_fee_grad": null,
+    "acceptance_rate": null,
+    "enrollment_total": null,
+    "intl_students": null,
+    "scholarships_url": null,
+    "source": "https://klust.edu.my/admissions/international-students/"
+  },
+  {
+    "id": "my-quest-international-university",
+    "name": "Quest International University",
+    "checked": "2026-12-17",
+    "cc": "my",
+    "slug": "quest-international-university",
+    "city": "Ipoh",
+    "region": null,
+    "website": "https://qiu.edu.my/programmes/master-of-business-administration/",
+    "control": null,
+    "degrees": [
+      "master"
+    ],
+    "tuition_intl_ug": null,
+    "tuition_intl_grad": null,
+    "app_fee_ug": null,
+    "app_fee_grad": null,
+    "acceptance_rate": null,
+    "enrollment_total": null,
+    "intl_students": null,
+    "scholarships_url": "https://qiu.edu.my/financial-assistance/",
+    "source": "https://qiu.edu.my/programmes/master-of-business-administration/"
+  },
+  {
+    "id": "my-raffles-university",
+    "name": "Raffles University",
+    "checked": "2026-12-17",
+    "cc": "my",
+    "slug": "raffles-university",
+    "city": "Iskandar Puteri",
+    "region": null,
+    "website": "https://raffles-university.edu.my/programme/bachelor-in-data-science-honours/",
+    "control": null,
+    "degrees": [
+      "bachelor"
+    ],
+    "tuition_intl_ug": null,
+    "tuition_intl_grad": null,
+    "app_fee_ug": null,
+    "app_fee_grad": null,
+    "acceptance_rate": null,
+    "enrollment_total": null,
+    "intl_students": null,
+    "scholarships_url": "https://raffles-university.edu.my/scholarships/",
+    "source": "https://raffles-university.edu.my/programme/bachelor-in-data-science-honours/"
+  },
+  {
+    "id": "my-universiti-kuala-lumpur",
+    "name": "Universiti Kuala Lumpur",
+    "checked": "2026-12-17",
+    "cc": "my",
+    "slug": "universiti-kuala-lumpur",
+    "city": "Kuala Lumpur",
+    "region": null,
+    "website": "https://www.unikl.edu.my/programme/bachelor-of-business-administration-hons-in-management-and-entrepreneurship/",
+    "control": null,
+    "degrees": [
+      "bachelor"
+    ],
+    "tuition_intl_ug": 15600,
+    "tuition_intl_grad": null,
+    "app_fee_ug": null,
+    "app_fee_grad": null,
+    "acceptance_rate": null,
+    "enrollment_total": null,
+    "intl_students": null,
+    "scholarships_url": null,
+    "source": "https://www.unikl.edu.my/programme/bachelor-of-business-administration-hons-in-management-and-entrepreneurship/"
+  },
+  {
+    "id": "my-universiti-tunku-abdul-rahman",
+    "name": "Universiti Tunku Abdul Rahman",
+    "checked": "2026-12-17",
+    "cc": "my",
+    "slug": "universiti-tunku-abdul-rahman",
+    "city": "Kampar",
+    "region": null,
+    "website": "https://admission.utar.edu.my/Entry-Qualifications-and-English-Language-Requirements.php",
+    "control": "private_nonprofit",
+    "degrees": [
+      "bachelor"
+    ],
+    "tuition_intl_ug": null,
+    "tuition_intl_grad": null,
+    "app_fee_ug": null,
+    "app_fee_grad": null,
+    "acceptance_rate": null,
+    "enrollment_total": null,
+    "intl_students": null,
+    "scholarships_url": "https://study.utar.edu.my/International-Students-Fee-Rebate.php",
+    "source": "https://admission.utar.edu.my/Entry-Qualifications-and-English-Language-Requirements.php"
+  },
+  {
+    "id": "my-unitar-international-university",
+    "name": "UNITAR International University",
+    "checked": "2026-12-17",
+    "cc": "my",
+    "slug": "unitar-international-university",
+    "city": "Petaling Jaya",
+    "region": null,
+    "website": "https://www.unitar.my/programme/bachelor-of-business-management-uuckl/",
+    "control": null,
+    "degrees": [
+      "bachelor"
+    ],
+    "tuition_intl_ug": null,
+    "tuition_intl_grad": null,
+    "app_fee_ug": null,
+    "app_fee_grad": null,
+    "acceptance_rate": null,
+    "enrollment_total": null,
+    "intl_students": null,
+    "scholarships_url": "https://www.unitar.my/financial-aid/",
+    "source": "https://www.unitar.my/programme/bachelor-of-business-management-uuckl/"
+  },
+  {
+    "id": "my-international-islamic-university-malaysia",
+    "name": "International Islamic University Malaysia",
+    "checked": "2026-12-17",
+    "cc": "my",
+    "slug": "international-islamic-university-malaysia",
+    "city": "Pagoh",
+    "region": null,
+    "website": "https://kulliyyah.iium.edu.my/kstcl/ecom/",
+    "control": "public",
+    "degrees": [
+      "bachelor"
+    ],
+    "tuition_intl_ug": null,
+    "tuition_intl_grad": null,
+    "app_fee_ug": null,
+    "app_fee_grad": null,
+    "acceptance_rate": null,
+    "enrollment_total": null,
+    "intl_students": null,
+    "scholarships_url": "https://division.iium.edu.my/finance/scholarship/",
+    "source": "https://kulliyyah.iium.edu.my/kstcl/ecom/"
+  },
+  {
+    "id": "my-universiti-sains-malaysia",
+    "name": "Universiti Sains Malaysia",
+    "checked": "2026-12-17",
+    "cc": "my",
+    "slug": "universiti-sains-malaysia",
+    "city": "Gelugor",
+    "region": null,
+    "website": "https://soc.usm.my/index.php/programmes/undergraduate/bachelor-of-economics",
+    "control": "public",
+    "degrees": [
+      "bachelor"
+    ],
+    "tuition_intl_ug": null,
+    "tuition_intl_grad": null,
+    "app_fee_ug": null,
+    "app_fee_grad": null,
+    "acceptance_rate": null,
+    "enrollment_total": null,
+    "intl_students": null,
+    "scholarships_url": null,
+    "source": "https://soc.usm.my/index.php/programmes/undergraduate/bachelor-of-economics"
+  },
+  {
+    "id": "my-universiti-teknologi-mara",
+    "name": "Universiti Teknologi MARA",
+    "checked": "2026-12-17",
+    "cc": "my",
+    "slug": "universiti-teknologi-mara",
+    "city": "Shah Alam",
+    "region": null,
+    "website": "https://aagbs.uitm.edu.my/index.php/academic/programmes/master-in-business-administration-mba",
+    "control": "public",
+    "degrees": [
+      "master"
+    ],
+    "tuition_intl_ug": null,
+    "tuition_intl_grad": null,
+    "app_fee_ug": null,
+    "app_fee_grad": null,
+    "acceptance_rate": null,
+    "enrollment_total": null,
+    "intl_students": null,
+    "scholarships_url": "https://ipsis.uitm.edu.my/apply-now-2-admission/scholarships-and-financial",
+    "source": "https://uitmglobal.uitm.edu.my/images/news/2024/General_Guide.pdf"
+  },
+  {
+    "id": "my-universiti-malaysia-sarawak",
+    "name": "Universiti Malaysia Sarawak",
+    "checked": "2026-12-17",
+    "cc": "my",
+    "slug": "universiti-malaysia-sarawak",
+    "city": "Kota Samarahan",
+    "region": null,
+    "website": "https://www.felc.unimas.my/ba-egc",
+    "control": "public",
+    "degrees": [
+      "bachelor"
+    ],
+    "tuition_intl_ug": null,
+    "tuition_intl_grad": null,
+    "app_fee_ug": null,
+    "app_fee_grad": null,
+    "acceptance_rate": null,
+    "enrollment_total": null,
+    "intl_students": null,
+    "scholarships_url": null,
+    "source": "https://www.felc.unimas.my/ba-egc"
+  },
+  {
+    "id": "my-universiti-malaysia-perlis",
+    "name": "Universiti Malaysia Perlis",
+    "checked": "2026-12-17",
+    "cc": "my",
+    "slug": "universiti-malaysia-perlis",
+    "city": "Arau",
+    "region": null,
+    "website": "https://cgs.unimap.edu.my/index.php/en/programmes/admission-english-requirement",
+    "control": "public",
+    "degrees": [
+      "master"
+    ],
+    "tuition_intl_ug": null,
+    "tuition_intl_grad": null,
+    "app_fee_ug": null,
+    "app_fee_grad": null,
+    "acceptance_rate": null,
+    "enrollment_total": null,
+    "intl_students": null,
+    "scholarships_url": "https://cgs.unimap.edu.my/index.php/en/programmes/international-network-iiuc",
+    "source": "https://cgs.unimap.edu.my/index.php/en/programmes/fees-duration"
+  },
+  {
+    "id": "my-aimst-university",
+    "name": "AIMST University",
+    "checked": "2026-12-17",
+    "cc": "my",
+    "slug": "aimst-university",
+    "city": "Bedong",
+    "region": null,
+    "website": "https://aimst.edu.my/admission/",
+    "control": null,
+    "degrees": [
+      "bachelor"
+    ],
+    "tuition_intl_ug": null,
+    "tuition_intl_grad": null,
+    "app_fee_ug": null,
+    "app_fee_grad": null,
+    "acceptance_rate": null,
+    "enrollment_total": null,
+    "intl_students": null,
+    "scholarships_url": "https://aimst.edu.my/scholarships/",
+    "source": "https://aimst.edu.my/academic/bachelor-in-software-engineering-honours/"
+  },
+  {
+    "id": "my-universiti-putra-malaysia",
+    "name": "Universiti Putra Malaysia",
+    "checked": "2026-12-17",
+    "cc": "my",
+    "slug": "universiti-putra-malaysia",
+    "city": "Serdang",
+    "region": null,
+    "website": "https://www.upm.edu.my/",
+    "control": "public",
+    "degrees": [
+      "bachelor"
+    ],
+    "tuition_intl_ug": 16450,
+    "tuition_intl_grad": null,
+    "app_fee_ug": null,
+    "app_fee_grad": null,
+    "acceptance_rate": null,
+    "enrollment_total": null,
+    "intl_students": null,
+    "scholarships_url": null,
+    "source": "https://akademik.upm.edu.my/upload/dokumen/menul320230410082546International_Undergraduate_(Bachelor_&_Foundation_Studies)_Booklet.pdf"
   }
 ]

@@ -1,0 +1,223 @@
+---
+import Layout from '../components/Layout.astro';
+import Icon from '../components/Icon.astro';
+export function getStaticPaths() {
+  return [
+    [
+      'login',
+      'Sign in',
+      'Pick up where you left off with your saved universities and searches.',
+      'Sign in',
+    ],
+    [
+      'signup',
+      'Create an account',
+      'Save universities and use your scores and budget to find a degree.',
+      'Create account',
+    ],
+    [
+      'forgot-password',
+      'Forgot your password?',
+      'Enter your email and we’ll send you a link to reset your password.',
+      'Send reset link',
+    ],
+    [
+      'reset-password',
+      'Set a new password',
+      'Choose a new password for your Unifit account.',
+      'Update password',
+    ],
+  ].map(([auth, title, intro, action]) => ({ params: { auth }, props: { title, intro, action } }));
+}
+const { title, intro, action } = Astro.props;
+const { auth } = Astro.params;
+const signup = auth === 'signup';
+const signin = auth === 'login';
+const reset = auth === 'reset-password';
+---
+
+<Layout title={title}>
+  <div class="wrap access content">
+    <section>
+      <h1>{title}</h1>
+      <p class="lede">{intro}</p>
+      <form id="credentials" class="entry" method="post" data-action={auth}>
+        {signup && (
+          <label>
+            Name (optional)
+            <input name="name" autocomplete="name" maxlength="100" />
+          </label>
+        )}
+        {!reset && (
+          <label>
+            Email address
+            <input
+              id="email"
+              name="email"
+              type="email"
+              spellcheck="false"
+              autocomplete="username"
+              required
+            />
+          </label>
+        )}
+        {(signin || signup || reset) && (
+          <label>
+            {reset ? 'New password' : 'Password'}
+            <input
+              type="password"
+              id="password"
+              name="password"
+              autocomplete={signin ? 'current-password' : 'new-password'}
+              minlength={signin ? undefined : 8}
+              required
+            />
+            {!signin && <small>Use at least 8 characters.</small>}
+          </label>
+        )}
+        {(signin || signup || reset) && (
+          <div class="password-options">
+            <button
+              type="button"
+              class="text-button"
+              aria-pressed="false"
+              aria-controls="password"
+              id="reveal"
+            >
+              Show password
+            </button>
+            {signin && <a href="/forgot-password/">Forgot password?</a>}
+          </div>
+        )}
+        <button type="submit" class="button" disabled>
+          {action} <Icon name="arrow" />
+        </button>
+        <p role="status"></p>
+      </form>
+      <noscript>Enable JavaScript to use your account.</noscript>
+      <p class="switch">
+        {signin ? (
+          <>
+            New to Unifit? <a href="/signup/">Create an account</a>
+          </>
+        ) : reset ? (
+          <a href="/forgot-password/">Request another reset link</a>
+        ) : (
+          <a href="/login/">Back to sign in</a>
+        )}
+      </p>
+    </section>
+    <div class="scene">
+      <img src="/campus.webp" alt="" width="1800" height="1050" />
+    </div>
+  </div>
+</Layout>
+<style>
+  .access {
+    display: grid;
+    grid-template-columns: minmax(320px, 420px) 1fr;
+    gap: 9%;
+    align-items: center;
+    padding-block: clamp(50px, 8vh, 100px);
+  }
+  .scene {
+    overflow: hidden;
+    border-radius: 28px;
+    background: linear-gradient(135deg, #f3f8ee, #c7e9e4);
+    display: flex;
+    align-items: end;
+    min-height: 500px;
+    height: 100%;
+  }
+  .scene img {
+    width: 115%;
+    height: auto;
+    max-width: none;
+  }
+  h1 {
+    font-size: clamp(3rem, 4.8vw, 4.2rem);
+  }
+  .lede {
+    margin-bottom: 27px;
+    font-size: 1.06rem;
+  }
+  .password-options {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-block: -8px;
+    font-size: 0.95rem;
+  }
+  .password-options button {
+    padding-inline: 0;
+  }
+  .switch {
+    margin-top: 24px;
+    text-align: center;
+  }
+  @media (max-width: 800px) {
+    .access {
+      display: block;
+      max-width: 430px;
+    }
+    .scene {
+      display: none;
+    }
+  }
+</style>
+<script>
+  import { api, changes, session, unavailable, message, nextPath } from '../lib/session';
+  const form = document.querySelector<HTMLFormElement>('#credentials')!;
+  const button = form.querySelector<HTMLButtonElement>('[type=submit]')!;
+  const status = form.querySelector('p')!;
+  const action = form.dataset.action!;
+  const reveal = form.querySelector<HTMLButtonElement>('#reveal');
+  reveal?.addEventListener('click', () => {
+    const password = form.querySelector<HTMLInputElement>('#password')!;
+    const show = password.type === 'password';
+    password.type = show ? 'text' : 'password';
+    reveal.setAttribute('aria-pressed', String(show));
+    reveal.textContent = show ? 'Hide password' : 'Show password';
+  });
+  async function start() {
+    const token = new URLSearchParams(location.search).get('token');
+    if (action === 'reset-password' && token) history.replaceState(null, '', location.pathname);
+    if (!(await session).configured) {
+      status.textContent = unavailable;
+      return;
+    }
+    if (action === 'reset-password' && !token) {
+      status.textContent = 'This link is missing or expired. Request a new reset link.';
+      return;
+    }
+    button.disabled = false;
+    form.onsubmit = async (e) => {
+      e.preventDefault();
+      button.disabled = true;
+      status.textContent = '';
+      try {
+        const fields = Object.fromEntries(new FormData(form));
+        const result = await api(
+          action,
+          action === 'reset-password' ? { ...fields, token } : fields,
+        );
+        if (action === 'forgot-password')
+          status.textContent = 'If the address is registered, check your email for a reset link.';
+        else if (action === 'reset-password') location.replace('/login/');
+        else if (result.signedIn) {
+          changes?.postMessage('login');
+          location.replace(nextPath());
+        } else if (action === 'signup')
+          status.textContent = 'Check your email to confirm your account.';
+        else status.textContent = 'Could not start a session. Please sign in again.';
+      } catch (error) {
+        status.textContent = message(error);
+      } finally {
+        button.disabled = false;
+      }
+    };
+  }
+  start().catch((error) => (status.textContent = message(error)));
+</script>

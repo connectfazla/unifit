@@ -86,6 +86,24 @@ const university = {
   source: text,
   checked: date,
 };
+const choices = (test) => (v) => list(test)(v) && v.length > 0 && new Set(v).size === v.length;
+const scholarship = {
+  id: (v) => slug(v) && v.startsWith('sch-') && country(v.slice(4, 6)) && v[6] === '-',
+  name: text,
+  provider: oneOf('government', 'university', 'other'),
+  university_id: nullable(slug),
+  countries: choices(country),
+  levels: choices(degree),
+  eligible_bangladesh: flag,
+  coverage: oneOf('full', 'partial', 'tuition_waiver', 'stipend', 'fee_waiver'),
+  amount_text: nullable(text),
+  amount_usd_max: amount,
+  automatic: flag,
+  deadline_text: nullable(text),
+  url: https,
+  checked: date,
+  notes: nullable(text),
+};
 const requirement = {
   id: slug,
   name: text,
@@ -201,8 +219,33 @@ function validate(dir) {
       });
     }
   }
+  const awards = new Map();
+  const folder = dir + '/scholarships/';
+  try {
+    const files = readdirSync(root + folder)
+      .filter((f) => f.endsWith('.json'))
+      .sort();
+    if (!files.length) fail(folder, 'missing scholarship data');
+    for (const file of files) {
+      rows(folder + file, scholarship, (row, where) => {
+        unique(awards, row.id, where);
+        if (text(row.id) && Array.isArray(row.countries) && !row.countries.includes(row.id.slice(4, 6)))
+          fail(where, 'scholarship ID country missing from destinations');
+        if (row.provider === 'university') {
+          const school = schools.get(row.university_id);
+          if (!school) fail(where, 'unknown university ' + row.university_id);
+          else if (Array.isArray(row.countries) && !row.countries.includes(school.cc))
+            fail(where, 'university country missing from destinations');
+        } else if (row.university_id !== null) {
+          fail(where, 'only university providers can specify university_id');
+        }
+      });
+    }
+  } catch (error) {
+    fail(folder, error.message);
+  }
   console.log(
-    `${dir}: ${guides.size} countries, ${ids.size} universities, ${pairs.size} requirements for ${covered.size} universities`,
+    `${dir}: ${guides.size} countries, ${ids.size} universities, ${pairs.size} requirements for ${covered.size} universities, ${awards.size} scholarships`,
   );
 }
 

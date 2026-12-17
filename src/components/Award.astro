@@ -1,0 +1,77 @@
+---
+import {
+  awardLevels,
+  countries,
+  providers,
+  coverage,
+  schoolNames,
+  schoolLinks,
+  unknown,
+  type Scholarship,
+} from '../lib/data';
+import Flag from './Flag.astro';
+import Source from './Source.astro';
+interface Props {
+  award: Scholarship;
+  university?: boolean;
+}
+const { award, university } = Astro.props;
+const school = award.university_id;
+const href = school && schoolLinks.get(school);
+---
+
+<article
+  class="result award"
+  id={award.id}
+  data-country={award.countries.join(' ')}
+  data-level={award.levels.join(' ')}
+  data-provider={award.provider}
+  data-coverage={award.coverage}
+  data-bangladesh={award.eligible_bangladesh === true ? '1' : undefined}
+  data-automatic={award.automatic === true ? '1' : undefined}
+>
+  <div class="location">
+    {award.countries.map((cc) => (
+      <span class="award-place">
+        <Flag cc={cc} />
+        {countries.find((c) => c.cc === cc)?.name}
+      </span>
+    ))}
+    <span>· {providers[award.provider]}</span>
+    <span class="level">{coverage[award.coverage]}</span>
+  </div>
+  <h3>{award.name}</h3>
+  {school &&
+    !university &&
+    (href ? (
+      <a href={href + '#scholarships'}>{schoolNames.get(school)}</a>
+    ) : (
+      <p>{schoolNames.get(school)}</p>
+    ))}
+  <p class="award-meta">
+    {award.levels.map((l) => awardLevels[l]).join(' · ')}
+    {award.automatic && ' · Automatic consideration'}
+    {award.eligible_bangladesh && ' · Open to Bangladeshi citizens'}
+    {award.eligible_bangladesh === false && ' · Excludes Bangladeshi citizens'}
+  </p>
+  <dl class="stats">
+    <div>
+      <dt>Amount</dt>
+      <dd>{award.amount_text ?? unknown}</dd>
+    </div>
+    <div>
+      <dt>Deadline</dt>
+      <dd>{award.deadline_text ?? unknown}</dd>
+    </div>
+  </dl>
+  {award.notes && (
+    <p class="award-notes">
+      {award.notes
+        .split(/(https:\/\/[^\s]+[^\s.,;])/g)
+        .map((part, i) => (i % 2 ? <a href={part}>source {(i + 1) / 2}</a> : part))}
+    </p>
+  )}
+  <div class="sources">
+    <Source href={award.url} checked={award.checked} label="Official scholarship page" />
+  </div>
+</article>

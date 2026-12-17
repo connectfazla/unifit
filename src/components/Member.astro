@@ -1,0 +1,46 @@
+---
+import Icon from './Icon.astro';
+import '../styles/member.css';
+---
+
+<div class="member">
+  <a class="signin" href="/login/">
+    Sign in
+  </a>
+  <details hidden id="user-menu">
+    <summary>
+      Account <Icon name="down" size={16} />
+    </summary>
+    <div>
+      <a href="/account/">My account</a>
+      <a href="/admin/" hidden id="manage">
+        Admin
+      </a>
+      <button type="button" data-signout>
+        Sign out
+      </button>
+    </div>
+  </details>
+</div>
+<p id="member-status" role="status"></p>
+<template id="correction">
+  <details class="correction">
+    <summary>
+      Suggest a correction <Icon name="down" size={16} />
+    </summary>
+    <form class="entry" method="post">
+      <label>
+        What needs updating?<textarea rows="3" name="message" required maxlength="3000"></textarea>
+      </label>
+      <label>
+        Official source URL (optional)
+        <input name="source_url" type="url" pattern="https?://.+" />
+      </label>
+      <button class="button">Send correction</button>
+      <p role="status"></p>
+    </form>
+  </details>
+</template>
+<script>
+  import '../lib/member';
+</script>

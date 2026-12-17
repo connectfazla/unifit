@@ -454,6 +454,7 @@ footer {
   min-height: 38px;
 }
 .options input {
+  flex: none;
   width: 18px;
   height: 18px;
   margin: 0;
@@ -1033,5 +1034,65 @@ footer {
 @media (min-width: 801px) and (max-width: 935px) {
   .quick label svg {
     display: none;
+  }
+}
+
+.options p + div {
+  margin-top: 10px;
+}
+.award-badge {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 4px 10px;
+  font-size: 0.86rem;
+  font-weight: 600;
+  border-radius: 7px;
+  background: var(--mint);
+  text-decoration: none;
+}
+.award-badge:hover {
+  text-decoration: underline;
+}
+#scholarships {
+  margin-top: 44px;
+}
+.browse-awards {
+  display: inline-block;
+  margin-top: 18px;
+}
+.award .location {
+  flex-wrap: wrap;
+}
+.award-place {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.award-meta,
+.award h3 + a {
+  display: block;
+  font-size: 0.94rem;
+  margin-top: 7px;
+}
+.award-notes {
+  font-size: 0.94rem;
+  margin-bottom: 16px;
+}
+.award .stats {
+  grid-template-columns: 1.35fr 1fr;
+}
+@media (max-width: 600px) {
+  .award .location {
+    gap: 6px;
+  }
+  .award .location .level {
+    font-size: 0.77rem;
+    padding: 3px 7px;
+  }
+  .award .stats:not(.scores) > div {
+    display: block;
+  }
+  .award .stats:not(.scores) dd {
+    text-align: left;
   }
 }

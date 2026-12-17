@@ -1,0 +1,288 @@
+---
+import Layout from '../components/Layout.astro';
+import { tests, levels } from '../lib/data';
+---
+
+<Layout title="My account">
+  <div class="wrap content workspace">
+    <h1>My account</h1>
+    <p id="page-status" role="status">
+      Loading your account…
+    </p>
+    <noscript>Enable JavaScript to use your account.</noscript>
+    <div id="account" hidden>
+      <div class="bar">
+        <p id="email"></p>
+        <button class="text-button" data-signout>
+          Sign out
+        </button>
+      </div>
+      <div class="account-grid">
+        <section class="profile">
+          <h2>Search preferences</h2>
+          <p>Use these details to start a new university search.</p>
+          <form class="entry" aria-label="Search preferences" id="profile" method="post">
+            <label>
+              Display name
+              <input name="display_name" autocomplete="name" maxlength="100" />
+            </label>
+            <label>
+              Degree
+              <select name="target_level">
+                <option value="">Any degree</option>
+                {Object.entries(levels).map(([value, text]) => (
+                  <option value={value}>{text}</option>
+                ))}
+              </select>
+            </label>
+            <div class="pair">
+              <label>
+                English test
+                <select name="english_test">
+                  {Object.entries(tests).map(([value, text]) => (
+                    <option value={value}>{text}</option>
+                  ))}
+                </select>
+              </label>
+              <label>
+                Score
+                <input
+                  name="score"
+                  type="number"
+                  inputmode="decimal"
+                  min="0"
+                  placeholder="Any score"
+                />
+              </label>
+            </div>
+            <label>
+              Max tuition per year (USD)
+              <input
+                type="number"
+                name="budget_usd"
+                min="0"
+                step="any"
+                inputmode="decimal"
+                placeholder="Any budget"
+              />
+            </label>
+            <button class="button">Save preferences</button>
+            <p role="status"></p>
+          </form>
+        </section>
+        <div class="collections">
+          <section>
+            <h2>Saved universities</h2>
+            <ul id="schools"></ul>
+            <a href="/search/">Find universities</a>
+          </section>
+          <section>
+            <h2>Saved searches</h2>
+            <ul id="searches"></ul>
+          </section>
+          <section>
+            <h2>My correction reports</h2>
+            <ul id="reports"></ul>
+          </section>
+          <section>
+            <h2>Account settings</h2>
+            <a href="/forgot-password/">Reset password</a>
+            <p>To delete your account, send a request to an administrator for review.</p>
+            <div id="deletion"></div>
+            <p id="request-status" role="status"></p>
+          </section>
+        </div>
+      </div>
+    </div>
+  </div>
+</Layout>
+<style is:global>
+  .workspace {
+    overflow-wrap: anywhere;
+  }
+  .workspace .bar,
+  .workspace li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+  }
+  .workspace .bar {
+    margin-block: 4px 32px;
+  }
+  .workspace .bar button,
+  .workspace li button,
+  .workspace li strong {
+    flex: none;
+  }
+  .account-grid {
+    display: grid;
+    grid-template-columns: minmax(330px, 2fr) 3fr;
+    gap: 7%;
+    align-items: start;
+  }
+  .workspace h2 {
+    font-size: 1.5rem;
+    margin-bottom: 12px;
+  }
+  .profile {
+    background: var(--mint);
+    padding: 28px;
+    border-radius: 20px;
+  }
+  .pair {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    gap: 16px;
+  }
+  .collections {
+    display: grid;
+    gap: 36px;
+  }
+  .collections section + section {
+    border-top: 1px solid var(--line);
+    padding-top: 28px;
+  }
+  .collections ul {
+    padding: 0;
+    margin: 0 0 8px;
+  }
+  .collections li {
+    min-height: 38px;
+  }
+  .collections li a {
+    font-weight: 600;
+  }
+  .collections section > p {
+    margin-top: 16px;
+  }
+  #deletion button {
+    color: #9a3324;
+    padding-left: 0;
+  }
+  @media (max-width: 800px) {
+    .account-grid {
+      grid-template-columns: 1fr;
+      gap: 36px;
+    }
+    .profile {
+      padding: 20px;
+    }
+  }
+</style>
+<script>
+  import { privatePage, element, action, link } from '../lib/ui';
+  import { api, message } from '../lib/session';
+  import { limits, type Row } from '../lib/contract';
+  privatePage(async ({ profile, email }) => {
+    const form = document.querySelector<HTMLFormElement>('#profile')!;
+    document.querySelector('#email')!.textContent = email || '';
+    for (const input of form.querySelectorAll<HTMLInputElement | HTMLSelectElement>('[name]')) {
+      if (profile[input.name] != null) input.value = profile[input.name];
+    }
+    const test = form.querySelector<HTMLSelectElement>('select[name=english_test]')!;
+    const score = form.querySelector<HTMLInputElement>('[name=score]')!;
+    function setLimits() {
+      const key = test.value;
+      score.max = String(limits[key]);
+      score.step = key === 'ielts' ? '0.5' : 'any';
+    }
+    setLimits();
+    test.addEventListener('change', () => {
+      score.value = '';
+      setLimits();
+    });
+    form.onsubmit = async (event) => {
+      event.preventDefault();
+      const button = form.querySelector('button')!;
+      button.disabled = true;
+      const fields = Object.fromEntries(
+        [...new FormData(form)].map(([k, v]) => [k, String(v).trim() || null]),
+      );
+      const status = form.querySelector('p')!;
+      try {
+        await api('preferences', {
+          ...fields,
+          score: fields.score ? Number(fields.score) : null,
+          budget_usd: fields.budget_usd ? Number(fields.budget_usd) : null,
+        });
+        status.textContent = 'Preferences saved.';
+      } catch (error) {
+        status.textContent = message(error);
+      } finally {
+        button.disabled = false;
+      }
+    };
+    document.querySelector<HTMLElement>('#account')!.hidden = false;
+    const feedback = document.querySelector<HTMLElement>('#page-status')!;
+    const { schools, searches, reports } = await api<{
+      schools: Row[];
+      searches: Row[];
+      reports: Row[];
+    }>('account', {});
+    function empty(list: Element) {
+      if (!list.childElementCount) list.append(element('li', 'Nothing here yet.'));
+    }
+    function saved(
+      listId: string,
+      item: HTMLAnchorElement,
+      operation: string,
+      keys: Record<string, string>,
+    ) {
+      const list = document.querySelector(listId)!;
+      const row = element('li');
+      const remove = action(
+        'Remove',
+        async () => {
+          await api(operation, keys);
+          row.remove();
+          empty(list);
+          list.parentElement!.querySelector('h2')!.tabIndex = -1;
+          list.parentElement!.querySelector('h2')!.focus();
+        },
+        feedback,
+      );
+      remove.setAttribute('aria-label', 'Remove ' + item.textContent);
+      row.append(item, remove);
+      list.append(row);
+    }
+    for (const school of schools) {
+      saved(
+        '#schools',
+        link(school.name, '/university/' + school.cc + '/' + school.slug + '/'),
+        'remove-university',
+        { id: school.id },
+      );
+    }
+    for (const row of searches)
+      saved('#searches', link(row.label, '/search/?' + row.query), 'remove-search', {
+        id: row.id,
+      });
+    for (const row of reports) {
+      if (row.target_type === 'account_deletion') continue;
+      const li = element('li');
+      const report = element('div');
+      report.append(element('small', row.target_id), element('p', row.message));
+      li.append(report, element('strong', row.status));
+      document.querySelector('#reports')!.append(li);
+    }
+    document.querySelectorAll('.collections ul').forEach(empty);
+    const deletion = document.querySelector('#deletion')!;
+    const pending = 'Deletion requested. An administrator will review it.';
+    if (reports.some((r) => r.target_type === 'account_deletion' && r.status === 'open'))
+      deletion.textContent = pending;
+    else
+      deletion.append(
+        action(
+          'Request account deletion',
+          async () => {
+            if (!confirm('Send a request to permanently delete your account and saved items?'))
+              return;
+            await api('request-deletion', {});
+            deletion.textContent = pending;
+          },
+          document.querySelector('#request-status')!,
+        ),
+      );
+  });
+</script>

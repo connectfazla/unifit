@@ -1,0 +1,720 @@
+[
+  {
+    "id": "sch-de-deggendorf-institute-of-technology-fonds-international",
+    "name": "Fonds International",
+    "provider": "university",
+    "university_id": "de-deggendorf-institute-of-technology",
+    "countries": [
+      "de"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "stipend",
+    "amount_text": "EUR 100–400 per month for one to six months",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.th-deg.de/en/study-with-us/funding",
+    "checked": "2026-12-17",
+    "notes": "International students living at their study location from bachelor’s semester three or master’s semester two. Bavarian state funding."
+  },
+  {
+    "id": "sch-de-hamburg-university-of-applied-sciences-academic-excellence-scholarship-for-international-students",
+    "name": "Academic Excellence Scholarship for International Students",
+    "provider": "university",
+    "university_id": "de-hamburg-university-of-applied-sciences",
+    "countries": [
+      "de"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.haw-hamburg.de/en/international/international-students/funding-and-scholarships/scholarships/",
+    "checked": "2026-12-17",
+    "notes": null
+  },
+  {
+    "id": "sch-de-leibniz-university-hannover-degree-completion-grant",
+    "name": "Degree Completion Grant",
+    "provider": "university",
+    "university_id": "de-leibniz-university-hannover",
+    "countries": [
+      "de"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.uni-hannover.de/en/studium/finanzierung-foerderung/finanzielle-beihilfen-fuer-internationale-studierende",
+    "checked": "2026-12-17",
+    "notes": "For qualifying non-EU students writing their thesis. The committee sets the monthly amount."
+  },
+  {
+    "id": "sch-de-leibniz-university-hannover-emergency-grant",
+    "name": "Emergency Grant",
+    "provider": "university",
+    "university_id": "de-leibniz-university-hannover",
+    "countries": [
+      "de"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.uni-hannover.de/en/studium/finanzierung-foerderung/finanzielle-beihilfen-fuer-internationale-studierende",
+    "checked": "2026-12-17",
+    "notes": "For international students facing an unforeseen financial emergency."
+  },
+  {
+    "id": "sch-de-technical-university-of-munich-high-achievement-waiver-for-new-masters-students",
+    "name": "High Achievement Waiver for New Master’s Students",
+    "provider": "university",
+    "university_id": "de-technical-university-of-munich",
+    "countries": [
+      "de"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "Tuition fees",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.tum.de/en/studies/fees/tuition/scholarships-and-waivers",
+    "checked": "2026-12-17",
+    "notes": "For the first or second semester. Academic ranking evidence is required."
+  },
+  {
+    "id": "sch-de-technical-university-of-munich-financial-need-waiver-scholarship",
+    "name": "Financial Need Waiver Scholarship",
+    "provider": "university",
+    "university_id": "de-technical-university-of-munich",
+    "countries": [
+      "de"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "Tuition fees",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.tum.de/en/studies/fees/tuition/scholarships-and-waivers",
+    "checked": "2026-12-17",
+    "notes": "For the first semester of a degree subject to international tuition."
+  },
+  {
+    "id": "sch-de-technical-university-of-munich-high-achievement-waiver-for-continuing-students",
+    "name": "High Achievement Waiver for Continuing Students",
+    "provider": "university",
+    "university_id": "de-technical-university-of-munich",
+    "countries": [
+      "de"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "Tuition fees",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.tum.de/en/studies/fees/tuition/scholarships-and-waivers",
+    "checked": "2026-12-17",
+    "notes": "From the third semester."
+  },
+  {
+    "id": "sch-de-trier-university-graduation-grant",
+    "name": "Graduation Grant",
+    "provider": "university",
+    "university_id": "de-trier-university",
+    "countries": [
+      "de"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "stipend",
+    "amount_text": "Up to EUR 400 per month for bachelor’s or EUR 500 for master’s students for up to five months",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": "9 October 2026",
+    "url": "https://www.uni-trier.de/en/international/vor-der-einreise-allgemeine-infos/students-funding-international-students/scholarships-for-international-degree-students",
+    "checked": "2026-12-17",
+    "notes": "For international students approaching graduation. The cited round has closed."
+  },
+  {
+    "id": "sch-de-university-of-stuttgart-stibet-i-completion-scholarship",
+    "name": "STIBET I Completion Scholarship",
+    "provider": "university",
+    "university_id": "de-university-of-stuttgart",
+    "countries": [
+      "de"
+    ],
+    "levels": [
+      "bachelor",
+      "master",
+      "phd"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.uni-stuttgart.de/en/study/new-in-stuttgart/finances/international/",
+    "checked": "2026-12-17",
+    "notes": "International Office selection for students in the final stage of a degree. DAAD funded."
+  },
+  {
+    "id": "sch-de-university-of-stuttgart-stibet-i-scholarship-for-special-commitment",
+    "name": "STIBET I Scholarship for Special Commitment",
+    "provider": "university",
+    "university_id": "de-university-of-stuttgart",
+    "countries": [
+      "de"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.uni-stuttgart.de/en/study/new-in-stuttgart/finances/international/",
+    "checked": "2026-12-17",
+    "notes": "For excellent students engaged in international activities. DAAD funded."
+  },
+  {
+    "id": "sch-de-university-of-stuttgart-stibet-i-equal-opportunities-scholarship",
+    "name": "STIBET I Equal Opportunities Scholarship",
+    "provider": "university",
+    "university_id": "de-university-of-stuttgart",
+    "countries": [
+      "de"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.uni-stuttgart.de/en/study/new-in-stuttgart/finances/international/",
+    "checked": "2026-12-17",
+    "notes": "For students facing special challenges such as caregiving or disability. DAAD funded."
+  },
+  {
+    "id": "sch-de-justus-liebig-university-giessen-graduation-scholarship",
+    "name": "Graduation Scholarship",
+    "provider": "university",
+    "university_id": "de-justus-liebig-university-giessen",
+    "countries": [
+      "de"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "stipend",
+    "amount_text": "EUR 300–450 per month",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://www.uni-giessen.de/en/international-pages/study/grants/closingphase",
+    "checked": "2026-12-17",
+    "notes": "Partial support for international students in the final phase of study."
+  },
+  {
+    "id": "sch-de-hof-university-of-applied-sciences-scholarships-for-international-degree-students",
+    "name": "Scholarships for International Degree Students",
+    "provider": "university",
+    "university_id": "de-hof-university-of-applied-sciences",
+    "countries": [
+      "de"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.hof-university.com/studying-at-hof-university/preparing-your-stay/how-to-finance-your-studies.html",
+    "checked": "2026-12-17",
+    "notes": "Limited support for additional living expenses and study materials."
+  },
+  {
+    "id": "sch-de-rheinmain-university-of-applied-sciences-stibet-graduation-grant",
+    "name": "STIBET Graduation Grant",
+    "provider": "university",
+    "university_id": "de-rheinmain-university-of-applied-sciences",
+    "countries": [
+      "de"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.hs-rm.de/en/international/wege-an-die-hsrm/internationale-studierende/studium/scholarships-and-financing-your-studies",
+    "checked": "2026-12-17",
+    "notes": "DAAD funding for students approaching graduation who need financial support."
+  },
+  {
+    "id": "sch-de-bonn-rhein-sieg-university-of-applied-sciences-stibet-degree-completion-grant",
+    "name": "STIBET Degree Completion Grant",
+    "provider": "university",
+    "university_id": "de-bonn-rhein-sieg-university-of-applied-sciences",
+    "countries": [
+      "de"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "stipend",
+    "amount_text": "EUR 650 per month for up to three months",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.h-brs.de/en/scholarships-international-students",
+    "checked": "2026-12-17",
+    "notes": "International students close to graduation. Funded through DAAD."
+  },
+  {
+    "id": "sch-de-catholic-university-of-eichstatt-ingolstadt-partial-scholarship-for-international-students",
+    "name": "Partial Scholarship for International Students",
+    "provider": "university",
+    "university_id": "de-catholic-university-of-eichstatt-ingolstadt",
+    "countries": [
+      "de"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/10360/",
+    "checked": "2026-12-17",
+    "notes": "For academically qualified international students in financial need."
+  },
+  {
+    "id": "sch-de-berlin-school-of-economics-and-law-final-semester-scholarship",
+    "name": "Final Semester Scholarship",
+    "provider": "university",
+    "university_id": "de-berlin-school-of-economics-and-law",
+    "countries": [
+      "de"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.hwr-berlin.de/en/study/studying-at-the-hwr-berlin/scholarships-and-awards",
+    "checked": "2026-12-17",
+    "notes": "For international full-time students completing their degree. DAAD funding."
+  },
+  {
+    "id": "sch-de-european-university-viadrina-viadrina-starting-grant",
+    "name": "Viadrina Starting Grant",
+    "provider": "university",
+    "university_id": "de-european-university-viadrina",
+    "countries": [
+      "de"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "stipend",
+    "amount_text": "EUR 300 monthly for up to ten months",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.europa-uni.de/en/studium/im-studium/finanzierung/index.html",
+    "checked": "2026-12-17",
+    "notes": "First enrollment at a German university. The university lists Poland, Bulgaria, Romania, the Viadrina Intensive Track and Studienbrücke. Check individual calls for restrictions."
+  },
+  {
+    "id": "sch-de-hamburg-university-of-technology-final-phase-scholarship",
+    "name": "Final Phase Scholarship",
+    "provider": "university",
+    "university_id": "de-hamburg-university-of-technology",
+    "countries": [
+      "de"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/9040/",
+    "checked": "2026-12-17",
+    "notes": "Limited funding for international students in the final phase of their program."
+  },
+  {
+    "id": "sch-de-weihenstephan-triesdorf-university-of-applied-sciences-oskar-karl-forster-scholarship",
+    "name": "Oskar Karl Forster Scholarship",
+    "provider": "university",
+    "university_id": "de-weihenstephan-triesdorf-university-of-applied-sciences",
+    "countries": [
+      "de"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "One-time grant for books and learning resources",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/7623/",
+    "checked": "2026-12-17",
+    "notes": "Awarded by the university. Availability is limited."
+  },
+  {
+    "id": "sch-de-ruhr-university-bochum-international-office-scholarship",
+    "name": "International Office Scholarship",
+    "provider": "university",
+    "university_id": "de-ruhr-university-bochum",
+    "countries": [
+      "de"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "stipend",
+    "amount_text": "EUR 500 per month for six months, or EUR 300 per month for students receiving German federal student aid",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": "13 January 2027 for summer semester 2027",
+    "url": "https://international.ruhr-uni-bochum.de/en/scholarship-international-students",
+    "checked": "2026-12-17",
+    "notes": "Normally from semester three. A prior bachelor’s degree from this university can allow earlier application."
+  },
+  {
+    "id": "sch-de-university-of-wuppertal-stibet-graduation-scholarship",
+    "name": "STIBET Graduation Scholarship",
+    "provider": "university",
+    "university_id": "de-university-of-wuppertal",
+    "countries": [
+      "de"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.uni-wuppertal.de/en/international/international-students/funding-possibilities/scholarships-awarded-via-the-international-office/",
+    "checked": "2026-12-17",
+    "notes": "International Office support for students nearing graduation. DAAD funded."
+  },
+  {
+    "id": "sch-de-ilmenau-university-of-technology-graduation-scholarship",
+    "name": "Graduation Scholarship",
+    "provider": "university",
+    "university_id": "de-ilmenau-university-of-technology",
+    "countries": [
+      "de"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.tu-ilmenau.de/en/international/service/we4you-student-service/funding-opportunities",
+    "checked": "2026-12-17",
+    "notes": "The International Office selects recipients for this partial DAAD-funded scholarship."
+  },
+  {
+    "id": "sch-de-university-of-greifswald-excellence-scholarship",
+    "name": "Excellence Scholarship",
+    "provider": "university",
+    "university_id": "de-university-of-greifswald",
+    "countries": [
+      "de"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/10397/",
+    "checked": "2026-12-17",
+    "notes": "Limited awards for advanced students with above-average results."
+  },
+  {
+    "id": "sch-de-university-of-regensburg-international-office-study-grant",
+    "name": "International Office Study Grant",
+    "provider": "university",
+    "university_id": "de-university-of-regensburg",
+    "countries": [
+      "de"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": "Usually the Friday of the first week of lectures",
+    "url": "https://www.uni-regensburg.de/en/international/coming-to-regensburg/pursuing-a-degree-program/funding",
+    "checked": "2026-12-17",
+    "notes": "For financially needy students from non-EU, non-industrialised countries. The university lists two completed bachelor’s semesters or one master’s semester and excludes first-year and visiting students. Confirm eligibility with the International Office."
+  },
+  {
+    "id": "sch-de-european-university-viadrina-viadrina-social-grant",
+    "name": "Viadrina Social Grant",
+    "provider": "university",
+    "university_id": "de-european-university-viadrina",
+    "countries": [
+      "de"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "stipend",
+    "amount_text": "EUR 300 monthly for up to ten months",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://www.europa-uni.de/en/studium/im-studium/finanzierung/index.html",
+    "checked": "2026-12-17",
+    "notes": "For students from Poland facing financial need during the standard period of degree study."
+  },
+  {
+    "id": "sch-de-european-university-viadrina-viadrina-merit-based-grant",
+    "name": "Viadrina Merit-Based Grant",
+    "provider": "university",
+    "university_id": "de-european-university-viadrina",
+    "countries": [
+      "de"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "stipend",
+    "amount_text": "EUR 300 monthly for up to twelve months",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://www.europa-uni.de/en/studium/im-studium/finanzierung/index.html",
+    "checked": "2026-12-17",
+    "notes": "High-achieving degree students within the standard study period. Check the current call for nationality conditions."
+  },
+  {
+    "id": "sch-de-hamburg-university-of-technology-performance-related-scholarship",
+    "name": "Performance-Related Scholarship",
+    "provider": "university",
+    "university_id": "de-hamburg-university-of-technology",
+    "countries": [
+      "de"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/9040/",
+    "checked": "2026-12-17",
+    "notes": "Limited funding for international students."
+  },
+  {
+    "id": "sch-de-hamburg-university-of-technology-scholarship-for-support-work",
+    "name": "Scholarship for Support Work",
+    "provider": "university",
+    "university_id": "de-hamburg-university-of-technology",
+    "countries": [
+      "de"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/9040/",
+    "checked": "2026-12-17",
+    "notes": "Limited funding linked to support work by international students."
+  },
+  {
+    "id": "sch-de-weihenstephan-triesdorf-university-of-applied-sciences-stibet-scholarship-for-engaged-international-students",
+    "name": "STIBET Scholarship for Engaged International Students",
+    "provider": "university",
+    "university_id": "de-weihenstephan-triesdorf-university-of-applied-sciences",
+    "countries": [
+      "de"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/7623/",
+    "checked": "2026-12-17",
+    "notes": "Limited university awards funded through DAAD for particularly engaged international students."
+  },
+  {
+    "id": "sch-de-university-of-hildesheim-international-office-graduation-grant",
+    "name": "International Office Graduation Grant",
+    "provider": "university",
+    "university_id": "de-university-of-hildesheim",
+    "countries": [
+      "de"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/8417/",
+    "checked": "2026-12-17",
+    "notes": "For international students completing a degree. Confirm the current application round with the International Office."
+  },
+  {
+    "id": "sch-de-university-of-hildesheim-international-office-social-commitment-grant",
+    "name": "International Office Social Commitment Grant",
+    "provider": "university",
+    "university_id": "de-university-of-hildesheim",
+    "countries": [
+      "de"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/8417/",
+    "checked": "2026-12-17",
+    "notes": "International students engaged in social activities. Confirm current conditions with the International Office."
+  },
+  {
+    "id": "sch-de-university-of-greifswald-scholarship-for-outstanding-social-engagement",
+    "name": "Scholarship for Outstanding Social Engagement",
+    "provider": "university",
+    "university_id": "de-university-of-greifswald",
+    "countries": [
+      "de"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/10397/",
+    "checked": "2026-12-17",
+    "notes": "Limited to advanced students with clearly above-average results."
+  }
+]

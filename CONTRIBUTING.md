@@ -23,6 +23,16 @@ node --test tests/build.mjs
 npm run preview
 ```
 
+## Correct a scholarship
+
+Include the award name, destination, degree level, application round and official link in your report. For a pull request, search all of `data/scholarships/*.json` for the existing award. Edit it in place and keep its ID stable. Use [the scholarship contract](docs/BRIEF.md) when adding an award. Use `national.json` for national or external programmes and the appropriate batch file for university awards.
+
+- Confirm international eligibility on the official university or government programme page. Set `url` to that HTTPS page and `checked` to the date you read it. Include additional official evidence in `notes`. Avoid scholarship directories.
+- Use a unique `sch-<cc>-<kebab-name>` ID. List study destinations in `countries`. For a university award, set `university_id` to the directory ID. For other providers, leave it `null`.
+- Keep the original currency, period and renewal conditions in `amount_text` and `notes`. Record `amount_usd_max` only for a stated annual maximum in USD. Include the intake year when a deadline is specific to one round. Label closed rounds.
+- Set `eligible_bangladesh` to true only when the source confirms Bangladeshi citizenship qualifies. Check for residence, school location and nationality restrictions. Set `automatic` to true only when the admission application triggers consideration. Use `null` for unknown facts.
+- Run the checks above. Review the scholarship page, destination guide and any linked university and search results.
+
 ## Recording values
 
 - Use `null` when the official source does not establish a value. A recommendation, a typical admitted score or a placement cutoff does not establish an admission minimum.

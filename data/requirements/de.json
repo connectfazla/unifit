@@ -589,5 +589,981 @@
     ],
     "source_url": "https://www.waste.uni-stuttgart.de/about-us/application-requirements/",
     "notes": "English-taught MSc Air Quality Control, Solid Waste and Waste Water Process Engineering. WASTE requires German A2 or the September intensive course. Standard non-EU tuition is EUR 1,500 per semester plus semester charges."
+  },
+  {
+    "id": "de-rptu-university-kaiserslautern-landau",
+    "name": "RPTU University Kaiserslautern-Landau",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 6.5,
+    "toefl_ibt": 81,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester",
+      "Summer semester"
+    ],
+    "source_url": "https://cs.rptu.de/en/studium/studiengaenge/bm-inf/sp.ma/",
+    "notes": "English-taught Computer Science (Master of Science)."
+  },
+  {
+    "id": "de-paderborn-university",
+    "name": "Paderborn University",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 6.5,
+    "toefl_ibt": 80,
+    "duolingo": null,
+    "pte": 75,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester",
+      "Summer semester"
+    ],
+    "source_url": "https://go.upb.de/daad-info-cs",
+    "notes": "English-taught Master of Science in Computer Science."
+  },
+  {
+    "id": "de-university-of-wurzburg",
+    "name": "University of Würzburg",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 6.5,
+    "toefl_ibt": null,
+    "duolingo": null,
+    "pte": 75,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester"
+    ],
+    "source_url": "https://www.wiwi.uni-wuerzburg.de/studium/master/master-management-international/",
+    "notes": "English-taught Management International. DAAD lists TOEFL iBT Home Edition at 85 on the old scale."
+  },
+  {
+    "id": "de-justus-liebig-university-giessen",
+    "name": "Justus Liebig University Giessen",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 7,
+    "toefl_ibt": 95,
+    "duolingo": null,
+    "pte": 76,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester"
+    ],
+    "source_url": "https://www.uni-giessen.de/transition",
+    "notes": "English-taught Transition Management."
+  },
+  {
+    "id": "de-freiberg-university-of-mining-and-technology",
+    "name": "Freiberg University of Mining and Technology",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 6.5,
+    "toefl_ibt": 90,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester"
+    ],
+    "source_url": "https://tu-freiberg.de/en/master-groundwater-management",
+    "notes": "English-taught Groundwater Management."
+  },
+  {
+    "id": "de-university-of-kassel",
+    "name": "University of Kassel",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 5.5,
+    "toefl_ibt": 72,
+    "duolingo": null,
+    "pte": 59,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester",
+      "Summer semester"
+    ],
+    "source_url": "https://www.uni-kassel.de/uni/en/study/artificial-intelligence-and-data-science-master.html",
+    "notes": "English-taught Artificial Intelligence and Data Science. TOEFL iBT on the revised scale requires 4."
+  },
+  {
+    "id": "de-university-of-technology-nuremberg",
+    "name": "University of Technology Nuremberg",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 6.5,
+    "toefl_ibt": 90,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": true,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester"
+    ],
+    "source_url": "https://direc.to/o1Tf",
+    "notes": "English-taught Human and Artificial Intelligence (MSc / MA). German A2 or a German-language university entrance qualification is required by registration of the final paper at the start of semester four. A fully English-taught bachelor’s degree can demonstrate English proficiency."
+  },
+  {
+    "id": "de-hof-university-of-applied-sciences",
+    "name": "Hof University of Applied Sciences",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 6.5,
+    "toefl_ibt": 90,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester",
+      "Summer semester"
+    ],
+    "source_url": "https://www.hof-university.com/studying-at-hof-university/our-degree-programs/applied-research-in-computer-science-msc.html",
+    "notes": "English-taught Applied Research in Computer Science (MSc). DAAD also lists German A1 with proof required."
+  },
+  {
+    "id": "de-dresden-university-of-technology",
+    "name": "Dresden University of Technology",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 6,
+    "toefl_ibt": 80,
+    "duolingo": null,
+    "pte": 60,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester",
+      "Summer semester"
+    ],
+    "source_url": "https://tu-dresden.de/ing/informatik/studium/studienangebot/master-studiengaenge/m-sc-computer-science",
+    "notes": "English-taught Computer Science. TOEFL iBT on the revised scale requires 4.5."
+  },
+  {
+    "id": "de-mittweida-university-of-applied-sciences",
+    "name": "Mittweida University of Applied Sciences",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 6,
+    "toefl_ibt": 76,
+    "duolingo": 110,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester"
+    ],
+    "source_url": "https://www.cb.hs-mittweida.de/en/study-programs-of-the-faculty/applied-mathematics-for-network-and-data-sciences/",
+    "notes": "English-taught Applied Mathematics for Network and Data Sciences."
+  },
+  {
+    "id": "de-rheinmain-university-of-applied-sciences",
+    "name": "RheinMain University of Applied Sciences",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 6.5,
+    "toefl_ibt": 86,
+    "duolingo": null,
+    "pte": 67,
+    "moi_accepted": true,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester",
+      "Summer semester"
+    ],
+    "source_url": "https://www.hs-rm.de/en/engineering/degree-programs/masters-degrees/biomedical-engineering",
+    "notes": "English-taught Biomedical Engineering (MSc). Official proof of an English-taught bachelor’s degree is accepted. TOEFL iBT on the revised scale requires 4.5."
+  },
+  {
+    "id": "de-wismar-university-of-applied-sciences",
+    "name": "Wismar University of Applied Sciences",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 6,
+    "toefl_ibt": 80,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester",
+      "Summer semester"
+    ],
+    "source_url": "https://fg.hs-wismar.de/en/studies/study-courses/architecture/master/",
+    "notes": "English-taught Architecture – Master's Degree Course."
+  },
+  {
+    "id": "de-heinrich-heine-university-dusseldorf",
+    "name": "Heinrich Heine University Düsseldorf",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 6,
+    "toefl_ibt": null,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester"
+    ],
+    "source_url": "https://www.heicad.hhu.de/lehre/masters-programme-ai-and-data-science",
+    "notes": "English-taught Artificial Intelligence and Data Science. TOEFL iBT on the revised scale requires 4."
+  },
+  {
+    "id": "de-braunschweig-university-of-technology",
+    "name": "Braunschweig University of Technology",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 6.5,
+    "toefl_ibt": 95,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester",
+      "Summer semester"
+    ],
+    "source_url": "https://www.tu-braunschweig.de/en/data-science",
+    "notes": "English-taught Data Science."
+  },
+  {
+    "id": "de-university-of-hamburg",
+    "name": "University of Hamburg",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": null,
+    "toefl_ibt": null,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester"
+    ],
+    "source_url": "https://www.wiso.uni-hamburg.de/msc-econ",
+    "notes": "English-taught Master of Science in Economics. DAAD lists English at C1."
+  },
+  {
+    "id": "de-bonn-rhein-sieg-university-of-applied-sciences",
+    "name": "Bonn-Rhein-Sieg University of Applied Sciences",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 5.5,
+    "toefl_ibt": null,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester"
+    ],
+    "source_url": "https://www.h-brs.de/de/wiwi/studienangebot/master/marketing",
+    "notes": "English-taught Marketing (MSc)."
+  },
+  {
+    "id": "de-kiel-university-of-applied-sciences",
+    "name": "Kiel University of Applied Sciences",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 5.5,
+    "toefl_ibt": null,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester",
+      "Summer semester"
+    ],
+    "source_url": "https://www.haw-kiel.de/en/degree-courses/courses/computer-science",
+    "notes": "English-taught Computer Science."
+  },
+  {
+    "id": "de-bielefeld-university",
+    "name": "Bielefeld University",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 5.5,
+    "toefl_ibt": 87,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester"
+    ],
+    "source_url": "https://www.uni-bielefeld.de/fakultaeten/wirtschaftswissenschaften/studium-und-lehre/studieninteressierte/master_qe/",
+    "notes": "English-taught Quantitative Economics."
+  },
+  {
+    "id": "de-university-of-koblenz",
+    "name": "University of Koblenz",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 6.5,
+    "toefl_ibt": 79,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester"
+    ],
+    "source_url": "https://www.uni-koblenz.de/de/studium/studienangebot/web-and-data-science-master-of-science",
+    "notes": "English-taught Web and Data Science (MSc). The university publishes higher scores than the DAAD profile. The university thresholds are shown."
+  },
+  {
+    "id": "de-saarland-university",
+    "name": "Saarland University",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 7,
+    "toefl_ibt": 95,
+    "duolingo": null,
+    "pte": 76,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester",
+      "Summer semester"
+    ],
+    "source_url": "https://www.uni-saarland.de/en/study/programmes/master/informatics.html",
+    "notes": "English-taught Computer Science (MSc)."
+  },
+  {
+    "id": "de-university-of-regensburg",
+    "name": "University of Regensburg",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 6.5,
+    "toefl_ibt": 79,
+    "duolingo": null,
+    "pte": 59,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester",
+      "Summer semester"
+    ],
+    "source_url": "https://www.uni-regensburg.de/en/informatics-data-science/study/prospective-students/msc-computer-science",
+    "notes": "English-taught Computer Science."
+  },
+  {
+    "id": "de-university-of-oldenburg",
+    "name": "University of Oldenburg",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 5.5,
+    "toefl_ibt": 72,
+    "duolingo": null,
+    "pte": 59,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester"
+    ],
+    "source_url": "https://uol.de/en/dsml",
+    "notes": "English-taught Data Science and Machine Learning, MSc. TOEFL iBT on the revised scale requires 4."
+  },
+  {
+    "id": "de-osnabruck-university",
+    "name": "Osnabrück University",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 5.5,
+    "toefl_ibt": null,
+    "duolingo": null,
+    "pte": 59,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester",
+      "Summer semester"
+    ],
+    "source_url": "https://www.uni-osnabrueck.de/en/studying/our-study-programs/study-programs-from-a-z/economics-vwl-master-of-science",
+    "notes": "English-taught Economics."
+  },
+  {
+    "id": "de-lubeck-university-of-applied-sciences",
+    "name": "Lübeck University of Applied Sciences",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 5.5,
+    "toefl_ibt": null,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester",
+      "Summer semester"
+    ],
+    "source_url": "https://www.th-luebeck.de/MM",
+    "notes": "English-taught Mechanical Engineering, MSc. DAAD also lists German A2 with proof required."
+  },
+  {
+    "id": "de-eberswalde-university-for-sustainable-development",
+    "name": "Eberswalde University for Sustainable Development",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": null,
+    "toefl_ibt": null,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester"
+    ],
+    "source_url": "https://www.hnee.de/en/studies/master-programmes/forest-information-technology",
+    "notes": "English-taught Forest Information Technology (FIT). DAAD lists English at B2."
+  },
+  {
+    "id": "de-university-of-cologne",
+    "name": "University of Cologne",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 7,
+    "toefl_ibt": 100,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester"
+    ],
+    "source_url": "https://wiso.uni-koeln.de/en/studies/application/master/master-international-management-cems-mim?mtm_campaign=PortalDAAD-Cems-Mim-course",
+    "notes": "English-taught International Management (CEMS MIM) – Master of Science. TOEFL iBT on the revised scale requires 5."
+  },
+  {
+    "id": "de-university-of-munster",
+    "name": "University of Münster",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 6.5,
+    "toefl_ibt": null,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester",
+      "Summer semester"
+    ],
+    "source_url": "https://master-geoinformatics.info",
+    "notes": "English-taught Geoinformatics and Spatial Data Science (MSc)."
+  },
+  {
+    "id": "de-catholic-university-of-eichstatt-ingolstadt",
+    "name": "Catholic University of Eichstätt-Ingolstadt",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 6,
+    "toefl_ibt": null,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester"
+    ],
+    "source_url": "https://www.ku.de/en/study-offer/data-science-msc",
+    "notes": "English-taught Data Science."
+  },
+  {
+    "id": "de-harz-university-of-applied-sciences",
+    "name": "Harz University of Applied Sciences",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 5.5,
+    "toefl_ibt": 72,
+    "duolingo": null,
+    "pte": 59,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester",
+      "Summer semester"
+    ],
+    "source_url": "https://www.hs-harz.de/en/technology-and-innovation-management",
+    "notes": "English-taught Technology and Innovation Management. TOEFL iBT on the revised scale requires 4."
+  },
+  {
+    "id": "de-mittelhessen-university-of-applied-sciences",
+    "name": "Mittelhessen University of Applied Sciences",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 5.5,
+    "toefl_ibt": null,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester",
+      "Summer semester"
+    ],
+    "source_url": "https://www.thm.de/mnd/fachgebiete/mathematik/m-sc-mathematics-for-sustainability-economics-and-data-science",
+    "notes": "English-taught Mathematics for Sustainability, Business, and Data Science. DAAD also lists German A1 with proof required."
+  },
+  {
+    "id": "de-berlin-school-of-economics-and-law",
+    "name": "Berlin School of Economics and Law",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 7,
+    "toefl_ibt": null,
+    "duolingo": null,
+    "pte": 76,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Summer semester"
+    ],
+    "source_url": "https://www.hwr-berlin.de/en/hwr-berlin/departments-and-bps/department-5-police-and-security-management/studying-at-the-department/degree-programme/detail/55-international-security-management",
+    "notes": "English-taught International Security Management. TOEFL iBT on the revised scale requires 5."
+  },
+  {
+    "id": "de-european-university-viadrina",
+    "name": "European University Viadrina",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 6.5,
+    "toefl_ibt": 80,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester"
+    ],
+    "source_url": "https://www.europa-uni.de/en/studium/studienangebot/master-conflict-democracy/index.html",
+    "notes": "English-taught Conflict and Democracy. TOEFL iBT on the revised scale requires 4.5."
+  },
+  {
+    "id": "de-hamburg-university-of-technology",
+    "name": "Hamburg University of Technology",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 6.5,
+    "toefl_ibt": null,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester"
+    ],
+    "source_url": "https://www.tuhh.de/tuhh/en/studying/before-studying/degree-courses/international-study-programs/data-science",
+    "notes": "English-taught Data Science."
+  },
+  {
+    "id": "de-university-of-siegen",
+    "name": "University of Siegen",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 6.5,
+    "toefl_ibt": 88,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester"
+    ],
+    "source_url": "https://www.master-cs.eti.uni-siegen.de",
+    "notes": "English-taught Computer Science. TOEFL iBT on the revised scale requires 4.5."
+  },
+  {
+    "id": "de-weihenstephan-triesdorf-university-of-applied-sciences",
+    "name": "Weihenstephan-Triesdorf University of Applied Sciences",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 5.5,
+    "toefl_ibt": 72,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester"
+    ],
+    "source_url": "https://www.hswt.de/en/study/study-offer/master/climate-change-management",
+    "notes": "English-taught Climate Change Management (MCC). TOEFL iBT on the revised scale requires 4."
+  },
+  {
+    "id": "de-technical-university-of-darmstadt",
+    "name": "Technical University of Darmstadt",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 7,
+    "toefl_ibt": 95,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester",
+      "Summer semester"
+    ],
+    "source_url": "https://www.informatik.tu-darmstadt.de/studium_fb20/im_studium/studiengaenge_liste/aim_msc.en.jsp",
+    "notes": "English-taught Master of Science in Artificial Intelligence and Machine Learning."
+  },
+  {
+    "id": "de-ruhr-university-bochum",
+    "name": "Ruhr University Bochum",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 7,
+    "toefl_ibt": 100,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester"
+    ],
+    "source_url": "https://informatik.rub.de/en/international/international-study-programs/master-computer-science-overview/",
+    "notes": "English-taught Computer Science MSc. TOEFL iBT on the revised scale requires 5."
+  },
+  {
+    "id": "de-university-of-rostock",
+    "name": "University of Rostock",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 7,
+    "toefl_ibt": 94,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester",
+      "Summer semester"
+    ],
+    "source_url": "https://www.ief.uni-rostock.de/csi-msc",
+    "notes": "English-taught Computer Science International (CSI)."
+  },
+  {
+    "id": "de-university-of-wuppertal",
+    "name": "University of Wuppertal",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 6,
+    "toefl_ibt": 79,
+    "duolingo": null,
+    "pte": 67,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester"
+    ],
+    "source_url": "https://www.csis.uni-wuppertal.de/en/",
+    "notes": "English-taught Computer Simulation in Science (MSc)."
+  },
+  {
+    "id": "de-kiel-university",
+    "name": "Kiel University",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": null,
+    "toefl_ibt": null,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester",
+      "Summer semester"
+    ],
+    "source_url": "https://www.uni-kiel.de/en/tf/study/ma-computer-science",
+    "notes": "English-taught Master of Science in Computer Science. The university specifies CEFR B2 for English. Confirm accepted certificates directly because DAAD lists a different level."
+  },
+  {
+    "id": "de-university-of-hildesheim",
+    "name": "University of Hildesheim",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 6,
+    "toefl_ibt": null,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": true,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester",
+      "Summer semester"
+    ],
+    "source_url": "https://sse.uni-hildesheim.de/en/teaching/software-engineering-master/",
+    "notes": "English-taught Master of Science in Software Engineering. For a degree taught entirely in English, supply a signed and stamped university statement. Confirm the TOEFL format with admissions."
+  },
+  {
+    "id": "de-university-of-augsburg",
+    "name": "University of Augsburg",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": null,
+    "toefl_ibt": null,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester",
+      "Summer semester"
+    ],
+    "source_url": "https://www.uni-augsburg.de/en/fakultaet/mntf/math/studium/studiengaenge/mathe-info-master/",
+    "notes": "English-taught Mathematics and Computer Science. DAAD lists English at B2."
+  },
+  {
+    "id": "de-ilmenau-university-of-technology",
+    "name": "Ilmenau University of Technology",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 7,
+    "toefl_ibt": 95,
+    "duolingo": null,
+    "pte": 76,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester",
+      "Summer semester"
+    ],
+    "source_url": "https://www.tu-ilmenau.de/en/study/before-the-study/range-of-courses/master/data-science-msc",
+    "notes": "English-taught Data Science (MSc). TOEFL iBT on the revised scale requires 5."
+  },
+  {
+    "id": "de-osnabruck-university-of-applied-sciences",
+    "name": "Osnabrück University of Applied Sciences",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 5.5,
+    "toefl_ibt": null,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester"
+    ],
+    "source_url": "https://www.hs-osnabrueck.de/en/study/study-offerings/master/management-in-nonprofit-organisations-ma/program-structure/",
+    "notes": "English-taught Management in Non-Profit Organisations. DAAD also lists German A1 with proof required."
+  },
+  {
+    "id": "de-university-of-greifswald",
+    "name": "University of Greifswald",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 5.5,
+    "toefl_ibt": null,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester",
+      "Summer semester"
+    ],
+    "source_url": "https://physik.uni-greifswald.de/en/study/m-sc-physics/",
+    "notes": "English-taught Master of Science in Physics."
+  },
+  {
+    "id": "de-anhalt-university-of-applied-sciences",
+    "name": "Anhalt University of Applied Sciences",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 6.5,
+    "toefl_ibt": 90,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester",
+      "Summer semester"
+    ],
+    "source_url": "https://www.hs-anhalt.de/studiengaenge/mme.html",
+    "notes": "English-taught Media Engineering. TOEFL iBT on the revised scale requires 4.5."
+  },
+  {
+    "id": "de-technical-university-of-applied-sciences-augsburg",
+    "name": "Technical University of Applied Sciences Augsburg",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 6.5,
+    "toefl_ibt": 72,
+    "duolingo": null,
+    "pte": 59,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester",
+      "Summer semester"
+    ],
+    "source_url": "https://www.tha.de/en/university/faculties/electrical-engineering/study-program/master-electrical-engineering/",
+    "notes": "English-taught Electrical Engineering. DAAD also lists German A1 with proof required."
+  },
+  {
+    "id": "de-lmu-munich",
+    "name": "LMU Munich",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 7,
+    "toefl_ibt": null,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester"
+    ],
+    "source_url": "https://www.som.lmu.de/en/studies/study-offer/master-management-digital-technologies/",
+    "notes": "English-taught Master of Science in Management and Digital Technologies."
+  },
+  {
+    "id": "de-worms-university-of-applied-sciences",
+    "name": "Worms University of Applied Sciences",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 7,
+    "toefl_ibt": null,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester",
+      "Summer semester"
+    ],
+    "source_url": "https://www.hs-worms.de/en/gtm-master",
+    "notes": "English-taught Global Trade Management (MA)."
+  },
+  {
+    "id": "de-dortmund-university-of-applied-sciences-and-arts",
+    "name": "Dortmund University of Applied Sciences and Arts",
+    "checked": "2026-12-17",
+    "level": "master",
+    "ielts": 6.5,
+    "toefl_ibt": 90,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Winter semester"
+    ],
+    "source_url": "https://www.fh-dortmund.de/eurompm?loc=en",
+    "notes": "English-taught European Master's in Project Management (EuroMPM)."
   }
 ]

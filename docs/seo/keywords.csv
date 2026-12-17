@@ -1,0 +1,143 @@
+query,audience,destination,cluster,intent,priority,action,target_or_parent,evidence,autocomplete_seed,ac_bd,ac_in,ac_pk,ac_np,monthly_volume_in,collected
+ielts 6 accepted university in australia,BD IN PK NP,au,IELTS,match minimum,P1,candidate,/ielts/6-0/australia/,Google Autocomplete,ielts 6 accepted universities in,2,2,2,2,,2026-12-17
+ielts 5.5 accepted universities in germany,BD IN PK NP,de,IELTS,match minimum,P1,candidate,/ielts/5-5/germany/,Google Autocomplete,ielts 5.5 universities in,10,10,10,10,,2026-12-17
+ielts 5.5 universities in germany,BD IN PK NP,de,IELTS,match minimum,P1,candidate,/ielts/5-5/germany/,Google Autocomplete,ielts 5.5 universities in,2,2,2,2,,2026-12-17
+ielts 6 accepted university in germany,BD IN PK NP,de,IELTS,match minimum,P1,candidate,/ielts/6-0/germany/,Google Autocomplete,ielts 6 accepted universities in,10,10,10,10,,2026-12-17
+ielts 6 accepted university in uk,BD IN PK NP,gb,IELTS,match minimum,P1,candidate,/ielts/6-0/united-kingdom/,Google Autocomplete,ielts 6 accepted universities in,3,3,3,3,,2026-12-17
+ielts 5.5 universities in korea,BD IN PK NP,kr,IELTS,match minimum,P1,candidate,/ielts/5-5/south-korea/,Google Autocomplete,ielts 5.5 universities in,3,3,3,3,,2026-12-17
+ielts 5.5 universities in usa,BD IN PK NP,us,IELTS,match minimum,P1,candidate,/ielts/5-5/united-states/,Google Autocomplete,ielts 5.5 universities in,4,4,4,4,,2026-12-17
+ielts 6 accepted universities in usa,BD IN PK NP,us,IELTS,match minimum,P1,candidate,/ielts/6-0/united-states/,Google Autocomplete,ielts 6 accepted universities in,1,1,1,1,,2026-12-17
+ielts band 6 accepting universities in usa,BD IN PK NP,us,IELTS,match minimum,P1,candidate,/ielts/6-0/united-states/,Google Autocomplete,universities in usa accepting ielts,9,9,9,9,,2026-12-17
+ielts score 6.5 accepting universities in usa,BD IN PK NP,us,IELTS,match minimum,P1,candidate,/ielts/6-5/united-states/,Google Autocomplete,universities in usa accepting ielts,8,8,8,8,,2026-12-17
+universities in usa accept ielts 5.5,BD IN PK NP,us,IELTS,match minimum,P1,candidate,/ielts/5-5/united-states/,Google Autocomplete,universities in usa accepting ielts,2,2,2,2,,2026-12-17
+universities in usa accept ielts 6,BD IN PK NP,us,IELTS,match minimum,P1,candidate,/ielts/6-0/united-states/,Google Autocomplete,universities in usa accepting ielts,1,1,1,1,,2026-12-17
+universities in usa accepting ielts 6,BD IN PK NP,us,IELTS,match minimum,P1,candidate,/ielts/6-0/united-states/,brief,,,,,,,2026-12-17
+no application fee universities in usa,BD IN PK NP,us,application fee,avoid application cost,P1,hub,/no-application-fee/,Google Autocomplete,no application fee universities in,5,4,6,4,,2026-12-17
+no application fee universities in usa for international students,BD IN PK NP,us,application fee,avoid application cost,P1,hub,/no-application-fee/,Google Autocomplete,no application fee universities in,1,1,1,1,,2026-12-17
+no application fee universities usa,BD IN PK NP,us,application fee,avoid application cost,P1,hub,/no-application-fee/,brief,,,,,,,2026-12-17
+study in australia from bangladesh,BD,au,destination,plan study abroad,P1,guide,/country/au/,Google Autocomplete,study in australia from,1,1,2,2,,2026-12-17
+study in australia from nepal,NP,au,destination,plan study abroad,P1,guide,/country/au/,Google Autocomplete,study in australia from,4,4,4,1,,2026-12-17
+study in australia from pakistan,PK,au,destination,plan study abroad,P1,guide,/country/au/,Google Autocomplete,study in australia from,3,3,1,4,,2026-12-17
+study in canada from bangladesh,BD,ca,destination,plan study abroad,P1,guide,/country/ca/,Google Autocomplete,study in canada from,1,2,2,3,,2026-12-17
+study in canada from india,IN,ca,destination,plan study abroad,P1,guide,/country/ca/,Google Autocomplete,study in canada from,8,1,8,9,,2026-12-17
+study in canada from nepal,NP,ca,destination,plan study abroad,P1,guide,/country/ca/,Google Autocomplete,study in canada from,3,4,3,1,,2026-12-17
+study in canada from pakistan,PK,ca,destination,plan study abroad,P1,guide,/country/ca/,Google Autocomplete,study in canada from,2,3,1,4,,2026-12-17
+study in germany for indian students,IN,de,destination,plan study abroad,P1,guide,/country/de/,Serpstat g_in,,,,,,880,2026-12-17
+study in germany from bangladesh,BD,de,destination,plan study abroad,P1,guide,/country/de/,Google Autocomplete,study in germany from,1,2,3,3,,2026-12-17
+study in germany from india,IN,de,destination,plan study abroad,P1,guide,/country/de/,Google Autocomplete,study in germany from,6,1,6,6,,2026-12-17
+study in germany from nepal,NP,de,destination,plan study abroad,P1,guide,/country/de/,Google Autocomplete,study in germany from,5,4,4,1,,2026-12-17
+study in germany from pakistan,PK,de,destination,plan study abroad,P1,guide,/country/de/,Google Autocomplete,study in germany from,4,3,1,4,,2026-12-17
+study in uk from bangladesh,BD,gb,destination,plan study abroad,P1,guide,/country/gb/,Google Autocomplete,study in uk from,1,2,3,3,,2026-12-17
+study in uk from nepal,NP,gb,destination,plan study abroad,P1,guide,/country/gb/,Google Autocomplete,study in uk from,3,1,2,1,,2026-12-17
+study in uk from pakistan,PK,gb,destination,plan study abroad,P1,guide,/country/gb/,Google Autocomplete,study in uk from,4,3,1,4,,2026-12-17
+study in japan from bangladesh,BD,jp,destination,plan study abroad,P1,guide,/country/jp/,Google Autocomplete,study in japan from,1,3,2,2,,2026-12-17
+study in japan from india,IN,jp,destination,plan study abroad,P1,guide,/country/jp/,Google Autocomplete,study in japan from,5,1,4,3,,2026-12-17
+study in japan from nepal,NP,jp,destination,plan study abroad,P1,guide,/country/jp/,Google Autocomplete,study in japan from,4,4,3,1,,2026-12-17
+study in japan from pakistan,PK,jp,destination,plan study abroad,P1,guide,/country/jp/,Google Autocomplete,study in japan from,7,6,1,6,,2026-12-17
+study in south korea from bangladesh,BD,kr,destination,plan study abroad,P1,guide,/country/kr/,Google Autocomplete,study in south korea from,1,1,2,2,,2026-12-17
+study in south korea from nepal,NP,kr,destination,plan study abroad,P1,guide,/country/kr/,Google Autocomplete,study in south korea from,3,3,3,1,,2026-12-17
+study in south korea from pakistan,PK,kr,destination,plan study abroad,P1,guide,/country/kr/,Google Autocomplete,study in south korea from,2,2,1,3,,2026-12-17
+study in malaysia from bangladesh,BD,my,destination,plan study abroad,P1,guide,/country/my/,Google Autocomplete,study in malaysia from,1,1,2,2,,2026-12-17
+study in malaysia from nepal,NP,my,destination,plan study abroad,P1,guide,/country/my/,Google Autocomplete,study in malaysia from,4,4,4,1,,2026-12-17
+study in malaysia from pakistan,PK,my,destination,plan study abroad,P1,guide,/country/my/,Google Autocomplete,study in malaysia from,3,2,1,3,,2026-12-17
+study in usa from bangladesh,BD,us,destination,plan study abroad,P1,guide,/country/us/,Google Autocomplete,study in usa from,1,1,2,3,,2026-12-17
+study in usa from nepal,NP,us,destination,plan study abroad,P1,guide,/country/us/,Google Autocomplete,study in usa from,2,2,3,1,,2026-12-17
+study in usa from pakistan,PK,us,destination,plan study abroad,P1,guide,/country/us/,Google Autocomplete,study in usa from,3,3,1,4,,2026-12-17
+scholarships for bangladeshi students in australia,BD,au,funding,check citizenship eligibility,P1,hub,/scholarships/,Google Autocomplete,scholarships for bangladeshi students in,3,,,,,2026-12-17
+scholarships for bangladeshi students in uk,BD,gb,funding,check citizenship eligibility,P1,candidate,/scholarships/united-kingdom/,Google Autocomplete,scholarships for bangladeshi students in,1,,,,,2026-12-17
+scholarship for bangladeshi students in japan,BD,jp,funding,check citizenship eligibility,P1,candidate,/scholarships/japan/,Google Autocomplete,scholarships for bangladeshi students in,8,,,,,2026-12-17
+scholarships for bangladeshi students in usa,BD,us,funding,check citizenship eligibility,P1,candidate,/scholarships/united-states/,Google Autocomplete,scholarships for bangladeshi students in,5,,,,,2026-12-17
+mext scholarship,BD IN PK NP,jp,named award,find funding,P1,hub,/scholarships/#sch-jp-mext,Google Autocomplete + Serpstat g_in,mext scholarship,1,1,2,1,27100,2026-12-17
+mext scholarship japan,BD IN PK NP,jp,named award,find funding,P1,hub,/scholarships/#sch-jp-mext,Google Autocomplete,mext scholarship,5,3,4,4,,2026-12-17
+mext scholarship requirements,BD IN PK NP,jp,named award,find funding,P1,hub,/scholarships/#sch-jp-mext,Google Autocomplete,mext scholarship,7,5,,9,,2026-12-17
+gks scholarship,BD IN PK NP,kr,named award,find funding,P1,hub,/scholarships/#sch-kr-global-korea-scholarship,Google Autocomplete,gks scholarship,1,1,2,1,,2026-12-17
+cheap universities in germany for international students,BD IN PK NP,de,tuition,compare costs,P1,candidate,/cheap-universities/germany/,Google Autocomplete,cheap universities in germany for,1,1,1,1,,2026-12-17
+cheap universities in germany for masters,BD IN PK NP,de,tuition,compare costs,P1,candidate,/cheap-universities/germany/,Google Autocomplete,cheap universities in germany for,4,4,4,4,,2026-12-17
+low tuition universities germany for international students,BD IN PK NP,de,tuition,compare costs,P1,candidate,/cheap-universities/germany/,brief,,,,,,,2026-12-17
+low tuition universities in usa for international students,BD IN PK NP,us,tuition,compare costs,P1,candidate,/cheap-universities/united-states/,Google Autocomplete,low tuition universities in,6,6,6,6,,2026-12-17
+universities accepting duolingo 105 in usa,BD IN PK NP,us,Duolingo,match minimum,P2,guide,/country/us/,Google Autocomplete,universities accepting duolingo in,7,7,7,7,,2026-12-17
+universities accepting duolingo in usa,BD IN PK NP,us,Duolingo,check test policy,P2,guide,/country/us/,Google Autocomplete,universities accepting duolingo in,2,2,2,2,,2026-12-17
+moi accepted universities in usa,BD IN PK NP,us,MOI,check test policy,P2,guide,/country/us/,Google Autocomplete,moi accepted universities in,3,5,6,4,,2026-12-17
+pte accepted universities in australia,BD IN PK NP,au,PTE,check test policy,P2,guide,/country/au/,Google Autocomplete,pte accepted universities in,5,5,5,5,,2026-12-17
+pte accepted universities in germany,BD IN PK NP,de,PTE,check test policy,P2,guide,/country/de/,Google Autocomplete,pte accepted universities in,6,6,6,6,,2026-12-17
+pte accepted universities in uk,BD IN PK NP,gb,PTE,check test policy,P2,guide,/country/gb/,Google Autocomplete,pte accepted universities in,4,4,4,4,,2026-12-17
+pte accepted universities in usa,BD IN PK NP,us,PTE,check test policy,P2,guide,/country/us/,Google Autocomplete,pte accepted universities in,2,1,3,2,,2026-12-17
+toefl accepted universities in australia,BD IN PK NP,au,TOEFL,check test policy,P2,guide,/country/au/,Google Autocomplete,toefl accepted universities in,3,3,3,3,,2026-12-17
+toefl accepted universities in canada,BD IN PK NP,ca,TOEFL,check test policy,P2,guide,/country/ca/,Google Autocomplete,toefl accepted universities in,6,6,6,6,,2026-12-17
+toefl accepted universities in germany,BD IN PK NP,de,TOEFL,check test policy,P2,guide,/country/de/,Google Autocomplete,toefl accepted universities in,4,4,4,4,,2026-12-17
+toefl accepted universities in uk,BD IN PK NP,gb,TOEFL,check test policy,P2,guide,/country/gb/,Google Autocomplete,toefl accepted universities in,1,1,1,1,,2026-12-17
+toefl accepted universities in usa,BD IN PK NP,us,TOEFL,check test policy,P2,guide,/country/us/,Google Autocomplete,toefl accepted universities in,5,5,5,5,,2026-12-17
+study in australia from india,IN,au,destination,plan study abroad,P2,guide,/country/au/,Google Autocomplete,study in australia from,6,7,6,7,,2026-12-17
+study in australia from nepal requirements,NP,au,destination,check requirements,P2,guide,/country/au/,Google Autocomplete,study in australia from,9,9,9,9,,2026-12-17
+study in canada from nepal requirements,NP,ca,destination,check requirements,P2,guide,/country/ca/,Google Autocomplete,study in canada from,9,9,9,2,,2026-12-17
+study in germany from nepal requirements,NP,de,destination,check requirements,P2,guide,/country/de/,Google Autocomplete,study in germany from,9,9,9,2,,2026-12-17
+study in uk from bangladesh cost,BD,gb,destination,compare costs,P2,guide,/country/gb/,Google Autocomplete,study in uk from,2,5,5,6,,2026-12-17
+study in uk from india,IN,gb,destination,plan study abroad,P2,guide,/country/gb/,Google Autocomplete,study in uk from,9,9,9,9,,2026-12-17
+study in uk from nepal requirements,NP,gb,destination,check requirements,P2,guide,/country/gb/,Google Autocomplete,study in uk from,8,8,8,2,,2026-12-17
+study in japan from bangladesh cost,BD,jp,destination,compare costs,P2,guide,/country/jp/,Google Autocomplete,study in japan from,2,5,5,4,,2026-12-17
+study in south korea from bangladesh cost,BD,kr,destination,compare costs,P2,guide,/country/kr/,Google Autocomplete,study in south korea from,7,7,7,7,,2026-12-17
+study in south korea from bangladesh requirements,BD,kr,destination,check requirements,P2,guide,/country/kr/,Google Autocomplete,study in south korea from,4,4,4,4,,2026-12-17
+study in south korea from india,IN,kr,destination,plan study abroad,P2,guide,/country/kr/,Google Autocomplete,study in south korea from,6,6,6,6,,2026-12-17
+study in south korea from nepal requirements,NP,kr,destination,check requirements,P2,guide,/country/kr/,Google Autocomplete,study in south korea from,5,5,5,5,,2026-12-17
+study in malaysia from bangladesh cost,BD,my,destination,compare costs,P2,guide,/country/my/,Google Autocomplete,study in malaysia from,5,5,5,5,,2026-12-17
+study in malaysia from bangladesh with scholarship,BD,my,destination,find funding,P2,guide,/country/my/,Google Autocomplete,study in malaysia from,2,3,3,4,,2026-12-17
+study in usa from india,IN,us,destination,plan study abroad,P2,guide,/country/us/,Google Autocomplete,study in usa from,6,6,6,6,,2026-12-17
+study in usa from nepal requirements,NP,us,destination,check requirements,P2,guide,/country/us/,Google Autocomplete,study in usa from,5,5,5,2,,2026-12-17
+australia awards scholarship bangladesh,BD,au,funding,find funding,P2,hub,/scholarships/,editorial,,,,,,,2026-12-17
+daad epos scholarship,BD IN PK NP,de,funding,find funding,P2,candidate,/scholarships/germany/,editorial,,,,,,,2026-12-17
+scholarships in germany for international students,BD IN PK NP,de,funding,find funding,P2,candidate,/scholarships/germany/,editorial,,,,,,,2026-12-17
+chevening scholarship bangladesh,BD,gb,funding,find funding,P2,candidate,/scholarships/united-kingdom/,editorial,,,,,,,2026-12-17
+universities in ontario for international students,BD IN PK NP,ca,region,choose location,P2,candidate,/universities/ca/ontario/,Google Autocomplete,universities in ontario for,2,2,2,2,,2026-12-17
+universities in ontario for masters,BD IN PK NP,ca,region,choose location,P2,candidate,/universities/ca/ontario/,Google Autocomplete,universities in ontario for,1,1,1,1,,2026-12-17
+universities in texas for international students,BD IN PK NP,us,region,choose location,P2,candidate,/universities/us/texas/,Google Autocomplete,universities in texas for,1,2,1,1,,2026-12-17
+universities in texas for masters,BD IN PK NP,us,region,choose location,P2,candidate,/universities/us/texas/,Google Autocomplete,universities in texas for,2,1,2,2,,2026-12-17
+hec montreal ielts requirement,BD IN PK NP,ca,university,verify degree facts,P2,profile,/university/ca/hec-montreal/,editorial,,,,,,,2026-12-17
+university of bonn tuition fees,BD IN PK NP,de,university,verify degree facts,P2,profile,/university/de/university-of-bonn/,editorial,,,,,,,2026-12-17
+yale university application fee,BD IN PK NP,us,university,verify degree facts,P2,profile,/university/us/yale-university/,editorial,,,,,,,2026-12-17
+universities accepting duolingo in australia,BD IN PK NP,au,Duolingo,check test policy,P3,gap,/country/au/,Google Autocomplete,universities accepting duolingo in,3,3,3,3,,2026-12-17
+universities accepting duolingo in germany,BD IN PK NP,de,Duolingo,check test policy,P3,gap,/country/de/,Google Autocomplete,universities accepting duolingo in,6,6,6,6,,2026-12-17
+universities accepting duolingo in uk,BD IN PK NP,gb,Duolingo,check test policy,P3,gap,/country/gb/,Google Autocomplete,universities accepting duolingo in,1,1,1,1,,2026-12-17
+ielts 5.5 accepted universities in australia,BD IN PK NP,au,IELTS,match minimum,P3,gap,/country/au/,Google Autocomplete,ielts 5.5 universities in,7,7,7,7,,2026-12-17
+ielts 5.5 universities in australia,BD IN PK NP,au,IELTS,match minimum,P3,gap,/country/au/,Google Autocomplete,ielts 5.5 universities in,1,1,1,1,,2026-12-17
+ielts 5.5 accepted universities in canada,BD IN PK NP,ca,IELTS,match minimum,P3,gap,/country/ca/,Google Autocomplete,ielts 5.5 universities canada,1,1,1,1,,2026-12-17
+ielts 5.5 band universities in canada for masters,BD IN PK NP,ca,IELTS,match minimum,P3,gap,/country/ca/,Google Autocomplete,ielts 5.5 universities canada,2,2,2,2,,2026-12-17
+ielts 5.5 universities canada,BD IN PK NP,ca,IELTS,match minimum,P3,gap,/country/ca/,brief,,,,,,,2026-12-17
+ielts 6 accepted university in canada,BD IN PK NP,ca,IELTS,match minimum,P3,gap,/country/ca/,Google Autocomplete,ielts 6 accepted universities in,4,4,4,4,,2026-12-17
+ielts 5.5 accepted universities in uk,BD IN PK NP,gb,IELTS,match minimum,P3,gap,/country/gb/,Google Autocomplete,ielts 5.5 universities in,8,8,8,8,,2026-12-17
+ielts 5.5 university in uk,BD IN PK NP,gb,IELTS,match minimum,P3,gap,/country/gb/,Google Autocomplete,ielts 5.5 universities in,5,5,5,5,,2026-12-17
+moi accepted universities in canada,BD IN PK NP,ca,MOI,check test policy,P3,gap,/country/ca/,Google Autocomplete,moi accepted universities in,2,6,7,5,,2026-12-17
+moi accepted universities in germany,BD IN PK NP,de,MOI,check test policy,P3,gap,/country/de/,Google Autocomplete,moi accepted universities in,8,4,5,2,,2026-12-17
+moi accepted universities in germany for masters,BD IN PK NP,de,MOI,check test policy,P3,gap,/country/de/,Google Autocomplete,moi accepted universities in,4,,8,6,,2026-12-17
+moi accepted universities in uk,BD IN PK NP,gb,MOI,check test policy,P3,gap,/country/gb/,Google Autocomplete,moi accepted universities in,1,1,1,1,,2026-12-17
+moi accepted universities in south korea,BD IN PK NP,kr,MOI,check test policy,P3,gap,/country/kr/,Google Autocomplete,moi accepted universities in,9,,,,,2026-12-17
+no application fee universities in canada,BD IN PK NP,ca,application fee,avoid application cost,P3,gap,/no-application-fee/,Google Autocomplete,no application fee universities in,7,6,7,6,,2026-12-17
+no application fee universities in canada for international students,BD IN PK NP,ca,application fee,avoid application cost,P3,gap,/no-application-fee/,Google Autocomplete,no application fee universities in,9,7,8,7,,2026-12-17
+no application fee universities in germany for international students,BD IN PK NP,de,application fee,avoid application cost,P3,gap,/no-application-fee/,Google Autocomplete,no application fee universities in,2,9,9,9,,2026-12-17
+scholarships for indian students in australia,IN,au,funding,check citizenship eligibility,P3,gap,/scholarships/,Google Autocomplete,scholarships for indian students in,,3,,,,2026-12-17
+scholarships for nepali students in australia,NP,au,funding,check citizenship eligibility,P3,gap,/scholarships/,Google Autocomplete,scholarships for nepali students in,,,,2,,2026-12-17
+scholarships for pakistani students in australia,PK,au,funding,check citizenship eligibility,P3,gap,/scholarships/,Google Autocomplete,scholarships for pakistani students in,,,8,,,2026-12-17
+scholarships for bangladeshi students in canada,BD,ca,funding,check citizenship eligibility,P3,gap,/scholarships/,Google Autocomplete,scholarships for bangladeshi students in,2,,,,,2026-12-17
+scholarships for indian students in canada,IN,ca,funding,check citizenship eligibility,P3,gap,/scholarships/,Google Autocomplete,scholarships for indian students in,,7,,,,2026-12-17
+scholarships for pakistani students in canada,PK,ca,funding,check citizenship eligibility,P3,gap,/scholarships/,Google Autocomplete,scholarships for pakistani students in,,,7,,,2026-12-17
+scholarship for nepali students in germany,NP,de,funding,check citizenship eligibility,P3,gap,/scholarships/,Google Autocomplete,scholarships for nepali students in,,,,6,,2026-12-17
+scholarships for indian students in germany,IN,de,funding,check citizenship eligibility,P3,gap,/scholarships/,Google Autocomplete,scholarships for indian students in,,2,,,,2026-12-17
+scholarships for pakistani students in germany,PK,de,funding,check citizenship eligibility,P3,gap,/scholarships/,Google Autocomplete,scholarships for pakistani students in,,,2,,,2026-12-17
+scholarships for indian students in uk,IN,gb,funding,check citizenship eligibility,P3,gap,/scholarships/,Google Autocomplete,scholarships for indian students in,,1,,,,2026-12-17
+scholarships for nepali students in uk,NP,gb,funding,check citizenship eligibility,P3,gap,/scholarships/,Google Autocomplete,scholarships for nepali students in,,,,3,,2026-12-17
+scholarships for pakistani students in uk,PK,gb,funding,check citizenship eligibility,P3,gap,/scholarships/,Google Autocomplete,scholarships for pakistani students in,,,1,,,2026-12-17
+scholarship for nepali students in japan,NP,jp,funding,check citizenship eligibility,P3,gap,/scholarships/,Google Autocomplete,scholarships for nepali students in,,,,8,,2026-12-17
+scholarships for indian students in japan,IN,jp,funding,check citizenship eligibility,P3,gap,/scholarships/,Google Autocomplete,scholarships for indian students in,,5,,,,2026-12-17
+scholarships for indian students in usa,IN,us,funding,check citizenship eligibility,P3,gap,/scholarships/,Google Autocomplete,scholarships for indian students in,,4,,,,2026-12-17
+scholarships for nepali students in usa,NP,us,funding,check citizenship eligibility,P3,gap,/scholarships/,Google Autocomplete,scholarships for nepali students in,,,,1,,2026-12-17
+mext scholarship bangladesh,BD,jp,named award,verify eligibility or dates,P3,gap,/scholarships/#sch-jp-mext,Google Autocomplete,mext scholarship,4,,,,,2026-12-17
+mext scholarship deadline,BD IN PK NP,jp,named award,verify eligibility or dates,P3,gap,/scholarships/#sch-jp-mext,Google Autocomplete,mext scholarship,,,,8,,2026-12-17
+mext scholarship eligibility for indian students,IN,jp,named award,verify eligibility or dates,P3,gap,/scholarships/#sch-jp-mext,Google Autocomplete,mext scholarship,,8,,,,2026-12-17
+mext scholarship for bangladeshi students,BD,jp,named award,verify eligibility or dates,P3,gap,/scholarships/#sch-jp-mext,Google Autocomplete,mext scholarship,9,,,,,2026-12-17
+mext scholarship for pakistani teachers,PK,jp,named award,verify eligibility or dates,P3,gap,/scholarships/#sch-jp-mext,Google Autocomplete,mext scholarship,,,7,,,2026-12-17
+mext scholarship nepal,NP,jp,named award,verify eligibility or dates,P3,gap,/scholarships/#sch-jp-mext,Google Autocomplete,mext scholarship,,,,2,,2026-12-17
+gks scholarship bangladesh,BD,kr,named award,verify eligibility or dates,P3,gap,/scholarships/#sch-kr-global-korea-scholarship,Google Autocomplete,gks scholarship,7,,,,,2026-12-17
+gks scholarship nepal,NP,kr,named award,verify eligibility or dates,P3,gap,/scholarships/#sch-kr-global-korea-scholarship,Google Autocomplete,gks scholarship,,,,5,,2026-12-17
+low tuition universities in australia for international students,BD IN PK NP,au,tuition,compare costs,P3,gap,/country/au/,Google Autocomplete,low tuition universities in,9,9,9,9,,2026-12-17
+low tuition universities in canada,BD IN PK NP,ca,tuition,compare costs,P3,gap,/country/ca/,Google Autocomplete,low tuition universities in,1,1,1,1,,2026-12-17
+low tuition universities in canada for international students,BD IN PK NP,ca,tuition,compare costs,P3,gap,/country/ca/,Google Autocomplete,low tuition universities in,2,2,2,2,,2026-12-17
+low tuition universities in uk,BD IN PK NP,gb,tuition,compare costs,P3,gap,/country/gb/,Google Autocomplete,low tuition universities in,4,4,4,4,,2026-12-17

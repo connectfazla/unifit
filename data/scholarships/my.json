@@ -1,0 +1,677 @@
+[
+  {
+    "id": "sch-my-asia-pacific-university-of-technology-and-innovation-international-students-scholarships-and-merit-awards",
+    "name": "International Students Scholarships and Merit Awards",
+    "provider": "university",
+    "university_id": "my-asia-pacific-university-of-technology-and-innovation",
+    "countries": [
+      "my"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "Up to 30% discount for the listed A-Level results",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": "31 December 2026",
+    "url": "https://www.apu.edu.my/apu-international-students-scholarships-merit-awards",
+    "checked": "2026-12-17",
+    "notes": "First come, first served. Limited awards."
+  },
+  {
+    "id": "sch-my-curtin-university-malaysia-curtin-malaysia-merit-scholarship",
+    "name": "Curtin Malaysia Merit Scholarship",
+    "provider": "university",
+    "university_id": "my-curtin-university-malaysia",
+    "countries": [
+      "my"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://curtin.edu.my/study/scholarships/internal-scholarships/curtin-malaysia-merit-scholarship/",
+    "checked": "2026-12-17",
+    "notes": "For new international students or students progressing from foundation or diploma. Other scholarships are excluded."
+  },
+  {
+    "id": "sch-my-curtin-university-malaysia-pro-vice-chancellor-excellence-scholarship",
+    "name": "Pro Vice-Chancellor Excellence Scholarship",
+    "provider": "university",
+    "university_id": "my-curtin-university-malaysia",
+    "countries": [
+      "my"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "50% of tuition",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://curtin.edu.my/study/scholarships/internal-scholarships/pro-vice-chancellor-international-scholarship/",
+    "checked": "2026-12-17",
+    "notes": "Current full-time degree students from year two with a course weighted average of 80%. The published application period is for semester one."
+  },
+  {
+    "id": "sch-my-inti-international-university-inti-international-education-scholarship",
+    "name": "INTI International Education Scholarship",
+    "provider": "university",
+    "university_id": "my-inti-international-university",
+    "countries": [
+      "my"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "Up to 45% of first-year tuition",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://newinti.edu.my/international-students/international-scholarship/",
+    "checked": "2026-12-17",
+    "notes": "New international students only. English programs and non-tuition charges are excluded."
+  },
+  {
+    "id": "sch-my-monash-university-malaysia-monash-high-achiever-award-for-new-students",
+    "name": "Monash High Achiever Award for New Students",
+    "provider": "university",
+    "university_id": "my-monash-university-malaysia",
+    "countries": [
+      "my"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "MYR 10,000 per year",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.monash.edu.my/student-services/financial-assistance/undergraduate-scholarships-and-bursaries/merit-scholarships",
+    "checked": "2026-12-17",
+    "notes": "Two instalments subject to satisfactory progress."
+  },
+  {
+    "id": "sch-my-monash-university-malaysia-monash-high-achiever-award-for-continuing-students",
+    "name": "Monash High Achiever Award for Continuing Students",
+    "provider": "university",
+    "university_id": "my-monash-university-malaysia",
+    "countries": [
+      "my"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "MYR 10,000 per year",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.monash.edu.my/student-services/financial-assistance/undergraduate-scholarships-and-bursaries/merit-scholarships",
+    "checked": "2026-12-17",
+    "notes": "Two instalments subject to satisfactory progress."
+  },
+  {
+    "id": "sch-my-monash-university-malaysia-monash-pharmacy-excellence-scholarship",
+    "name": "Monash Pharmacy Excellence Scholarship",
+    "provider": "university",
+    "university_id": "my-monash-university-malaysia",
+    "countries": [
+      "my"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "25% or 50% of tuition for four years",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.monash.edu.my/student-services/financial-assistance/undergraduate-scholarships-and-bursaries/merit-scholarships",
+    "checked": "2026-12-17",
+    "notes": "New full-time Bachelor of Pharmacy (Honours) students."
+  },
+  {
+    "id": "sch-my-monash-university-malaysia-outstanding-achiever-award-for-uec-graduates",
+    "name": "Outstanding Achiever Award for UEC Graduates",
+    "provider": "university",
+    "university_id": "my-monash-university-malaysia",
+    "countries": [
+      "my"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "MYR 15,000 per year",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.monash.edu.my/student-services/financial-assistance/undergraduate-scholarships-and-bursaries/merit-scholarships",
+    "checked": "2026-12-17",
+    "notes": "For UEC graduates. Academic progress conditions apply."
+  },
+  {
+    "id": "sch-my-monash-university-malaysia-leadership-award-for-uec-graduates",
+    "name": "Leadership Award for UEC Graduates",
+    "provider": "university",
+    "university_id": "my-monash-university-malaysia",
+    "countries": [
+      "my"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "MYR 8,000 per year",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.monash.edu.my/student-services/financial-assistance/undergraduate-scholarships-and-bursaries/merit-scholarships",
+    "checked": "2026-12-17",
+    "notes": "For UEC graduates. Academic progress conditions apply."
+  },
+  {
+    "id": "sch-my-monash-university-malaysia-female-in-engineering-scholarship",
+    "name": "Female in Engineering Scholarship",
+    "provider": "university",
+    "university_id": "my-monash-university-malaysia",
+    "countries": [
+      "my"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "MYR 6,000 for the first year",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.monash.edu.my/student-services/financial-assistance/undergraduate-scholarships-and-bursaries/merit-scholarships",
+    "checked": "2026-12-17",
+    "notes": "For female engineering students."
+  },
+  {
+    "id": "sch-my-multimedia-university-mmu-newbie-rebate",
+    "name": "MMU Newbie Rebate",
+    "provider": "university",
+    "university_id": "my-multimedia-university",
+    "countries": [
+      "my"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "10% of program fees",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.mmu.edu.my/wp-content/uploads/2026/10/OCT-2026-Scholarships-_-Financial-Aids-Pre-U-_-Undergraduate-International-Students.pdf",
+    "checked": "2026-12-17",
+    "notes": "For self-funded new and progressing international students. October 2026 terms."
+  },
+  {
+    "id": "sch-my-multimedia-university-mmu-merit-international-scholarship",
+    "name": "MMU Merit International Scholarship",
+    "provider": "university",
+    "university_id": "my-multimedia-university",
+    "countries": [
+      "my"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "25% at CGPA 3.50–3.74 or 50% at 3.75 and above",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.mmu.edu.my/wp-content/uploads/2026/10/OCT-2026-Scholarships-_-Financial-Aids-Pre-U-_-Undergraduate-International-Students.pdf",
+    "checked": "2026-12-17",
+    "notes": "For self-funded international students after the first long trimester. October 2026 terms."
+  },
+  {
+    "id": "sch-my-multimedia-university-mmu-achievers-research-scholarship",
+    "name": "MMU Achievers Research Scholarship",
+    "provider": "university",
+    "university_id": "my-multimedia-university",
+    "countries": [
+      "my"
+    ],
+    "levels": [
+      "master",
+      "phd"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "Admission, program, student development, subject and thesis examination fees",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.mmu.edu.my/wp-content/uploads/2026/10/OCT-2026-Scholarships-_-Financial-Aids-Postgraduate-International-Students.pdf",
+    "checked": "2026-12-17",
+    "notes": "Full-time research applicants with an offer who have yet to register. October 2026 terms."
+  },
+  {
+    "id": "sch-my-nilai-university-high-achievers-scholarship",
+    "name": "High Achievers Scholarship",
+    "provider": "university",
+    "university_id": "my-nilai-university",
+    "countries": [
+      "my"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "50% tuition waiver",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.nilai.edu.my/scholarships/international-students",
+    "checked": "2026-12-17",
+    "notes": "International student award. Continuing academic and attendance conditions apply."
+  },
+  {
+    "id": "sch-my-nilai-university-merit-scholarship",
+    "name": "Merit Scholarship",
+    "provider": "university",
+    "university_id": "my-nilai-university",
+    "countries": [
+      "my"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "25% tuition waiver",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.nilai.edu.my/scholarships/international-students",
+    "checked": "2026-12-17",
+    "notes": "International student award. Check the qualification-specific academic criteria."
+  },
+  {
+    "id": "sch-my-sunway-university-sunway-entrance-scholarship",
+    "name": "Sunway Entrance Scholarship",
+    "provider": "university",
+    "university_id": "my-sunway-university",
+    "countries": [
+      "my"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://scholarship.sunway.edu.my/scholarship/sunway-entrance-scholarship",
+    "checked": "2026-12-17",
+    "notes": "For academically outstanding new students in eligible programs. The page covers 2027 intakes."
+  },
+  {
+    "id": "sch-my-taylor-s-university-taylors-university-merit-scholarship",
+    "name": "Taylor’s University Merit Scholarship",
+    "provider": "university",
+    "university_id": "my-taylor-s-university",
+    "countries": [
+      "my"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "50% or 70% of tuition",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://university.taylors.edu.my/en/study/scholarships-and-financial-aid/undergraduate-scholarships.html",
+    "checked": "2026-12-17",
+    "notes": "International eligibility is restricted to Taylor’s Education Group progression students. Check the program list for the 2027 intake."
+  },
+  {
+    "id": "sch-my-universiti-teknologi-malaysia-international-doctoral-fellowship",
+    "name": "International Doctoral Fellowship",
+    "provider": "university",
+    "university_id": "my-universiti-teknologi-malaysia",
+    "countries": [
+      "my"
+    ],
+    "levels": [
+      "phd"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "MYR 2,000 partial tuition waiver",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://admission.utm.my/scholarship-and-financial-aid/",
+    "checked": "2026-12-17",
+    "notes": "Active doctoral students in semesters one to six who are neither employed nor funded elsewhere."
+  },
+  {
+    "id": "sch-my-university-of-nottingham-malaysia-high-achievers-scholarship-for-new-students",
+    "name": "High Achievers’ Scholarship for New Students",
+    "provider": "university",
+    "university_id": "my-university-of-nottingham-malaysia",
+    "countries": [
+      "my"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.nottingham.edu.my/Study/Fees-and-Scholarships/Scholarships/Find-scholarships.aspx",
+    "checked": "2026-12-17",
+    "notes": "Open to all country groups. The deadline follows the university admission deadline."
+  },
+  {
+    "id": "sch-my-university-of-nottingham-malaysia-deans-excellence-scholarship",
+    "name": "Dean’s Excellence Scholarship",
+    "provider": "university",
+    "university_id": "my-university-of-nottingham-malaysia",
+    "countries": [
+      "my"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.nottingham.edu.my/Study/Fees-and-Scholarships/Scholarships/Find-scholarships.aspx",
+    "checked": "2026-12-17",
+    "notes": "Announced on progression to the next academic year."
+  },
+  {
+    "id": "sch-my-university-of-nottingham-malaysia-asean-international-student-bursary",
+    "name": "ASEAN International Student Bursary",
+    "provider": "university",
+    "university_id": "my-university-of-nottingham-malaysia",
+    "countries": [
+      "my"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.nottingham.edu.my/Study/Fees-and-Scholarships/Scholarships/Find-scholarships.aspx",
+    "checked": "2026-12-17",
+    "notes": "ASEAN nationals other than Malaysians. The deadline follows the university admission deadline."
+  },
+  {
+    "id": "sch-my-university-of-reading-malaysia-high-achievers-scholarship",
+    "name": "High Achiever’s Scholarship",
+    "provider": "university",
+    "university_id": "my-university-of-reading-malaysia",
+    "countries": [
+      "my"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "Up to 30%",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.reading.edu.my/admissions/scholarship-aid/scholarships-bursaries",
+    "checked": "2026-12-17",
+    "notes": "Based on academic results. Students must be registered at and pay fees directly to the Malaysian campus."
+  },
+  {
+    "id": "sch-my-university-of-southampton-malaysia-top-achiever-scholarship",
+    "name": "Top Achiever Scholarship",
+    "provider": "university",
+    "university_id": "my-university-of-southampton-malaysia",
+    "countries": [
+      "my"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "60% in year one and 20% in years two and three for business programs",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.southamptonmalaysia.edu.my/scholarships-financial-aid/undergraduate-scholarships",
+    "checked": "2026-12-17",
+    "notes": "STPM route. Different rates apply in engineering."
+  },
+  {
+    "id": "sch-my-university-of-southampton-malaysia-exceptional-achiever-scholarship",
+    "name": "Exceptional Achiever Scholarship",
+    "provider": "university",
+    "university_id": "my-university-of-southampton-malaysia",
+    "countries": [
+      "my"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "MYR 25,000",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.southamptonmalaysia.edu.my/scholarships-financial-aid/undergraduate-scholarships",
+    "checked": "2026-12-17",
+    "notes": "STPM route for business programs and Economics and Actuarial Science."
+  },
+  {
+    "id": "sch-my-university-of-southampton-malaysia-high-achiever-scholarship",
+    "name": "High Achiever Scholarship",
+    "provider": "university",
+    "university_id": "my-university-of-southampton-malaysia",
+    "countries": [
+      "my"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "MYR 10,000",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.southamptonmalaysia.edu.my/scholarships-financial-aid/undergraduate-scholarships",
+    "checked": "2026-12-17",
+    "notes": "STPM route for business programs and Economics and Actuarial Science."
+  },
+  {
+    "id": "sch-my-globalnxt-university-merit-and-advanced-standing-scholarships",
+    "name": "Merit and Advanced Standing Scholarships",
+    "provider": "university",
+    "university_id": "my-globalnxt-university",
+    "countries": [
+      "my"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://globalnxt.edu.my/faqs",
+    "checked": "2026-12-17",
+    "notes": "The admissions team assesses merit or advanced standing. Confirm eligibility for the chosen study mode."
+  },
+  {
+    "id": "sch-my-raffles-university-high-achiever-scholarship",
+    "name": "High Achiever Scholarship",
+    "provider": "university",
+    "university_id": "my-raffles-university",
+    "countries": [
+      "my"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "50% of tuition",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://raffles-university.edu.my/scholarships/",
+    "checked": "2026-12-17",
+    "notes": "Limited places by faculty. Interview and academic requirements apply."
+  },
+  {
+    "id": "sch-my-raffles-university-elite-athlete-scholarship",
+    "name": "Elite Athlete Scholarship",
+    "provider": "university",
+    "university_id": "my-raffles-university",
+    "countries": [
+      "my"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "50–100% of tuition",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://raffles-university.edu.my/scholarships/",
+    "checked": "2026-12-17",
+    "notes": "State or national athletes, including esports."
+  },
+  {
+    "id": "sch-my-raffles-university-future-u-talent-scholarship",
+    "name": "Future U Talent Scholarship",
+    "provider": "university",
+    "university_id": "my-raffles-university",
+    "countries": [
+      "my"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "30–50% of tuition",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://raffles-university.edu.my/scholarships/",
+    "checked": "2026-12-17",
+    "notes": "Sports and entertainment leadership or talent."
+  },
+  {
+    "id": "sch-my-raffles-university-full-research-doctoral-scholarship",
+    "name": "Full Research Doctoral Scholarship",
+    "provider": "university",
+    "university_id": "my-raffles-university",
+    "countries": [
+      "my"
+    ],
+    "levels": [
+      "phd"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "Up to 50%",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://raffles-university.edu.my/scholarships/",
+    "checked": "2026-12-17",
+    "notes": "Full research PhD applicants."
+  },
+  {
+    "id": "sch-my-universiti-tunku-abdul-rahman-international-students-fee-rebate",
+    "name": "International Students Fee Rebate",
+    "provider": "university",
+    "university_id": "my-universiti-tunku-abdul-rahman",
+    "countries": [
+      "my"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://study.utar.edu.my/International-Students-Fee-Rebate.php",
+    "checked": "2026-12-17",
+    "notes": "Consult the international fee rebate notice for current application terms."
+  },
+  {
+    "id": "sch-my-universiti-malaysia-perlis-unimapiiuc-postgraduate-special-scheme",
+    "name": "UniMAP–IIUC Postgraduate Special Scheme",
+    "provider": "university",
+    "university_id": "my-universiti-malaysia-perlis",
+    "countries": [
+      "my"
+    ],
+    "levels": [
+      "master",
+      "phd"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "Discounted tuition for two years of MSc or three years of PhD study",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://cgs.unimap.edu.my/index.php/en/programmes/international-network-iiuc",
+    "checked": "2026-12-17",
+    "notes": "For academic staff at universities in Bangladesh. Contact the IIUC coordinator before applying. At least three months at UniMAP are required."
+  }
+]

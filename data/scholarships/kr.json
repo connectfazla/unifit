@@ -1,0 +1,1546 @@
+[
+  {
+    "id": "sch-kr-gachon-university-undergraduate-scholarship",
+    "name": "Undergraduate Scholarship",
+    "provider": "university",
+    "university_id": "kr-gachon-university",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "30–100% of tuition",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.studyinkorea.go.kr/en/search/universityInfo.do?tab=univ-basic-info&univCd=100004",
+    "checked": "2026-12-17",
+    "notes": null
+  },
+  {
+    "id": "sch-kr-gachon-university-graduate-school-scholarship",
+    "name": "Graduate School Scholarship",
+    "provider": "university",
+    "university_id": "kr-gachon-university",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "50% of first-semester tuition",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.studyinkorea.go.kr/en/search/universityInfo.do?tab=univ-basic-info&univCd=100004",
+    "checked": "2026-12-17",
+    "notes": "Higher awards are available for specified TOPIK levels."
+  },
+  {
+    "id": "sch-kr-kangwon-national-university-academic-excellence-scholarship",
+    "name": "Academic Excellence Scholarship",
+    "provider": "university",
+    "university_id": "kr-kangwon-national-university",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "20–100% of tuition",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.studyinkorea.go.kr/en/search/universityInfo.do?tab=univ-basic-info&univCd=100020",
+    "checked": "2026-12-17",
+    "notes": "Based on the previous semester’s grades."
+  },
+  {
+    "id": "sch-kr-kangwon-national-university-graduate-freshman-scholarship",
+    "name": "Graduate Freshman Scholarship",
+    "provider": "university",
+    "university_id": "kr-kangwon-national-university",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "30–50% of first-semester tuition",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.studyinkorea.go.kr/en/search/universityInfo.do?tab=univ-basic-info&univCd=100020",
+    "checked": "2026-12-17",
+    "notes": null
+  },
+  {
+    "id": "sch-kr-kyungdong-university-admission-scholarships",
+    "name": "Admission Scholarships",
+    "provider": "university",
+    "university_id": "kr-kyungdong-university",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Up to 100% for the first semester",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.studyinkorea.go.kr/en/search/universityInfo.do?tab=univ-basic-info&univCd=100041",
+    "checked": "2026-12-17",
+    "notes": "Academic record, language proficiency and individual assessment."
+  },
+  {
+    "id": "sch-kr-kyungsung-university-english-track-undergraduate-scholarship",
+    "name": "English Track Undergraduate Scholarship",
+    "provider": "university",
+    "university_id": "kr-kyungsung-university",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "30% for the first semester",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.studyinkorea.go.kr/en/search/universityInfo.do?tab=univ-basic-info&univCd=100052",
+    "checked": "2026-12-17",
+    "notes": "TOEFL iBT 71 or IELTS 5.5."
+  },
+  {
+    "id": "sch-kr-kwangwoon-university-entrance-semester-scholarship",
+    "name": "Entrance Semester Scholarship",
+    "provider": "university",
+    "university_id": "kr-kwangwoon-university",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "30–80% of tuition",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.studyinkorea.go.kr/en/search/universityInfo.do?tab=univ-basic-info&univCd=100080",
+    "checked": "2026-12-17",
+    "notes": "The higher rates depend on language center attendance or TOPIK results."
+  },
+  {
+    "id": "sch-kr-daegu-university-entrance-scholarship",
+    "name": "Entrance Scholarship",
+    "provider": "university",
+    "university_id": "kr-daegu-university",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "40% of first-semester tuition",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.studyinkorea.go.kr/en/search/universityInfo.do?tab=univ-basic-info&univCd=100126",
+    "checked": "2026-12-17",
+    "notes": "For students who pass DU TOPIK."
+  },
+  {
+    "id": "sch-kr-dongguk-university-global-leader-scholarship",
+    "name": "Global Leader Scholarship",
+    "provider": "university",
+    "university_id": "kr-dongguk-university",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "30% of tuition",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.studyinkorea.go.kr/en/search/universityInfo.do?tab=univ-basic-info&univCd=100147",
+    "checked": "2026-12-17",
+    "notes": "Nationality, department or prior degree conditions apply. Confirm participation with the graduate school."
+  },
+  {
+    "id": "sch-kr-dong-eui-university-academic-excellence-scholarship",
+    "name": "Academic Excellence Scholarship",
+    "provider": "university",
+    "university_id": "kr-dong-eui-university",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "20–100% of tuition",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.studyinkorea.go.kr/en/search/universityInfo.do?tab=univ-basic-info&univCd=100163",
+    "checked": "2026-12-17",
+    "notes": "Based on relative academic standing among international students."
+  },
+  {
+    "id": "sch-kr-dong-eui-university-settlement-scholarship",
+    "name": "Settlement Scholarship",
+    "provider": "university",
+    "university_id": "kr-dong-eui-university",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "stipend",
+    "amount_text": "KRW 500,000 per semester",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.studyinkorea.go.kr/en/search/universityInfo.do?tab=univ-basic-info&univCd=100163",
+    "checked": "2026-12-17",
+    "notes": "Special admission students must take every TOPIK exam in the semester and submit all results. Excludes the final regular semester."
+  },
+  {
+    "id": "sch-kr-myongji-university-international-scholarship",
+    "name": "International Scholarship",
+    "provider": "university",
+    "university_id": "kr-myongji-university",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "20–80% off first-semester tuition",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.studyinkorea.go.kr/en/search/universityInfo.do?tab=univ-basic-info&univCd=100170",
+    "checked": "2026-12-17",
+    "notes": "Initial award depends on TOPIK. Later semesters use academic performance."
+  },
+  {
+    "id": "sch-kr-mokwon-university-king-sejong-scholarship",
+    "name": "King Sejong Scholarship",
+    "provider": "university",
+    "university_id": "kr-mokwon-university",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "20% at TOPIK 3 or 30% at TOPIK 4",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.studyinkorea.go.kr/en/search/universityInfo.do?tab=univ-basic-info&univCd=100172",
+    "checked": "2026-12-17",
+    "notes": "New and transfer students. Different levels apply in arts and physical education."
+  },
+  {
+    "id": "sch-kr-pai-chai-university-international-graduate-tuition-waiver",
+    "name": "International Graduate Tuition Waiver",
+    "provider": "university",
+    "university_id": "kr-pai-chai-university",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "50% of tuition",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.studyinkorea.go.kr/en/search/universityInfo.do?tab=univ-basic-info&univCd=100178",
+    "checked": "2026-12-17",
+    "notes": "First semester for newly admitted international students. Continued support requires language evidence."
+  },
+  {
+    "id": "sch-kr-pai-chai-university-topik-scholarship-for-international-freshmen",
+    "name": "TOPIK Scholarship for International Freshmen",
+    "provider": "university",
+    "university_id": "kr-pai-chai-university",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "USD 365 at P-MOPIK 3 or USD 730 at TOPIK 3",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.studyinkorea.go.kr/en/search/universityInfo.do?tab=univ-basic-info&univCd=100178",
+    "checked": "2026-12-17",
+    "notes": "One-time award on entry."
+  },
+  {
+    "id": "sch-kr-pusan-national-university-entrance-scholarship",
+    "name": "Entrance Scholarship",
+    "provider": "university",
+    "university_id": "kr-pusan-national-university",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "About 30% at TOPIK 4, about 70% at TOPIK 5 or full first-semester tuition at TOPIK 6",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.studyinkorea.go.kr/en/search/universityInfo.do?tab=univ-basic-info&univCd=100190",
+    "checked": "2026-12-17",
+    "notes": null
+  },
+  {
+    "id": "sch-kr-pusan-national-university-academic-performance-scholarship",
+    "name": "Academic Performance Scholarship",
+    "provider": "university",
+    "university_id": "kr-pusan-national-university",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "30–100% of tuition",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.studyinkorea.go.kr/en/search/universityInfo.do?tab=univ-basic-info&univCd=100190",
+    "checked": "2026-12-17",
+    "notes": "From the second semester based on GPA."
+  },
+  {
+    "id": "sch-kr-busan-university-of-foreign-studies-merit-based-scholarship",
+    "name": "Merit-Based Scholarship",
+    "provider": "university",
+    "university_id": "kr-busan-university-of-foreign-studies",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "10–50% of tuition",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.studyinkorea.go.kr/en/search/universityInfo.do?tab=univ-basic-info&univCd=100194",
+    "checked": "2026-12-17",
+    "notes": "GPA thresholds start at 2.5 out of 4.5."
+  },
+  {
+    "id": "sch-kr-busan-university-of-foreign-studies-admission-scholarship",
+    "name": "Admission Scholarship",
+    "provider": "university",
+    "university_id": "kr-busan-university-of-foreign-studies",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "30% at IELTS 5.5 or 40% at IELTS 6.0",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.studyinkorea.go.kr/en/search/universityInfo.do?tab=univ-basic-info&univCd=100194",
+    "checked": "2026-12-17",
+    "notes": "Additional award categories and language qualifications are listed."
+  },
+  {
+    "id": "sch-kr-sogang-university-admission-scholarship-i",
+    "name": "Admission Scholarship I",
+    "provider": "university",
+    "university_id": "kr-sogang-university",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "50% of first-semester tuition",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.studyinkorea.go.kr/en/search/universityInfo.do?tab=univ-basic-info&univCd=100205",
+    "checked": "2026-12-17",
+    "notes": "Selected from the top 10% of admitted students."
+  },
+  {
+    "id": "sch-kr-silla-university-english-track-admission-scholarship",
+    "name": "English Track Admission Scholarship",
+    "provider": "university",
+    "university_id": "kr-silla-university",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "70% or 100% of first-semester tuition",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.studyinkorea.go.kr/en/search/universityInfo.do?tab=univ-basic-info&univCd=100272",
+    "checked": "2026-12-17",
+    "notes": "Undergraduates only. The higher award requires IELTS above 6.5 or TOEFL iBT above 90."
+  },
+  {
+    "id": "sch-kr-incheon-national-university-undergraduate-scholarship",
+    "name": "Undergraduate Scholarship",
+    "provider": "university",
+    "university_id": "kr-incheon-national-university",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "30–100% of tuition",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.studyinkorea.go.kr/en/search/universityInfo.do?tab=univ-basic-info&univCd=100338",
+    "checked": "2026-12-17",
+    "notes": "English track entry thresholds include IELTS 6.0 or TOEFL iBT 82. Continuing students are assessed by GPA."
+  },
+  {
+    "id": "sch-kr-incheon-national-university-international-graduate-scholarship",
+    "name": "International Graduate Scholarship",
+    "provider": "university",
+    "university_id": "kr-incheon-national-university",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "50–100% of tuition",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.studyinkorea.go.kr/en/search/universityInfo.do?tab=univ-basic-info&univCd=100338",
+    "checked": "2026-12-17",
+    "notes": "GPA and language requirements apply."
+  },
+  {
+    "id": "sch-kr-chonnam-national-university-globalplus-scholarship",
+    "name": "GlobalPlus Scholarship",
+    "provider": "university",
+    "university_id": "kr-chonnam-national-university",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "Four semesters of tuition",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.studyinkorea.go.kr/en/search/universityInfo.do?tab=univ-basic-info&univCd=100347",
+    "checked": "2026-12-17",
+    "notes": "New international graduate students with work experience at universities or research centers."
+  },
+  {
+    "id": "sch-kr-chonnam-national-university-global-scholarship",
+    "name": "Global Scholarship",
+    "provider": "university",
+    "university_id": "kr-chonnam-national-university",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "First-semester tuition",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.studyinkorea.go.kr/en/search/universityInfo.do?tab=univ-basic-info&univCd=100347",
+    "checked": "2026-12-17",
+    "notes": "Requires a professor’s recommendation as a research assistant."
+  },
+  {
+    "id": "sch-kr-jeonbuk-national-university-living-allowance-scholarship",
+    "name": "Living Allowance Scholarship",
+    "provider": "university",
+    "university_id": "kr-jeonbuk-national-university",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "stipend",
+    "amount_text": "KRW 1,300,000 for one year in two installments",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.studyinkorea.go.kr/en/search/universityInfo.do?tab=univ-basic-info&univCd=100351",
+    "checked": "2026-12-17",
+    "notes": "For admitted international undergraduates."
+  },
+  {
+    "id": "sch-kr-jeonbuk-national-university-first-semester-academic-scholarship",
+    "name": "First-Semester Academic Scholarship",
+    "provider": "university",
+    "university_id": "kr-jeonbuk-national-university",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "Up to 100% of tuition",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.studyinkorea.go.kr/en/search/universityInfo.do?tab=univ-basic-info&univCd=100351",
+    "checked": "2026-12-17",
+    "notes": "Full waiver tier lists TOPIK 6 or IELTS 8 or higher."
+  },
+  {
+    "id": "sch-kr-jeonju-university-academic-excellence-scholarship",
+    "name": "Academic Excellence Scholarship",
+    "provider": "university",
+    "university_id": "kr-jeonju-university",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "100% at college level or 30% at department level",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.studyinkorea.go.kr/en/search/universityInfo.do?tab=univ-basic-info&univCd=100354",
+    "checked": "2026-12-17",
+    "notes": "Selection depends on the number of international students."
+  },
+  {
+    "id": "sch-kr-cha-university-cha-premium",
+    "name": "CHA Premium",
+    "provider": "university",
+    "university_id": "kr-cha-university",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Full tuition waiver and living expense support",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.studyinkorea.go.kr/en/search/universityInfo.do?tab=univ-basic-info&univCd=100373",
+    "checked": "2026-12-17",
+    "notes": "Requires a GPA of at least 3.5."
+  },
+  {
+    "id": "sch-kr-chungnam-national-university-grade-a-graduate-scholarship",
+    "name": "Grade A Graduate Scholarship",
+    "provider": "university",
+    "university_id": "kr-chungnam-national-university",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "First-semester tuition and fees",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.studyinkorea.go.kr/en/search/universityInfo.do?tab=univ-basic-info&univCd=100388",
+    "checked": "2026-12-17",
+    "notes": "Language criteria include IELTS 6.5 or TOEFL iBT 95."
+  },
+  {
+    "id": "sch-kr-hankuk-university-of-foreign-studies-hufs-global-b",
+    "name": "HUFS Global B",
+    "provider": "university",
+    "university_id": "kr-hankuk-university-of-foreign-studies",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "Half tuition for one year",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.studyinkorea.go.kr/en/search/universityInfo.do?tab=univ-basic-info&univCd=100427",
+    "checked": "2026-12-17",
+    "notes": "At least two semesters at the HUFS language center and TOPIK 5 or higher."
+  },
+  {
+    "id": "sch-kr-hankuk-university-of-foreign-studies-language-excellence-scholarship-a",
+    "name": "Language Excellence Scholarship A",
+    "provider": "university",
+    "university_id": "kr-hankuk-university-of-foreign-studies",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "KRW 3,000,000",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.studyinkorea.go.kr/en/search/universityInfo.do?tab=univ-basic-info&univCd=100427",
+    "checked": "2026-12-17",
+    "notes": "Listed scores include IELTS 8.0–9.0 and TOEFL iBT 110–120."
+  },
+  {
+    "id": "sch-kr-academy-of-korean-studies-tuition-fee-exemption-scholarship",
+    "name": "Tuition Fee Exemption Scholarship",
+    "provider": "university",
+    "university_id": "kr-academy-of-korean-studies",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "master",
+      "phd"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "Full tuition for two years at master’s level or three years at doctoral level",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.studyinkorea.go.kr/en/search/universityInfo.do?tab=univ-basic-info&univCd=100470",
+    "checked": "2026-12-17",
+    "notes": "For all international students."
+  },
+  {
+    "id": "sch-kr-hanyang-university-hanyang-international-excellence-award-hiea",
+    "name": "Hanyang International Excellence Award (HIEA)",
+    "provider": "university",
+    "university_id": "kr-hanyang-university",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "30%, 50%, 70% or 100% of tuition",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.studyinkorea.go.kr/en/search/universityInfo.do?tab=univ-basic-info&univCd=100487",
+    "checked": "2026-12-17",
+    "notes": "Previous semester GPA of at least 3.0 for undergraduates or 4.0 for graduate students."
+  },
+  {
+    "id": "sch-kr-hanyang-university-hanyang-scholarship-for-excellence-in-language-proficiency",
+    "name": "Hanyang Scholarship for Excellence in Language Proficiency",
+    "provider": "university",
+    "university_id": "kr-hanyang-university",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "30% of first-semester tuition",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.studyinkorea.go.kr/en/search/universityInfo.do?tab=univ-basic-info&univCd=100487",
+    "checked": "2026-12-17",
+    "notes": "TOPIK 5 or 6, or TOEFL iBT 90 or higher."
+  },
+  {
+    "id": "sch-kr-tongmyong-university-international-students-scholarship-a",
+    "name": "International Students Scholarship A",
+    "provider": "university",
+    "university_id": "kr-tongmyong-university",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "50% of tuition",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.studyinkorea.go.kr/en/search/universityInfo.do?tab=univ-basic-info&univCd=100150",
+    "checked": "2026-12-17",
+    "notes": "Listed language scores include IELTS 8.0 and TOEFL iBT 105."
+  },
+  {
+    "id": "sch-kr-tongmyong-university-international-students-scholarship-b",
+    "name": "International Students Scholarship B",
+    "provider": "university",
+    "university_id": "kr-tongmyong-university",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "40% of tuition",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.studyinkorea.go.kr/en/search/universityInfo.do?tab=univ-basic-info&univCd=100150",
+    "checked": "2026-12-17",
+    "notes": "Listed language scores include IELTS 7.0 and TOEFL iBT 90."
+  },
+  {
+    "id": "sch-kr-tongmyong-university-international-students-scholarship-c",
+    "name": "International Students Scholarship C",
+    "provider": "university",
+    "university_id": "kr-tongmyong-university",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "30% of tuition",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.studyinkorea.go.kr/en/search/universityInfo.do?tab=univ-basic-info&univCd=100150",
+    "checked": "2026-12-17",
+    "notes": "Listed language scores include IELTS 6.0 and TOEFL iBT 85."
+  },
+  {
+    "id": "sch-kr-tongmyong-university-international-students-scholarship-d",
+    "name": "International Students Scholarship D",
+    "provider": "university",
+    "university_id": "kr-tongmyong-university",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "20% of tuition",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.studyinkorea.go.kr/en/search/universityInfo.do?tab=univ-basic-info&univCd=100150",
+    "checked": "2026-12-17",
+    "notes": "Listed language scores include IELTS 5.5 and TOEFL iBT 80."
+  },
+  {
+    "id": "sch-kr-ajou-university-gsis-new-student-scholarship",
+    "name": "GSIS New Student Scholarship",
+    "provider": "university",
+    "university_id": "kr-ajou-university",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "50% of tuition",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://gsis.ajou.ac.kr/gsis/admissions/scholarship.do",
+    "checked": "2026-12-17",
+    "notes": "For self-paying students with outstanding undergraduate performance."
+  },
+  {
+    "id": "sch-kr-ajou-university-gsis-scholarships-a-b-and-c",
+    "name": "GSIS Scholarships A, B and C",
+    "provider": "university",
+    "university_id": "kr-ajou-university",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "100%, 75% or 50% of tuition",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://gsis.ajou.ac.kr/gsis/admissions/scholarship.do",
+    "checked": "2026-12-17",
+    "notes": "Based on grades in semesters two to four."
+  },
+  {
+    "id": "sch-kr-chung-ang-university-international-undergraduate-scholarship",
+    "name": "International Undergraduate Scholarship",
+    "provider": "university",
+    "university_id": "kr-chung-ang-university",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "50% at TOPIK 5 or 100% at TOPIK 6",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://oias.cau.ac.kr/cauoie/under/scholarship.do",
+    "checked": "2026-12-17",
+    "notes": "First semester. Other rates apply to language institute graduates."
+  },
+  {
+    "id": "sch-kr-dankook-university-international-postgraduate-scholarship",
+    "name": "International Postgraduate Scholarship",
+    "provider": "university",
+    "university_id": "kr-dankook-university",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "50% of tuition for regular semesters",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.studyinkorea.go.kr/en/search/universityInfo.do?tab=univ-basic-info&univCd=100118",
+    "checked": "2026-12-17",
+    "notes": "English track applicants."
+  },
+  {
+    "id": "sch-kr-dongseo-university-english-track-admission-scholarships",
+    "name": "English Track Admission Scholarships",
+    "provider": "university",
+    "university_id": "kr-dongseo-university",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "20–100% of first-semester tuition",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.studyinkorea.go.kr/en/search/universityInfo.do?tab=univ-basic-info&univCd=100152",
+    "checked": "2026-12-17",
+    "notes": "Listed IELTS thresholds are 5.5, 6.5, 7.0 and 7.5. Other qualifications are also listed."
+  },
+  {
+    "id": "sch-kr-ewha-womans-university-gsis-faculty-scholarship",
+    "name": "GSIS Faculty Scholarship",
+    "provider": "university",
+    "university_id": "kr-ewha-womans-university",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "Half tuition excluding entrance fee",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://gsis.ewha.ac.kr/cms/etcResourceDown.do?site=%24cms%24OYZwliQ&key=%24cms%24MoBwTglgdg5gBAJgAwIOxwKIHcAWBDOAcWAElg4BBAEwFsIBneiAeynqIFcIqBTOACgywANgxwBKAHQgqAMyA",
+    "checked": "2026-12-17",
+    "notes": "Graduate School of International Studies."
+  },
+  {
+    "id": "sch-kr-ewha-womans-university-sun-scholarship",
+    "name": "Sun Scholarship",
+    "provider": "university",
+    "university_id": "kr-ewha-womans-university",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "Half tuition including entrance fee",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://gsis.ewha.ac.kr/cms/etcResourceDown.do?site=%24cms%24OYZwliQ&key=%24cms%24MoBwTglgdg5gBAJgAwIOxwKIHcAWBDOAcWAElg4BBAEwFsIBneiAeynqIFcIqBTOACgywANgxwBKAHQgqAMyA",
+    "checked": "2026-12-17",
+    "notes": "Graduate School of International Studies."
+  },
+  {
+    "id": "sch-kr-george-mason-university-korea-merit-based-entrance-scholarship",
+    "name": "Merit-Based Entrance Scholarship",
+    "provider": "university",
+    "university_id": "kr-george-mason-university-korea",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "USD 1,500–5,000 per semester for up to six semesters",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://masonkorea.gmu.edu/current-students/scholarships",
+    "checked": "2026-12-17",
+    "notes": "Mason Korea campus only."
+  },
+  {
+    "id": "sch-kr-ghent-university-global-campus-sciences-excellence-scholarship",
+    "name": "Sciences Excellence Scholarship",
+    "provider": "university",
+    "university_id": "kr-ghent-university-global-campus",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "KRW 9,000,000, 13,500,000 or 18,000,000 per academic year",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.ghent.ac.kr/~financial_aids",
+    "checked": "2026-12-17",
+    "notes": "Based on the mathematics, chemistry and biology scholarship examination."
+  },
+  {
+    "id": "sch-kr-gwangju-institute-of-science-and-technology-gist-tuition-assistance",
+    "name": "GIST Tuition Assistance",
+    "provider": "university",
+    "university_id": "kr-gwangju-institute-of-science-and-technology",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "master",
+      "phd"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "KRW 3,607,000 per semester",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.gist.ac.kr/iadm/html/sub04/0401.html",
+    "checked": "2026-12-17",
+    "notes": "The one-time matriculation fee is separate."
+  },
+  {
+    "id": "sch-kr-handong-global-university-handong-cornerstone-scholarship-type-a",
+    "name": "Handong Cornerstone Scholarship, Type A",
+    "provider": "university",
+    "university_id": "kr-handong-global-university",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "100% of tuition excluding seasonal semesters",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.handong.edu/eng/admission/undergraduate/scholarship/new/",
+    "checked": "2026-12-17",
+    "notes": "Country restrictions, residence, GPA and TOPIK conditions apply."
+  },
+  {
+    "id": "sch-kr-handong-global-university-presidential-scholarship",
+    "name": "Presidential Scholarship",
+    "provider": "university",
+    "university_id": "kr-handong-global-university",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Tuition and dormitory fees for four years excluding seasonal semesters",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.handong.edu/eng/admission/undergraduate/scholarship/new/",
+    "checked": "2026-12-17",
+    "notes": "For top students from countries outside the Cornerstone scheme."
+  },
+  {
+    "id": "sch-kr-inha-university-jungseok-international-scholarship",
+    "name": "Jungseok International Scholarship",
+    "provider": "university",
+    "university_id": "kr-inha-university",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "master",
+      "phd"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "30–100% of tuition",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.studyinkorea.go.kr/en/search/universityInfo.do?tab=univ-basic-info&univCd=100341",
+    "checked": "2026-12-17",
+    "notes": "Up to four semesters for master’s or six for doctoral students. Job holders in Korea are excluded."
+  },
+  {
+    "id": "sch-kr-kdi-school-of-public-policy-and-management-global-ambassador-scholarship",
+    "name": "Global Ambassador Scholarship",
+    "provider": "university",
+    "university_id": "kr-kdi-school-of-public-policy-and-management",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "master",
+      "phd"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Full or partial tuition waiver and a monthly stipend",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.studyinkorea.go.kr/en/search/universityInfo.do?tab=univ-basic-info&univCd=100403",
+    "checked": "2026-12-17",
+    "notes": "For foreign nationals. Fall admission is for master’s students only."
+  },
+  {
+    "id": "sch-kr-korea-advanced-institute-of-science-and-technology-kaist-scholarship",
+    "name": "KAIST Scholarship",
+    "provider": "university",
+    "university_id": "kr-korea-advanced-institute-of-science-and-technology",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "master",
+      "phd"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "full",
+    "amount_text": "Full tuition, national health insurance and a monthly stipend",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/KAISTScholarship",
+    "checked": "2026-12-17",
+    "notes": "Select the scholarship as a funding source during application."
+  },
+  {
+    "id": "sch-kr-korea-advanced-institute-of-science-and-technology-kaist-global-presidential-scholarship",
+    "name": "KAIST Global Presidential Scholarship",
+    "provider": "university",
+    "university_id": "kr-korea-advanced-institute-of-science-and-technology",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "full",
+    "amount_text": "Full tuition and KRW 1,000,000 monthly for four regular semesters",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/KAISTScholarship",
+    "checked": "2026-12-17",
+    "notes": "Automatic consideration for KAIST scholarship applicants to master’s and integrated programs. Department recommendation applies."
+  },
+  {
+    "id": "sch-kr-korea-advanced-institute-of-science-and-technology-kaist-prestige-scholarship-for-international-phd-students",
+    "name": "KAIST Prestige Scholarship for International PhD Students",
+    "provider": "university",
+    "university_id": "kr-korea-advanced-institute-of-science-and-technology",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "phd"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "full",
+    "amount_text": "Full tuition and KRW 300,000 monthly for eight regular semesters",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/KAISTScholarship",
+    "checked": "2026-12-17",
+    "notes": "Integrated students receive the award from the doctoral stage."
+  },
+  {
+    "id": "sch-kr-korea-university-bright-futures-scholarship-b",
+    "name": "Bright Futures Scholarship B",
+    "provider": "university",
+    "university_id": "kr-korea-university",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "stipend",
+    "amount_text": "KRW 1,000,000 per semester for eight semesters",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.studyinkorea.go.kr/en/search/universityInfo.do?tab=univ-basic-info&univCd=100070",
+    "checked": "2026-12-17",
+    "notes": "For high-performing scholarship students of their own national institution. Renewal requires 12 credits and a GPA of 3.0 each semester."
+  },
+  {
+    "id": "sch-kr-kyung-hee-university-assistant-scholarship",
+    "name": "Assistant Scholarship",
+    "provider": "university",
+    "university_id": "kr-kyung-hee-university",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "KRW 5,000,000 for Type I or KRW 2,500,000 for Type II",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://gsp.khu.ac.kr/gsp/user/contents/view.do?menuNo=1500030",
+    "checked": "2026-12-17",
+    "notes": "Requires 14 or seven hours of work per week respectively."
+  },
+  {
+    "id": "sch-kr-pohang-university-of-science-and-technology-ruth-satter-scholarship",
+    "name": "Ruth Satter Scholarship",
+    "provider": "university",
+    "university_id": "kr-pohang-university-of-science-and-technology",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "master",
+      "phd"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "KRW 5,000,000 per year",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://adm-g.postech.ac.kr/eng/life/financial-aid/",
+    "checked": "2026-12-17",
+    "notes": "For newly admitted female international students from Asia. Up to one year for master’s or two for doctoral and integrated programs."
+  },
+  {
+    "id": "sch-kr-sejong-university-sejong-international-scholarship-a",
+    "name": "Sejong International Scholarship A",
+    "provider": "university",
+    "university_id": "kr-sejong-university",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "30%, 50% or 80% of first-semester tuition",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.sejong.ac.kr/cms/etcResourceDown.do?site=$cms$KYOw5kA&key=$cms$EwBmHYH0GUAcCcCWA7A5jApgWwwZwC4byQCqyAJkavAIbkCuNhkAguVorrogPbKQBxeokqQAZj2IBJZIXjImvBQBsY+epVm5IoYADYAjGADMACgxoAlADpY5MUA",
+    "checked": "2026-12-17",
+    "notes": "English track freshmen. IELTS tiers are 5.5, 6.5 and 8.0."
+  },
+  {
+    "id": "sch-kr-sejong-university-sejong-international-scholarship-b",
+    "name": "Sejong International Scholarship B",
+    "provider": "university",
+    "university_id": "kr-sejong-university",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "KRW 500,000–1,000,000",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.sejong.ac.kr/cms/etcResourceDown.do?site=$cms$KYOw5kA&key=$cms$EwBmHYH0GUAcCcCWA7A5jApgWwwZwC4byQCqyAJkavAIbkCuNhkAguVorrogPbKQBxeokqQAZj2IBJZIXjImvBQBsY+epVm5IoYADYAjGADMACgxoAlADpY5MUA",
+    "checked": "2026-12-17",
+    "notes": "For eligible freshmen who completed at least two semesters at the university language center."
+  },
+  {
+    "id": "sch-kr-seoul-national-university-global-scholarship",
+    "name": "Global Scholarship",
+    "provider": "university",
+    "university_id": "kr-seoul-national-university",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "Full tuition for one or two semesters",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://gsis.snu.ac.kr/financial-aid/",
+    "checked": "2026-12-17",
+    "notes": "For international students at GSIS."
+  },
+  {
+    "id": "sch-kr-seoul-national-university-graduate-student-instructor-scholarship",
+    "name": "Graduate Student Instructor Scholarship",
+    "provider": "university",
+    "university_id": "kr-seoul-national-university",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Full tuition and a monthly allowance for six months",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://gsis.snu.ac.kr/financial-aid/",
+    "checked": "2026-12-17",
+    "notes": "Professor recommendation."
+  },
+  {
+    "id": "sch-kr-seoul-national-university-kim-jae-ik-fellowship",
+    "name": "Kim Jae-Ik Fellowship",
+    "provider": "university",
+    "university_id": "kr-seoul-national-university",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "master",
+      "phd"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "full",
+    "amount_text": "Tuition and living expenses for up to four semesters",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://gsis.snu.ac.kr/financial-aid/",
+    "checked": "2026-12-17",
+    "notes": "For public sector employees and government officials from developing countries at GSIS."
+  },
+  {
+    "id": "sch-kr-seoul-national-university-of-science-and-technology-international-undergraduate-entrance-scholarship",
+    "name": "International Undergraduate Entrance Scholarship",
+    "provider": "university",
+    "university_id": "kr-seoul-national-university-of-science-and-technology",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "50% to full tuition",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://global.seoultech.ac.kr/apply/scholar",
+    "checked": "2026-12-17",
+    "notes": "English score provisions apply to MSDE or ITM applicants. Rates depend on the admission assessment and test score."
+  },
+  {
+    "id": "sch-kr-sookmyung-women-s-university-first-semester-entrance-scholarship",
+    "name": "First-Semester Entrance Scholarship",
+    "provider": "university",
+    "university_id": "kr-sookmyung-women-s-university",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "30–70% of tuition",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.studyinkorea.go.kr/en/search/universityInfo.do?tab=univ-basic-info&univCd=100261",
+    "checked": "2026-12-17",
+    "notes": "International admissions for students whose parents are both foreign nationals. Based on language scores."
+  },
+  {
+    "id": "sch-kr-sungkyunkwan-university-future-leader-scholarship",
+    "name": "Future Leader Scholarship",
+    "provider": "university",
+    "university_id": "kr-sungkyunkwan-university",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "Up to 50% of tuition",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://gsb.skku.edu/Full-time_MBA/Financial",
+    "checked": "2026-12-17",
+    "notes": "Full-time MBA applicants with leadership potential and professional expertise."
+  },
+  {
+    "id": "sch-kr-sungkyunkwan-university-skk-gsb-scholarship",
+    "name": "SKK GSB Scholarship",
+    "provider": "university",
+    "university_id": "kr-sungkyunkwan-university",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "Up to 20% of tuition",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://gsb.skku.edu/Full-time_MBA/Financial",
+    "checked": "2026-12-17",
+    "notes": "Full-time MBA. Based on admissions performance."
+  },
+  {
+    "id": "sch-kr-ulsan-national-institute-of-science-and-technology-unist-scholarship",
+    "name": "UNIST Scholarship",
+    "provider": "university",
+    "university_id": "kr-ulsan-national-institute-of-science-and-technology",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "master",
+      "phd"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "KRW 3,840,000 tuition per semester reimbursed through the stipend",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://admg-intl.unist.ac.kr/admg-eng/admission/secondary-electric.do?mode=download&articleNo=285676&attachNo=591666",
+    "checked": "2026-12-17",
+    "notes": "Students pay tuition first. Stipends vary by program."
+  },
+  {
+    "id": "sch-kr-university-of-utah-asia-campus-uac-entrance-scholarship",
+    "name": "UAC Entrance Scholarship",
+    "provider": "university",
+    "university_id": "kr-university-of-utah-asia-campus",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Up to USD 4,000 per academic year",
+    "amount_usd_max": 4000,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://asiacampus.utah.edu/scholarships-financial-aid/",
+    "checked": "2026-12-17",
+    "notes": "Six full-time semesters at the Asia Campus. Excludes Salt Lake City."
+  },
+  {
+    "id": "sch-kr-woosong-university-solbridge-admission-scholarship",
+    "name": "SolBridge Admission Scholarship",
+    "provider": "university",
+    "university_id": "kr-woosong-university",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "Typically 30–70% of tuition, exceptionally 100%",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.solbridge.ac.kr/story/page/index.jsp?code=solbridge_n070103a",
+    "checked": "2026-12-17",
+    "notes": "One semester for BBA and master’s students. Living expenses excluded."
+  },
+  {
+    "id": "sch-kr-yonsei-university-uic-admissions-scholarship",
+    "name": "UIC Admissions Scholarship",
+    "provider": "university",
+    "university_id": "kr-yonsei-university",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "Full tuition for four years",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://uic.yonsei.ac.kr/admission.php?mid=m04_03",
+    "checked": "2026-12-17",
+    "notes": "International applicants to Underwood International College."
+  },
+  {
+    "id": "sch-kr-yonsei-university-uic-merit-based-scholarship",
+    "name": "UIC Merit-Based Scholarship",
+    "provider": "university",
+    "university_id": "kr-yonsei-university",
+    "countries": [
+      "kr"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://uic.yonsei.ac.kr/admission.php?mid=m04_03",
+    "checked": "2026-12-17",
+    "notes": "All UIC students are considered each semester."
+  }
+]

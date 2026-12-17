@@ -1,12 +1,15 @@
 ---
+import AwardSection from '../../components/AwardSection.astro';
 import Layout from '../../components/Layout.astro';
 import Source from '../../components/Source.astro';
 import Flag from '../../components/Flag.astro';
 import Icon from '../../components/Icon.astro';
+import Save from '../../components/Save.astro';
 import {
   exchangeSource,
   date,
   countries,
+  scholarships,
   unknown,
   levels,
   format,
@@ -90,6 +93,7 @@ function range(level: Level) {
           ))}
         </dl>
         <Source href={'/country/' + c.cc + '/#sources'} label="Guide sources" checked={c.checked} />
+        <AwardSection cc={c.cc} awards={scholarships.filter((a) => a.countries.includes(c.cc))} />
       </section>
       <aside class="panel">
         <h2>Universities</h2>
@@ -97,6 +101,7 @@ function range(level: Level) {
         {!c.universities.length && <p>Not verified yet</p>}
         {c.universities.slice(0, 8).map((u) => (
           <div class="directory">
+            <Save id={u.id} name={u.name} />
             <a class="school" href={u.href}>
               <div>
                 {u.name}

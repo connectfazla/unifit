@@ -1,0 +1,19 @@
+---
+import Icon from './Icon.astro';
+interface Props {
+  id?: string;
+  name?: string;
+}
+const { id, name } = Astro.props;
+---
+
+<button
+  type="button"
+  class="save-school"
+  data-school={id}
+  aria-pressed="false"
+  aria-label={name ? 'Save ' + name : 'Save university'}
+>
+  <Icon name="heart" />
+  <span>Save</span>
+</button>

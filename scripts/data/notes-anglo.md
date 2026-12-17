@@ -169,3 +169,78 @@ Firecrawl returned an authentication error. I consulted the public source pages 
 19. Web Fetch — <https://www.hesa.ac.uk/data-and-analysis/students/table-1.csv>
 20. Web Fetch — <https://www.hesa.ac.uk/data-and-analysis/students/table-3>
 21. Web Fetch — <https://www.hesa.ac.uk/data-and-analysis/students/where-study>
+
+## Canada and Australia expansion, checked 2026-12-17
+
+These totals supersede the original Canada and Australia counts above. The expansion retained the original 36 Canadian and 32 Australian universities and all 120 of their existing admissions records. Official pages were read directly or through Jina Reader. Links point to the original publishers. This pass used no Apify runs or Firecrawl results.
+
+| Country | Universities | Bachelor’s requirements | Master’s requirements | Universities with an award link | Award records | Universities with award records |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Canada | 105 | 97 | 47 | 71 | 152 | 70 |
+| Australia | 42 | 39 | 39 | 38 | 76 | 36 |
+
+### Institution lists and admissions
+
+- Canada includes all 97 entries in the [Universities Canada member directory](https://univcan.ca/about-universities-canada/our-members/). The [IRCC designated institution list](https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/prepare/designated-learning-institutions-list.html) and its [data file](https://www.canada.ca/content/dam/ircc/documents/json/dli/dli-full-list.json) informed the additional public institution search. Designation alone does not establish program availability. Campuses sharing an admissions process were not automatically counted as separate universities.
+- The [Université du Québec network](https://reseau.uquebec.ca/fr/etudes/admission) directs applicants to individual members. Affiliated colleges may also use a parent university’s process, as indicated in each record. [Martin Luther University College](https://luther.wlu.ca/about/index.html) is listed under its earlier name, Waterloo Lutheran Seminary, by IRCC. [United College’s double degree](https://uwaterloo.ca/united-college/human-rights-law) is awarded by Waterloo and Essex, so it did not create a separate Canadian university entry.
+- [British Columbia’s institution list](https://www2.gov.bc.ca/gov/content/education-training/post-secondary-education/find-a-program-or-institution/find-an-institution), IRCC and a [provincial announcement](https://news.gov.bc.ca/releases/2021AEST0077-002292) support the Emily Carr University of Art + Design base row and Master of Design offering. University admissions and awards pages returned an access challenge. Emily Carr has no requirements row and will not generate a university detail page.
+- The Australian list covers the 42 institutions in [Study Australia’s university and campus directory](https://www.studyaustralia.gov.au/en/plan-your-studies/list-of-australian-universities), including Adelaide University. The [TEQSA National Register](https://www.teqsa.gov.au/national-register) summary showed 44 Australian University registrations. The two additional registrations could not be reconciled individually with the international admissions directory. No separate admissions records were inferred for them.
+- Requirements describe the stated level or named example program. A French proficiency requirement is described in English. Missing English scores do not mean a test is waived. Where both TOEFL scales are published, the numeric field uses the 120-point scale and notes explain the revised scale. Tuition and fees are in CAD or AUD. [Hearst](https://uhearst.ca/processus-dadmission/de-letranger/) separates a CAD 150 application fee, CAD 200 evaluation fee and CAD 2,000 deposit for the provincial attestation letter.
+- Provincial attestation letter guidance appears once for each of 26 institutions where relevant instructions were verified. Exceptions depend on the study permit application. [McGill](https://www.mcgill.ca/internationalstudents/immigration-documents/documents/study-permit-application-guide/provincial-attestation-letter) explains Quebec’s certificate wording. [Manitoba](https://umanitoba.ca/international/immigration-information) explains the January 2026 public institution graduate exemption.
+
+### Scholarship coverage
+
+University awards include entrance, continuing and research funding. Amounts preserve the published currency, period and restrictions. No USD values were estimated. Automatic consideration means assessment with admission. Later assessment without a form may still have a null automatic field. Citizenship eligibility for Bangladesh is left unknown when a page gives only a region, place of study or general international eligibility.
+
+Coverage is incomplete. Missing awards may reflect an inaccessible page, a searchable directory without readable individual results, a closed scheme or unclear international eligibility. [Athabasca](https://www.athabascau.ca/support-services/financial-aid-and-awards/awards-bursaries-faqs.html), [Macquarie](https://www.mq.edu.au/study/admissions-and-entry/scholarships/international) and [Notre Dame Australia](https://www.notredame.edu.au/study/fees-costs-and-scholarships/scholarships-hub) have funding guidance but no individual award verified here. [Conrad Grebel’s theological studies program](https://uwaterloo.ca/theological-studies/admission) and [Martin Luther University College](https://luther.wlu.ca/current-students/financial-resources.html) explicitly describe limitations on international financial aid. The 2026 and 2027 awards are tied to the published intake where specified. Recheck award availability and deadlines before applying.
+
+### Institutions without a verified scholarship record
+
+The following gaps reflect the records checked on 2026-12-17. They do not establish that an institution offers no international funding.
+
+#### Canada (35)
+
+- Alberta University of the Arts
+- [Athabasca University](https://www.athabascau.ca/support-services/financial-aid-and-awards/awards-bursaries-faqs.html) has a funding link.
+- Brandon University
+- Burman University
+- Campion College
+- Conrad Grebel University College
+- Emily Carr University of Art + Design
+- First Nations University of Canada
+- Luther College
+- Martin Luther University College
+- Mount Royal University
+- NSCAD University
+- OCAD University
+- Polytechnique Montréal
+- Redeemer University
+- Royal Military College of Canada
+- Royal Roads University
+- St. Jerome’s University
+- St. Mary’s University
+- St. Paul’s College
+- St. Thomas More College
+- Université de Hearst
+- Université de l’Ontario français
+- Université de Moncton
+- Université de Saint-Boniface
+- Université du Québec
+- Université du Québec à Chicoutimi
+- Université du Québec à Rimouski
+- Université du Québec à Trois-Rivières
+- Université du Québec en Abitibi-Témiscamingue
+- Université du Québec en Outaouais
+- Université TÉLUQ
+- University College of the North
+- University of Sudbury
+- Yukon University
+
+#### Australia (6)
+
+- Australian University of Theology
+- Avondale University
+- CQUniversity Australia
+- [Macquarie University](https://www.mq.edu.au/study/admissions-and-entry/scholarships/international) has a funding link.
+- University of Divinity
+- [University of Notre Dame Australia](https://www.notredame.edu.au/study/fees-costs-and-scholarships/scholarships-hub) has a funding link.

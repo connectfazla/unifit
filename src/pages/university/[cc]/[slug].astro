@@ -1,8 +1,10 @@
 ---
+import AwardSection from '../../../components/AwardSection.astro';
 import Layout from '../../../components/Layout.astro';
 import Source from '../../../components/Source.astro';
 import Flag from '../../../components/Flag.astro';
 import Icon from '../../../components/Icon.astro';
+import Save from '../../../components/Save.astro';
 import {
   date,
   levels,
@@ -49,6 +51,7 @@ const yesNo = (value: boolean | null) => (value == null ? unknown : value ? 'Yes
     </a>
     <h1>{u.name}</h1>
     <p class="lede">{[u.city, u.region].filter(Boolean).join(', ')}</p>
+    <div class="university-actions" data-university={u.id}><Save id={u.id} name={u.name} /></div>
     <div class="columns">
       <div>
         {u.programs.map((r) => (
@@ -118,6 +121,7 @@ const yesNo = (value: boolean | null) => (value == null ? unknown : value ? 'Yes
             </dl>
           </section>
         ))}
+        <AwardSection cc={u.cc} awards={u.awards} university />
       </div>
       <aside class="panel">
         <h2>On this page</h2>
@@ -127,6 +131,9 @@ const yesNo = (value: boolean | null) => (value == null ? unknown : value ? 'Yes
             <Icon name="down" />
           </a>
         ))}
+        <a class="school" href="#scholarships">
+          Scholarships <Icon name="down" />
+        </a>
         <p>
           Check your program’s requirements before applying. Minimum scores alone do not guarantee
           admission.
@@ -138,7 +145,7 @@ const yesNo = (value: boolean | null) => (value == null ? unknown : value ? 'Yes
         )}
         {u.scholarships_url && (
           <a class="action" href={u.scholarships_url}>
-            Scholarships <Icon name="external" />
+            University funding page <Icon name="external" />
           </a>
         )}
         <Source href={u.source} checked={u.checked} label="University data" />

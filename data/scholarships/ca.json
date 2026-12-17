@@ -1,0 +1,3203 @@
+[
+  {
+    "id": "sch-ca-university-of-british-columbia-international-major-entrance-scholarship",
+    "name": "International Major Entrance Scholarship",
+    "provider": "university",
+    "university_id": "ca-university-of-british-columbia",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 10,000–25,000 per year",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://you.ubc.ca/financial-planning/scholarships-awards-international-students/international-entrance-scholarships/",
+    "checked": "2026-12-17",
+    "notes": "2027–28 awards for students entering directly from secondary school. Renewable subject to the award conditions."
+  },
+  {
+    "id": "sch-ca-university-of-british-columbia-outstanding-international-student-award",
+    "name": "Outstanding International Student Award",
+    "provider": "university",
+    "university_id": "ca-university-of-british-columbia",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 10,000–25,000",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://you.ubc.ca/financial-planning/scholarships-awards-international-students/international-entrance-scholarships/",
+    "checked": "2026-12-17",
+    "notes": "One-time merit award for students entering UBC in 2027–28."
+  },
+  {
+    "id": "sch-ca-university-of-waterloo-international-student-entrance-scholarship",
+    "name": "International Student Entrance Scholarship",
+    "provider": "university",
+    "university_id": "ca-university-of-waterloo",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 10,000 in the first year",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://uwaterloo.ca/future-students/financing/international-scholarships",
+    "checked": "2026-12-17",
+    "notes": "For international fee-paying students admitted to full-time first-year degree studies."
+  },
+  {
+    "id": "sch-ca-york-university-york-international-scholarship-of-distinction",
+    "name": "York International Scholarship of Distinction",
+    "provider": "university",
+    "university_id": "ca-york-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Up to CAD 37,500 over four years",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://futurestudents.yorku.ca/financing-your-degree/international-scholarships",
+    "checked": "2026-12-17",
+    "notes": "For international high school applicants. The first-year amount is CAD 15,000."
+  },
+  {
+    "id": "sch-ca-york-university-york-international-merit-award",
+    "name": "York International Merit Award",
+    "provider": "university",
+    "university_id": "ca-york-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Up to CAD 25,000 over four years",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://futurestudents.yorku.ca/financing-your-degree/international-scholarships",
+    "checked": "2026-12-17",
+    "notes": "For eligible international high school applicants with an 80–89.9% final average or equivalent."
+  },
+  {
+    "id": "sch-ca-york-university-york-international-entrance-award",
+    "name": "York International Entrance Award",
+    "provider": "university",
+    "university_id": "ca-york-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 5,000 once",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://futurestudents.yorku.ca/financing-your-degree/international-scholarships",
+    "checked": "2026-12-17",
+    "notes": "For eligible applicants with a 75–79.9% final average or equivalent and fewer than 24 transfer credits."
+  },
+  {
+    "id": "sch-ca-york-university-presidents-international-scholarship-of-excellence",
+    "name": "President’s International Scholarship of Excellence",
+    "provider": "university",
+    "university_id": "ca-york-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 45,000 per year for four years",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://futurestudents.yorku.ca/financing-your-degree/international-scholarships",
+    "checked": "2026-12-17",
+    "notes": "International applicants must follow the competitive scholarship process."
+  },
+  {
+    "id": "sch-ca-mcgill-university-one-year-entrance-scholarship",
+    "name": "One-year Entrance Scholarship",
+    "provider": "university",
+    "university_id": "ca-mcgill-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 3,000",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.mcgill.ca/studentaid/scholarships-aid/future-undergrads/entrance-scholarships",
+    "checked": "2026-12-17",
+    "notes": "Academic minimums and program exclusions apply. International eligibility is described at https://www.mcgill.ca/studentaid/scholarships-aid/international-students"
+  },
+  {
+    "id": "sch-ca-mcgill-university-major-entrance-scholarships",
+    "name": "Major Entrance Scholarships",
+    "provider": "university",
+    "university_id": "ca-mcgill-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 3,000, 5,000 or 10,000, renewable",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://www.mcgill.ca/studentaid/scholarships-aid/future-undergrads/entrance-scholarships",
+    "checked": "2026-12-17",
+    "notes": "Academic achievement and leadership. The CAD 12,000 tier is restricted to Canadian citizens and permanent residents. International eligibility at https://www.mcgill.ca/studentaid/scholarships-aid/international-students"
+  },
+  {
+    "id": "sch-ca-university-of-calgary-university-of-calgary-international-entrance-scholarship",
+    "name": "University of Calgary International Entrance Scholarship",
+    "provider": "university",
+    "university_id": "ca-university-of-calgary",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 20,000, renewable",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://www.ucalgary.ca/registrar/awards/university-calgary-international-entrance-scholarship",
+    "checked": "2026-12-17",
+    "notes": "Apply through the High School Prestige Awards process. Two scholarships are listed."
+  },
+  {
+    "id": "sch-ca-university-of-ottawa-international-english-admission-scholarship",
+    "name": "International English Admission Scholarship",
+    "provider": "university",
+    "university_id": "ca-university-of-ottawa",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 7,500 per term",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.uottawa.ca/study/fees-financial-support/international-english-scholarship",
+    "checked": "2026-12-17",
+    "notes": "For qualifying international undergraduates studying in English. Check the eligible faculties and renewal conditions."
+  },
+  {
+    "id": "sch-ca-university-of-ottawa-international-english-academic-excellence-scholarship",
+    "name": "International English Academic Excellence Scholarship",
+    "provider": "university",
+    "university_id": "ca-university-of-ottawa",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 10,000 across two terms",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.uottawa.ca/study/fees-financial-support/international-english-scholarship",
+    "checked": "2026-12-17",
+    "notes": "Non-renewable. Can be combined with the International English Admission Scholarship."
+  },
+  {
+    "id": "sch-ca-simon-fraser-university-undergraduate-scholars-entrance-scholarships",
+    "name": "Undergraduate Scholars Entrance Scholarships",
+    "provider": "university",
+    "university_id": "ca-simon-fraser-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://www.sfu.ca/students/admission/fees-scholarships/uses.html",
+    "checked": "2026-12-17",
+    "notes": "For fall admission. Applicants need at least 90% or 31 IB points and extracurricular involvement."
+  },
+  {
+    "id": "sch-ca-toronto-metropolitan-university-international-student-leadership-award",
+    "name": "International Student Leadership Award",
+    "provider": "university",
+    "university_id": "ca-toronto-metropolitan-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 10,000",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.torontomu.ca/international/admissions/paying-for-your-education/scholarships-awards/",
+    "checked": "2026-12-17",
+    "notes": "Fall 2026 award. Applicants must hold international visa status and have no prior full-time study at a Canadian postsecondary institution."
+  },
+  {
+    "id": "sch-ca-dalhousie-university-general-entrance-awards",
+    "name": "General Entrance Awards",
+    "provider": "university",
+    "university_id": "ca-dalhousie-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://www.dal.ca/admissions/scholarships-financial-aid/scholarships/future-undergraduate-student-awards.html",
+    "checked": "2026-12-17",
+    "notes": "Domestic and international students entering in the fall may submit the general application."
+  },
+  {
+    "id": "sch-ca-dalhousie-university-sankofa-scholarships",
+    "name": "Sankofa Scholarships",
+    "provider": "university",
+    "university_id": "ca-dalhousie-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 12,000 per year for four years",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.dal.ca/admissions/scholarships-financial-aid/scholarships/future-undergraduate-student-awards.html",
+    "checked": "2026-12-17",
+    "notes": "The international award is for a student of Black or African descent from the Caribbean."
+  },
+  {
+    "id": "sch-ca-university-of-manitoba-international-excellence-entrance-scholarship",
+    "name": "International Excellence Entrance Scholarship",
+    "provider": "university",
+    "university_id": "ca-university-of-manitoba",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 25,000 for first place and CAD 10,000 each for second and third",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": "December 1 for admission application, payment and references",
+    "url": "https://umanitoba.ca/financial-aid-and-awards/international",
+    "checked": "2026-12-17",
+    "notes": "Recognizes community engagement and leadership. Predicted or interim grades are due March 1."
+  },
+  {
+    "id": "sch-ca-mcmaster-university-faculty-international-awards",
+    "name": "Faculty International Awards",
+    "provider": "university",
+    "university_id": "ca-mcmaster-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://registrar.mcmaster.ca/entrance-awards/",
+    "checked": "2026-12-17",
+    "notes": "For international fee-paying students entering the first level of their first bachelor's degree full time. Faculty criteria and renewal terms vary."
+  },
+  {
+    "id": "sch-ca-western-university-welcome-to-canada-admission-scholarship",
+    "name": "Welcome to Canada Admission Scholarship",
+    "provider": "university",
+    "university_id": "ca-western-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 10,000",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://welcome.uwo.ca/next-steps/finances/welcome-to-canada-scholarship.html",
+    "checked": "2026-12-17",
+    "notes": "For eligible full-time international undergraduates starting in fall 2027. Check the prior study restrictions."
+  },
+  {
+    "id": "sch-ca-queens-university-deans-international-award-program",
+    "name": "Dean’s International Award Program",
+    "provider": "university",
+    "university_id": "ca-queens-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 5,000–25,000 annually for four years",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.queensu.ca/registrar/financial-aid/specific-students/international",
+    "checked": "2026-12-17",
+    "notes": "Eligible first-entry programs in Arts and Science, Engineering, Commerce and Health Sciences. Renewable."
+  },
+  {
+    "id": "sch-ca-university-of-victoria-international-student-entrance-scholarship",
+    "name": "International Student Entrance Scholarship",
+    "provider": "university",
+    "university_id": "ca-university-of-victoria",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 15,000 once",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.uvic.ca/registrar/safa/entrance-scholarships/international/index.php",
+    "checked": "2026-12-17",
+    "notes": "The published international threshold is A− or equivalent. Eligibility depends on citizenship and where the applicant last studied."
+  },
+  {
+    "id": "sch-ca-university-of-saskatchewan-university-of-saskatchewan-international-excellence-award",
+    "name": "University of Saskatchewan International Excellence Award",
+    "provider": "university",
+    "university_id": "ca-university-of-saskatchewan",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 10,000",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://admissions.usask.ca/money/scholarships.php",
+    "checked": "2026-12-17",
+    "notes": "Based on academic achievement at admission."
+  },
+  {
+    "id": "sch-ca-university-of-saskatchewan-international-baccalaureate-excellence-awards",
+    "name": "International Baccalaureate Excellence Awards",
+    "provider": "university",
+    "university_id": "ca-university-of-saskatchewan",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 20,000",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": "Apply for admission by May 1",
+    "url": "https://admissions.usask.ca/money/scholarships.php",
+    "checked": "2026-12-17",
+    "notes": "International students completing the IB Diploma Programme."
+  },
+  {
+    "id": "sch-ca-university-of-new-brunswick-lady-vi-aitken-scholarship",
+    "name": "Lady Vi Aitken Scholarship",
+    "provider": "university",
+    "university_id": "ca-university-of-new-brunswick",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 40,000 over four years",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://www.unb.ca/moneymatters/scholarships/international.html",
+    "checked": "2026-12-17",
+    "notes": "Submit the entrance scholarship application. Awarded to a top international student."
+  },
+  {
+    "id": "sch-ca-memorial-university-of-newfoundland-memorial-university-of-newfoundland-international-entrance-scholarship",
+    "name": "Memorial University of Newfoundland International Entrance Scholarship",
+    "provider": "university",
+    "university_id": "ca-memorial-university-of-newfoundland",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.mun.ca/scholarships/entrance-scholarships/international-students/",
+    "checked": "2026-12-17",
+    "notes": "First-year award. International entrance scholarships are non-renewable."
+  },
+  {
+    "id": "sch-ca-memorial-university-of-newfoundland-iugs-entrance-scholarship-for-undergraduate-students",
+    "name": "IUGS Entrance Scholarship for Undergraduate Students",
+    "provider": "university",
+    "university_id": "ca-memorial-university-of-newfoundland",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.mun.ca/scholarships/entrance-scholarships/international-students/",
+    "checked": "2026-12-17",
+    "notes": "First-year international entrance scholarship. No separate application required."
+  },
+  {
+    "id": "sch-ca-university-of-regina-international-entrance-scholarship",
+    "name": "International Entrance Scholarship",
+    "provider": "university",
+    "university_id": "ca-university-of-regina",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 12,000 over four years",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.uregina.ca/ur-international/scholarships.html",
+    "checked": "2026-12-17",
+    "notes": "Minimum admission average of 83%. Pays CAD 2,000 in each of the first two years and CAD 4,000 in each of the next two."
+  },
+  {
+    "id": "sch-ca-thompson-rivers-university-academic-excellence-award",
+    "name": "Academic Excellence Award",
+    "provider": "university",
+    "university_id": "ca-thompson-rivers-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Up to CAD 2,000",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.tru.ca/truworld/future-students/scholarships.html",
+    "checked": "2026-12-17",
+    "notes": "New students need at least 86% in their last year of study. The second payment depends on academic performance."
+  },
+  {
+    "id": "sch-ca-wilfrid-laurier-university-inspiring-lives-scholarship",
+    "name": "Inspiring Lives Scholarship",
+    "provider": "university",
+    "university_id": "ca-wilfrid-laurier-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 500–5,000",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://www.wlu.ca/future-students/undergraduate/applicants/international/assets/resources/inspiring-lives-scholarship.html",
+    "checked": "2026-12-17",
+    "notes": "Recognizes international students’ extracurricular activities and community contributions."
+  },
+  {
+    "id": "sch-ca-cape-breton-university-chancellors-entrance-scholarship",
+    "name": "Chancellor’s Entrance Scholarship",
+    "provider": "university",
+    "university_id": "ca-cape-breton-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 7,500 annually, CAD 30,000 total",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.cbu.ca/future-students/scholarships-bursaries/",
+    "checked": "2026-12-17",
+    "notes": "Limited major entrance scholarships are available to Canadian and international applicants."
+  },
+  {
+    "id": "sch-ca-cape-breton-university-presidents-entrance-scholarship",
+    "name": "President’s Entrance Scholarship",
+    "provider": "university",
+    "university_id": "ca-cape-breton-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 5,000 annually, CAD 20,000 total",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.cbu.ca/future-students/scholarships-bursaries/",
+    "checked": "2026-12-17",
+    "notes": "Submit the required entrance scholarship documents in addition to applying for admission."
+  },
+  {
+    "id": "sch-ca-cape-breton-university-deans-entrance-scholarship",
+    "name": "Deans’ Entrance Scholarship",
+    "provider": "university",
+    "university_id": "ca-cape-breton-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 2,500 annually, CAD 10,000 total",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.cbu.ca/future-students/scholarships-bursaries/",
+    "checked": "2026-12-17",
+    "notes": "Limited major entrance scholarships are available to Canadian and international applicants."
+  },
+  {
+    "id": "sch-ca-university-of-guelph-presidents-international-entrance-scholarships",
+    "name": "President’s International Entrance Scholarships",
+    "provider": "university",
+    "university_id": "ca-university-of-guelph",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Up to CAD 42,500 over four years",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.uoguelph.ca/admission/undergraduate/international/funding",
+    "checked": "2026-12-17",
+    "notes": "Based on admission average. Eligible students are notified with their offer."
+  },
+  {
+    "id": "sch-ca-university-of-guelph-dr-franco-j-vaccarino-presidents-scholarship",
+    "name": "Dr. Franco J. Vaccarino President’s Scholarship",
+    "provider": "university",
+    "university_id": "ca-university-of-guelph",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 42,500",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": "March 8, 2027",
+    "url": "https://www.uoguelph.ca/admission/undergraduate/international/funding",
+    "checked": "2026-12-17",
+    "notes": "Two awards for high-achieving international fee-paying students with significant school and community contributions."
+  },
+  {
+    "id": "sch-ca-lakehead-university-international-undergraduate-entrance-scholarships",
+    "name": "International Undergraduate Entrance Scholarships",
+    "provider": "university",
+    "university_id": "ca-lakehead-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 6,000 to CAD 40,000 total",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.lakeheadu.ca/international/future/scholarships-awards",
+    "checked": "2026-12-17",
+    "notes": "2027–28 entry. The highest tier pays CAD 10,000 per year for four years subject to renewal requirements."
+  },
+  {
+    "id": "sch-ca-carleton-university-presidents-welcome-award-for-international-students",
+    "name": "President’s Welcome Award for International Students",
+    "provider": "university",
+    "university_id": "ca-carleton-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 2,000–5,000",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://admissions.carleton.ca/scholarships/",
+    "checked": "2026-12-17",
+    "notes": "For international undergraduates applying for September 2027."
+  },
+  {
+    "id": "sch-ca-trent-university-international-entrance-scholarships",
+    "name": "International Entrance Scholarships",
+    "provider": "university",
+    "university_id": "ca-trent-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 2,500–5,500 per academic year",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.trentu.ca/international/discover-trent/tuition-scholarships/scholarships",
+    "checked": "2026-12-17",
+    "notes": "Renewable merit scholarships. The four-year maximum is CAD 22,000."
+  },
+  {
+    "id": "sch-ca-trent-university-moore-family-international-scholarship",
+    "name": "Moore Family International Scholarship",
+    "provider": "university",
+    "university_id": "ca-trent-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Up to CAD 12,000 annually",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://www.trentu.ca/international/discover-trent/tuition-scholarships/scholarships",
+    "checked": "2026-12-17",
+    "notes": "For students from outside North America. Renewable up to CAD 48,000 over four years."
+  },
+  {
+    "id": "sch-ca-university-of-prince-edward-island-international-entrance-awards",
+    "name": "International Entrance Awards",
+    "provider": "university",
+    "university_id": "ca-university-of-prince-edward-island",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 1,000–3,000",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.upei.ca/scholarships-and-awards/international-student-scholarships",
+    "checked": "2026-12-17",
+    "notes": "For applicants from high schools in Canada or abroad. A valid Canadian study permit is required."
+  },
+  {
+    "id": "sch-ca-ontario-tech-university-global-leadership-award",
+    "name": "Global Leadership Award",
+    "provider": "university",
+    "university_id": "ca-ontario-tech-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 30,000 annually for four years",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://safa.ontariotechu.ca/awards-bursaries-and-scholarships/undergraduate-student-finances/scholarships/scholarships-and-awards-for-international-students.php",
+    "checked": "2026-12-17",
+    "notes": "For international secondary school applicants studying outside Canada and entering on a study permit."
+  },
+  {
+    "id": "sch-ca-ontario-tech-university-international-merit-awards",
+    "name": "International Merit Awards",
+    "provider": "university",
+    "university_id": "ca-ontario-tech-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 5,000 annually for up to four years",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://safa.ontariotechu.ca/awards-bursaries-and-scholarships/undergraduate-student-finances/scholarships/scholarships-and-awards-for-international-students.php",
+    "checked": "2026-12-17",
+    "notes": "For students entering an undergraduate program on a study permit. Funding is limited to the length of study."
+  },
+  {
+    "id": "sch-ca-university-of-the-fraser-valley-international-students-endowment-scholarship",
+    "name": "International Students Endowment Scholarship",
+    "provider": "university",
+    "university_id": "ca-university-of-the-fraser-valley",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://www.ufv.ca/fineaid/awards/ufv-scholarships/international-student-awards/",
+    "checked": "2026-12-17",
+    "notes": "Minimum GPA of 3.0. The amount varies with the endowment."
+  },
+  {
+    "id": "sch-ca-university-canada-west-rising-scholars-grant",
+    "name": "Rising Scholars Grant",
+    "provider": "university",
+    "university_id": "ca-university-canada-west",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.ucanwest.ca/admissions/awards-scholarships",
+    "checked": "2026-12-17",
+    "notes": "Tuition credit for eligible international applicants to Commerce or Business Communications. Check citizenship and prior residence conditions."
+  },
+  {
+    "id": "sch-ca-algoma-university-chancellors-award",
+    "name": "Chancellor’s Award",
+    "provider": "university",
+    "university_id": "ca-algoma-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 5,000 per academic year, up to CAD 20,000",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://algomau.ca/students/tuition-scholarships-financial-aid/awards-scholarships/international-scholarships/",
+    "checked": "2026-12-17",
+    "notes": "Renewable award for international secondary school graduates entering their first undergraduate year."
+  },
+  {
+    "id": "sch-ca-algoma-university-presidents-award",
+    "name": "President’s Award",
+    "provider": "university",
+    "university_id": "ca-algoma-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 2,500 once",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://algomau.ca/students/tuition-scholarships-financial-aid/awards-scholarships/international-scholarships/",
+    "checked": "2026-12-17",
+    "notes": "Non-renewable international entrance award."
+  },
+  {
+    "id": "sch-ca-algoma-university-deans-award",
+    "name": "Dean’s Award",
+    "provider": "university",
+    "university_id": "ca-algoma-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 1,000 once",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://algomau.ca/students/tuition-scholarships-financial-aid/awards-scholarships/international-scholarships/",
+    "checked": "2026-12-17",
+    "notes": "For international secondary school graduates entering their first year."
+  },
+  {
+    "id": "sch-ca-the-kings-university-international-student-athlete-award",
+    "name": "International Student Athlete Award",
+    "provider": "university",
+    "university_id": "ca-the-kings-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 3,000",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.kingsu.ca/services/financial-aid",
+    "checked": "2026-12-17",
+    "notes": "Coaches nominate international athletes. No student application is required."
+  },
+  {
+    "id": "sch-ca-university-of-winnipeg-international-special-entrance-scholarship-program",
+    "name": "International Special Entrance Scholarship Program",
+    "provider": "university",
+    "university_id": "ca-university-of-winnipeg",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.uwinnipeg.ca/awards/awards-bursaries-and-scholarships/international-students.html",
+    "checked": "2026-12-17",
+    "notes": "For international students starting in the academic year after graduating from a high school outside Canada."
+  },
+  {
+    "id": "sch-ca-university-of-winnipeg-presidents-scholarship-for-world-leaders",
+    "name": "President’s Scholarship for World Leaders",
+    "provider": "university",
+    "university_id": "ca-university-of-winnipeg",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 5,000",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://www.uwinnipeg.ca/awards/awards-bursaries-and-scholarships/international-students.html",
+    "checked": "2026-12-17",
+    "notes": "For international students entering their division for the first time. Check the deadlines for each division."
+  },
+  {
+    "id": "sch-ca-university-of-st-michaels-college-the-honourable-h-t-kelly-memorial-scholarship",
+    "name": "The Honourable H. T. Kelly Memorial Scholarship",
+    "provider": "university",
+    "university_id": "ca-university-of-st-michaels-college",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Estimated CAD 3,000–4,000",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://stmikes.utoronto.ca/community/student-services/admissions-awards",
+    "checked": "2026-12-17",
+    "notes": "One merit scholarship for an undergraduate registered at St. Michael’s College."
+  },
+  {
+    "id": "sch-ca-university-of-st-michaels-college-the-sutton-family-scholarship",
+    "name": "The Sutton Family Scholarship",
+    "provider": "university",
+    "university_id": "ca-university-of-st-michaels-college",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 4,000, renewable for up to four years",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://stmikes.utoronto.ca/community/student-services/admissions-awards",
+    "checked": "2026-12-17",
+    "notes": "For full-time Arts and Science students entering the college. Renewal requires a full course load and 3.0 CGPA."
+  },
+  {
+    "id": "sch-ca-university-of-trinity-college-trinity-college-admission-scholarships",
+    "name": "Trinity College Admission Scholarships",
+    "provider": "university",
+    "university_id": "ca-university-of-trinity-college",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.trinity.utoronto.ca/arts-science/tuition-scholarships-financial-aid/",
+    "checked": "2026-12-17",
+    "notes": "Incoming international and domestic students are considered when applying for admission."
+  },
+  {
+    "id": "sch-ca-victoria-university-admission-awards-for-international-students",
+    "name": "Admission Awards for International Students",
+    "provider": "university",
+    "university_id": "ca-victoria-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.vic.utoronto.ca/future-students/financial",
+    "checked": "2026-12-17",
+    "notes": "For students who select Victoria as their first-choice college at the University of Toronto."
+  },
+  {
+    "id": "sch-ca-university-of-toronto-lester-b-pearson-international-scholarship",
+    "name": "Lester B. Pearson International Scholarship",
+    "provider": "university",
+    "university_id": "ca-university-of-toronto",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "full",
+    "amount_text": "Full scholarship for four years",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://future.utoronto.ca/scholarships-international-students",
+    "checked": "2026-12-17",
+    "notes": "High school nomination is required. Selection recognizes academic achievement and leadership."
+  },
+  {
+    "id": "sch-ca-university-of-toronto-engineering-international-scholarships",
+    "name": "Engineering International Scholarships",
+    "provider": "university",
+    "university_id": "ca-university-of-toronto",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": "January 15",
+    "url": "https://future.utoronto.ca/scholarships-international-students",
+    "checked": "2026-12-17",
+    "notes": "Complete the financial information section of the Engineering Supplemental Application."
+  },
+  {
+    "id": "sch-ca-university-of-toronto-arts-science-global-scholarship",
+    "name": "Arts & Science Global Scholarship",
+    "provider": "university",
+    "university_id": "ca-university-of-toronto",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "International tuition, incidental fees and UHIP for up to four years",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://future.utoronto.ca/scholarships-international-students",
+    "checked": "2026-12-17",
+    "notes": "Merit-based. Financial need may be considered. Residence fees are excluded."
+  },
+  {
+    "id": "sch-ca-university-of-toronto-arts-science-international-undergraduate-entrance-award",
+    "name": "Arts & Science International Undergraduate Entrance Award",
+    "provider": "university",
+    "university_id": "ca-university-of-toronto",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://future.utoronto.ca/scholarships-international-students",
+    "checked": "2026-12-17",
+    "notes": "First-year merit award. The applicant portal shows the individual award value."
+  },
+  {
+    "id": "sch-ca-university-of-toronto-university-of-toronto-international-scholar-award-utm",
+    "name": "University of Toronto International Scholar Award – UTM",
+    "provider": "university",
+    "university_id": "ca-university-of-toronto",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://future.utoronto.ca/scholarships-international-students",
+    "checked": "2026-12-17",
+    "notes": "For secondary school applicants admitted to the Mississauga campus. Selection is based on academic achievement."
+  },
+  {
+    "id": "sch-ca-university-of-toronto-international-scholar-award-u-of-t-scarborough",
+    "name": "International Scholar Award – U of T Scarborough",
+    "provider": "university",
+    "university_id": "ca-university-of-toronto",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://future.utoronto.ca/scholarships-international-students",
+    "checked": "2026-12-17",
+    "notes": "For secondary school applicants admitted to Scarborough. The university encourages completion of the International Financial Aid Profile."
+  },
+  {
+    "id": "sch-ca-concordia-university-entrance-scholarships",
+    "name": "Entrance Scholarships",
+    "provider": "university",
+    "university_id": "ca-concordia-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.concordia.ca/students/financial/scholarships-funding.html",
+    "checked": "2026-12-17",
+    "notes": "For full-time students starting university studies for the first time. Selection considers academic excellence and other criteria. International student information at https://www.concordia.ca/admissions/undergraduate/international.html"
+  },
+  {
+    "id": "sch-ca-university-of-alberta-international-admission-scholarship",
+    "name": "International Admission Scholarship",
+    "provider": "university",
+    "university_id": "ca-university-of-alberta",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Up to CAD 10,000",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.ualberta.ca/admissions/tuition-and-scholarships/international-entrance-scholarships/index.html",
+    "checked": "2026-12-17",
+    "notes": "Based on admission average."
+  },
+  {
+    "id": "sch-ca-university-of-alberta-regional-excellence-scholarship",
+    "name": "Regional Excellence Scholarship",
+    "provider": "university",
+    "university_id": "ca-university-of-alberta",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Up to CAD 5,000",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.ualberta.ca/admissions/tuition-and-scholarships/international-entrance-scholarships/index.html",
+    "checked": "2026-12-17",
+    "notes": "For applicants from selected regions, based on admission average."
+  },
+  {
+    "id": "sch-ca-university-of-alberta-presidents-international-distinction-scholarship",
+    "name": "President’s International Distinction Scholarship",
+    "provider": "university",
+    "university_id": "ca-university-of-alberta",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Up to CAD 120,000 over four years",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://www.ualberta.ca/admissions/tuition-and-scholarships/international-entrance-scholarships/index.html",
+    "checked": "2026-12-17",
+    "notes": "For first-year students on a student visa with superior admission results and leadership experience."
+  },
+  {
+    "id": "sch-ca-university-of-alberta-chan-pang-kuen-memorial-international-distinction-scholarship",
+    "name": "Chan Pang Kuen Memorial International Distinction Scholarship",
+    "provider": "university",
+    "university_id": "ca-university-of-alberta",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Up to CAD 120,000 over four years",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://www.ualberta.ca/admissions/tuition-and-scholarships/international-entrance-scholarships/index.html",
+    "checked": "2026-12-17",
+    "notes": "For first-year students on a student visa with superior admission results and leadership experience."
+  },
+  {
+    "id": "sch-ca-university-of-alberta-international-leader-scholarship",
+    "name": "International Leader Scholarship",
+    "provider": "university",
+    "university_id": "ca-university-of-alberta",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Up to CAD 15,000",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://www.ualberta.ca/admissions/tuition-and-scholarships/international-entrance-scholarships/index.html",
+    "checked": "2026-12-17",
+    "notes": "Recognizes strong academics and leadership in school, the community or employment."
+  },
+  {
+    "id": "sch-ca-university-of-alberta-may-quon-undergraduate-scholarship",
+    "name": "May Quon Undergraduate Scholarship",
+    "provider": "university",
+    "university_id": "ca-university-of-alberta",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": false,
+    "coverage": "partial",
+    "amount_text": "Up to CAD 100,000 over four years",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://www.ualberta.ca/admissions/tuition-and-scholarships/international-entrance-scholarships/index.html",
+    "checked": "2026-12-17",
+    "notes": "Restricted to Chinese or Hong Kong citizens entering first year on a student visa with high grades and financial need."
+  },
+  {
+    "id": "sch-ca-university-of-alberta-cora-martinson-international-scholarship",
+    "name": "Cora Martinson International Scholarship",
+    "provider": "university",
+    "university_id": "ca-university-of-alberta",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Up to CAD 56,000 over four years",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://www.ualberta.ca/admissions/tuition-and-scholarships/international-entrance-scholarships/index.html",
+    "checked": "2026-12-17",
+    "notes": "For students on a student visa entering any year at Augustana Faculty. Preference for financial need."
+  },
+  {
+    "id": "sch-ca-university-of-alberta-university-of-alberta-global-citizen-scholarship-for-ib-diploma-international-students-from-the-aga-khan-academy",
+    "name": "University of Alberta Global Citizen Scholarship for IB Diploma International Students from the Aga Khan Academy",
+    "provider": "university",
+    "university_id": "ca-university-of-alberta",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "full",
+    "amount_text": "Tuition and non-instructional fees for four years plus up to CAD 28,000 per year for living costs",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://www.ualberta.ca/admissions/tuition-and-scholarships/international-entrance-scholarships/index.html",
+    "checked": "2026-12-17",
+    "notes": "For eligible Aga Khan Academies graduates with strong IB results, financial need and leadership experience."
+  },
+  {
+    "id": "sch-ca-university-of-windsor-global-lancer-scholarship",
+    "name": "Global Lancer Scholarship",
+    "provider": "university",
+    "university_id": "ca-university-of-windsor",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 4,000 to CAD 24,000 over four years",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.uwindsor.ca/studentawards/international-students-scholarships",
+    "checked": "2026-12-17",
+    "notes": "For international fee-paying students entering directly from full-time secondary school. Renewal requires a cumulative average of at least 70%."
+  },
+  {
+    "id": "sch-ca-capilano-university-international-entrance-performance-award",
+    "name": "International Entrance & Performance Award",
+    "provider": "university",
+    "university_id": "ca-capilano-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "CAD 150 per credit, up to CAD 18,000 for a four-year degree",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.capilanou.ca/admissions/fees--finances/financial-aid--awards/funding-for-international-students/",
+    "checked": "2026-12-17",
+    "notes": "Selected 2027 programs. Requires an admission GPA of 2.50 and normally at least 12 credits per semester. Continuation requires a 3.50 term GPA. Registration and deposit deadlines vary by term."
+  },
+  {
+    "id": "sch-ca-brock-university-international-brock-scholars-award",
+    "name": "International Brock Scholars Award",
+    "provider": "university",
+    "university_id": "ca-brock-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Maximum of CAD 7,000 to CAD 32,000 by grade band",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://brocku.ca/safa/2026-international-students/",
+    "checked": "2026-12-17",
+    "notes": "2026 first undergraduate degree entrants with a final average of at least 80%. US entrants follow the domestic award schedule."
+  },
+  {
+    "id": "sch-ca-brock-university-brock-future-leaders-scholarship",
+    "name": "Brock Future Leaders Scholarship",
+    "provider": "university",
+    "university_id": "ca-brock-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 10,000",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://brocku.ca/safa/2026-international-students/",
+    "checked": "2026-12-17",
+    "notes": "Ten awards listed for 2026. A committee selects recipients. May only be combined with the Brock Scholars Award."
+  },
+  {
+    "id": "sch-ca-brock-university-international-curriculum-awards",
+    "name": "International Curriculum Awards",
+    "provider": "university",
+    "university_id": "ca-brock-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 3,000",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://brocku.ca/safa/2026-international-students/",
+    "checked": "2026-12-17",
+    "notes": "For the first 20 qualifying international fee-paying students from high schools outside Canada with an international curriculum and paid deposit."
+  },
+  {
+    "id": "sch-ca-brock-university-international-ambassador-award",
+    "name": "International Ambassador Award",
+    "provider": "university",
+    "university_id": "ca-brock-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "Reduction to domestic tuition rates",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://brocku.ca/safa/2026-international-students/",
+    "checked": "2026-12-17",
+    "notes": "Selection by committee for the 2026 award."
+  },
+  {
+    "id": "sch-ca-concordia-university-of-edmonton-university-entrance-scholarship-program",
+    "name": "University Entrance Scholarship Program",
+    "provider": "university",
+    "university_id": "ca-concordia-university-of-edmonton",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": "April 1 for fall and August 1 for winter",
+    "url": "https://concordia.ab.ca/student-services/financial-aid/scholarships-awards/international-students/",
+    "checked": "2026-12-17",
+    "notes": "Renewable scholarship for students entering from high school with an award average of at least 75%."
+  },
+  {
+    "id": "sch-ca-concordia-university-of-edmonton-concordia-bursary-program",
+    "name": "Concordia Bursary Program",
+    "provider": "university",
+    "university_id": "ca-concordia-university-of-edmonton",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://concordia.ab.ca/student-services/financial-aid/scholarships-awards/international-students/",
+    "checked": "2026-12-17",
+    "notes": "Enrolled international students can apply for assistance based on financial need."
+  },
+  {
+    "id": "sch-ca-macewan-university-international-chancellors-scholarship-series",
+    "name": "International Chancellor’s Scholarship Series",
+    "provider": "university",
+    "university_id": "ca-macewan-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": "March 1 for fall and July 1 for winter",
+    "url": "https://www.macewan.ca/apply-enrol/fees-finances/scholarships-awards-bursaries/entrance-scholarships/index.html",
+    "checked": "2026-12-17",
+    "notes": "Four tiers for degree entrants on a valid study permit. Admission averages begin at 80% or an admission GPA of 3.50."
+  },
+  {
+    "id": "sch-ca-university-of-lethbridge-alexander-barnhill-bursary-for-international-students",
+    "name": "Alexander Barnhill Bursary for International Students",
+    "provider": "university",
+    "university_id": "ca-university-of-lethbridge",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Minimum CAD 1,000",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://www.ulethbridge.ca/international/alexander-barnhill-bursary-international-students",
+    "checked": "2026-12-17",
+    "notes": "Four bursaries for entering or continuing students with financial need. Full-time enrolment is required."
+  },
+  {
+    "id": "sch-ca-trinity-western-university-presidents-scholarship",
+    "name": "President’s Scholarship",
+    "provider": "university",
+    "university_id": "ca-trinity-western-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 4,800 to CAD 7,200 per year",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.twu.ca/admissions-aid/scholarships-financial-aid/undergraduate-students/twu-scholarships-aid",
+    "checked": "2026-12-17",
+    "notes": "Based on admission grades and course load. Separate criteria apply to US and IB applicants."
+  },
+  {
+    "id": "sch-ca-trinity-western-university-provosts-scholarship",
+    "name": "Provost’s Scholarship",
+    "provider": "university",
+    "university_id": "ca-trinity-western-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 3,200 to CAD 4,800 per year",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.twu.ca/admissions-aid/scholarships-financial-aid/undergraduate-students/twu-scholarships-aid",
+    "checked": "2026-12-17",
+    "notes": "Based on admission grades and course load. Separate criteria apply to US and IB applicants."
+  },
+  {
+    "id": "sch-ca-trinity-western-university-deans-scholarship",
+    "name": "Dean’s Scholarship",
+    "provider": "university",
+    "university_id": "ca-trinity-western-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 1,600 to CAD 2,400 per year",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.twu.ca/admissions-aid/scholarships-financial-aid/undergraduate-students/twu-scholarships-aid",
+    "checked": "2026-12-17",
+    "notes": "Based on admission grades and course load. Separate criteria apply to US and IB applicants."
+  },
+  {
+    "id": "sch-ca-vancouver-island-university-koki-sato-international-scholarship",
+    "name": "Koki Sato International Scholarship",
+    "provider": "university",
+    "university_id": "ca-vancouver-island-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://services.viu.ca/financial-aid-awards/scholarships-awards",
+    "checked": "2026-12-17",
+    "notes": "For full-time students with academic excellence and leadership in international and community development and relations."
+  },
+  {
+    "id": "sch-ca-canadian-mennonite-university-mera-and-leonard-neufeldt-scholarship",
+    "name": "Mera and Leonard Neufeldt Scholarship",
+    "provider": "university",
+    "university_id": "ca-canadian-mennonite-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 1,500",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": "April 30",
+    "url": "https://www.cmu.ca/future/financial/scholarships",
+    "checked": "2026-12-17",
+    "notes": "Two scholarships for new or returning full-time social work students with a minimum GPA of 3.5."
+  },
+  {
+    "id": "sch-ca-mount-allison-university-international-award",
+    "name": "International Award",
+    "provider": "university",
+    "university_id": "ca-mount-allison-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 5,000 once",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://mta.ca/costs-financial-aid/scholarships-and-awards-first-year-students",
+    "checked": "2026-12-17",
+    "notes": "Five awards for incoming students based on academic achievement, community involvement or financial need."
+  },
+  {
+    "id": "sch-ca-st-thomas-university-st-thomas-university-scholarship",
+    "name": "St. Thomas University Scholarship",
+    "provider": "university",
+    "university_id": "ca-st-thomas-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Up to CAD 20,000",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.stu.ca/scholarships/incoming-students/",
+    "checked": "2026-12-17",
+    "notes": "Admission average of at least 80%. Renewable for up to four years."
+  },
+  {
+    "id": "sch-ca-acadia-university-entrance-scholarships",
+    "name": "Entrance Scholarships",
+    "provider": "university",
+    "university_id": "ca-acadia-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 500 to CAD 2,500 initial offer",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www2.acadiau.ca/student-services/scholarships-financial-aid/international-students/entrance-scholarships.html",
+    "checked": "2026-12-17",
+    "notes": "Undergraduate applicants receive automatic consideration. Other awards may require forms."
+  },
+  {
+    "id": "sch-ca-mount-saint-vincent-university-international-graduate-student-scholarship",
+    "name": "International Graduate Student Scholarship",
+    "provider": "university",
+    "university_id": "ca-mount-saint-vincent-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://www.msvu.ca/future-students/money-matters/scholarships-awards/graduate-scholarships/entrance-scholarships/",
+    "checked": "2026-12-17",
+    "notes": "Awarded annually to a full-time master’s student. Entrants in all three semesters are considered."
+  },
+  {
+    "id": "sch-ca-saint-marys-university-united-world-college-saint-marys-university-tuition-award",
+    "name": "United World College – Saint Mary’s University Tuition Award",
+    "provider": "university",
+    "university_id": "ca-saint-marys-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "CAD 1,000 per course, up to CAD 40,000 over a 120-credit degree",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.smu.ca/future-students/moneymatters/tuitionincentivesforinternationalstudents/",
+    "checked": "2026-12-17",
+    "notes": "For admitted international UWC graduates with a valid Canadian study permit."
+  },
+  {
+    "id": "sch-ca-saint-marys-university-nova-scotia-international-students-program-tuition-incentive",
+    "name": "Nova Scotia International Students Program Tuition Incentive",
+    "provider": "university",
+    "university_id": "ca-saint-marys-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "Domestic out-of-province tuition rate for the degree",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.smu.ca/future-students/moneymatters/tuitionincentivesforinternationalstudents/",
+    "checked": "2026-12-17",
+    "notes": "For graduates of Nova Scotia high schools through NSISP from 2023–24 onward."
+  },
+  {
+    "id": "sch-ca-saint-marys-university-new-brunswick-international-students-program-tuition-incentive",
+    "name": "New Brunswick International Students Program Tuition Incentive",
+    "provider": "university",
+    "university_id": "ca-saint-marys-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "CAD 1,000 per three-credit course",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.smu.ca/future-students/moneymatters/tuitionincentivesforinternationalstudents/",
+    "checked": "2026-12-17",
+    "notes": "For graduates of New Brunswick high schools through NBISP from 2023–24 onward."
+  },
+  {
+    "id": "sch-ca-saint-marys-university-newfoundland-international-student-education-program-tuition-incentive",
+    "name": "Newfoundland International Student Education Program Tuition Incentive",
+    "provider": "university",
+    "university_id": "ca-saint-marys-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "CAD 1,000 per three-credit course",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.smu.ca/future-students/moneymatters/tuitionincentivesforinternationalstudents/",
+    "checked": "2026-12-17",
+    "notes": "For graduates of Newfoundland high schools through NISEP from 2026–27 onward."
+  },
+  {
+    "id": "sch-ca-saint-marys-university-prince-edward-island-international-student-program-tuition-incentive",
+    "name": "Prince Edward Island International Student Program Tuition Incentive",
+    "provider": "university",
+    "university_id": "ca-saint-marys-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "CAD 1,000 per three-credit course",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.smu.ca/future-students/moneymatters/tuitionincentivesforinternationalstudents/",
+    "checked": "2026-12-17",
+    "notes": "For graduates of PEI high schools through PEI-ISP from 2025–26 onward."
+  },
+  {
+    "id": "sch-ca-saint-marys-university-canadian-association-of-independent-schools-tuition-incentive",
+    "name": "Canadian Association of Independent Schools Tuition Incentive",
+    "provider": "university",
+    "university_id": "ca-saint-marys-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "CAD 1,000 per three-credit course",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.smu.ca/future-students/moneymatters/tuitionincentivesforinternationalstudents/",
+    "checked": "2026-12-17",
+    "notes": "For international graduates of CAIS-accredited schools from 2023–24 onward."
+  },
+  {
+    "id": "sch-ca-saint-marys-university-council-of-international-schools-tuition-incentive",
+    "name": "Council of International Schools Tuition Incentive",
+    "provider": "university",
+    "university_id": "ca-saint-marys-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "CAD 1,000 per three-credit course",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.smu.ca/future-students/moneymatters/tuitionincentivesforinternationalstudents/",
+    "checked": "2026-12-17",
+    "notes": "For international graduates of CIS member schools from 2025–26 onward."
+  },
+  {
+    "id": "sch-ca-universite-sainte-anne-international-tuition-reduction",
+    "name": "International Tuition Reduction",
+    "provider": "university",
+    "university_id": "ca-universite-sainte-anne",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "CAD 125.40 per three-credit course",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.usainteanne.ca/etudiants/questions-financieres/bourses/reduction-internationale",
+    "checked": "2026-12-17",
+    "notes": "Renewable reduction for international students. See https://www.usainteanne.ca/etudiants/questions-financieres/bourses?filtre=%C3%89tudiants%20internationaux"
+  },
+  {
+    "id": "sch-ca-university-of-kings-college-international-mobility-award",
+    "name": "International Mobility Award",
+    "provider": "university",
+    "university_id": "ca-university-of-kings-college",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "Up to CAD 12,000 off tuition for 2027–28",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://ukings.ca/admissions/finances/tuition-living-expenses/tuition-and-financial-aid-for-international-students/",
+    "checked": "2026-12-17",
+    "notes": "Applied after a successful visa application and full-time registration. Renewable for up to four years. Students eligible for the NSISP waiver are excluded."
+  },
+  {
+    "id": "sch-ca-university-of-kings-college-general-entrance-scholarships",
+    "name": "General Entrance Scholarships",
+    "provider": "university",
+    "university_id": "ca-university-of-kings-college",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 1,000 to CAD 5,000",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://ukings.ca/admissions/finances/tuition-living-expenses/tuition-and-financial-aid-for-international-students/",
+    "checked": "2026-12-17",
+    "notes": "Secondary school applicants to the BA, BSc, BJH and BMus programs for September entry are considered on admission average."
+  },
+  {
+    "id": "sch-ca-university-of-kings-college-ralph-and-carrie-wright-memorial-scholarship",
+    "name": "Ralph and Carrie Wright Memorial Scholarship",
+    "provider": "university",
+    "university_id": "ca-university-of-kings-college",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 39,000",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": "Before March 1",
+    "url": "https://ukings.ca/admissions/finances/tuition-living-expenses/tuition-and-financial-aid-for-international-students/",
+    "checked": "2026-12-17",
+    "notes": "Major entrance scholarship open to international applicants."
+  },
+  {
+    "id": "sch-ca-university-of-kings-college-debra-dean-and-robert-little-academic-scholarship",
+    "name": "Debra Dean and Robert Little Academic Scholarship",
+    "provider": "university",
+    "university_id": "ca-university-of-kings-college",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 20,000",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": "Before March 1",
+    "url": "https://ukings.ca/admissions/finances/tuition-living-expenses/tuition-and-financial-aid-for-international-students/",
+    "checked": "2026-12-17",
+    "notes": "Major entrance scholarship open to international applicants."
+  },
+  {
+    "id": "sch-ca-university-of-kings-college-kings-entrance-bursaries",
+    "name": "King’s Entrance Bursaries",
+    "provider": "university",
+    "university_id": "ca-university-of-kings-college",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://ukings.ca/admissions/finances/tuition-living-expenses/tuition-and-financial-aid-for-international-students/",
+    "checked": "2026-12-17",
+    "notes": "New and returning students may apply based on financial need. Decisions are made on a rolling basis."
+  },
+  {
+    "id": "sch-ca-huron-university-college-international-presidential-scholarship",
+    "name": "International Presidential Scholarship",
+    "provider": "university",
+    "university_id": "ca-huron-university-college",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "Full tuition and ancillary fees, renewable for up to four years",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://huronu.ca/student-life/money-matters/scholarships-bursaries-grants/",
+    "checked": "2026-12-17",
+    "notes": "Requires a mid-year average of at least 90%, community involvement, a counsellor recommendation and a statement of purpose."
+  },
+  {
+    "id": "sch-ca-huron-university-college-hilary-galen-weston-international-scholarship",
+    "name": "Hilary & Galen Weston International Scholarship",
+    "provider": "university",
+    "university_id": "ca-huron-university-college",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "full",
+    "amount_text": "Full tuition, ancillary fees, housing, meals and supplies for up to four years",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://huronu.ca/student-life/money-matters/scholarships-bursaries-grants/",
+    "checked": "2026-12-17",
+    "notes": "For entering international students who have demonstrated resilience through significant adversity."
+  },
+  {
+    "id": "sch-ca-kings-university-college-at-western-university-international-high-school-entrance-scholarships",
+    "name": "International High School Entrance Scholarships",
+    "provider": "university",
+    "university_id": "ca-kings-university-college-at-western-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 3,500 to CAD 5,000",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://kings.uwo.ca/admissions-finance/finances/scholarships-entrance/",
+    "checked": "2026-12-17",
+    "notes": "Three award bands based on grade averages starting at 85%."
+  },
+  {
+    "id": "sch-ca-laurentian-university-international-academic-excellence-scholarships",
+    "name": "International Academic Excellence Scholarships",
+    "provider": "university",
+    "university_id": "ca-laurentian-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 10,000 or CAD 15,000 in year one, up to CAD 60,000 in total",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://laurentian.ca/academics/fees-financing/scholarships-bursaries/international",
+    "checked": "2026-12-17",
+    "notes": "Renewable for up to three additional years, subject to academic standing and disbursement rules."
+  },
+  {
+    "id": "sch-ca-nipissing-university-aamil-mohammed-ferhath-award",
+    "name": "Aamil Mohammed Ferhath Award",
+    "provider": "university",
+    "university_id": "ca-nipissing-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 500",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": "November 1 at 4 pm",
+    "url": "https://www.nipissingu.ca/studentsupports/student-financial-services/student-awards-and-financial-aid/scholarships-bursaries-and-awards-course",
+    "checked": "2026-12-17",
+    "notes": "Upper-year international business students need a 75% average, a Record of Student Development and volunteer and campus involvement."
+  },
+  {
+    "id": "sch-ca-bishops-university-automatic-entrance-scholarships",
+    "name": "Automatic Entrance Scholarships",
+    "provider": "university",
+    "university_id": "ca-bishops-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 1,000 to CAD 4,000 for high school entrants",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.ubishops.ca/admissions/scholarships-awards-bursaries/",
+    "checked": "2026-12-17",
+    "notes": "Admission grades determine the award. Recognized qualifications include IB, French Baccalaureate and A-levels."
+  },
+  {
+    "id": "sch-ca-ecole-de-technologie-superieure-exemptions-from-additional-tuition-fees",
+    "name": "Exemptions from Additional Tuition Fees",
+    "provider": "university",
+    "university_id": "ca-ecole-de-technologie-superieure",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.etsmtl.ca/en/ets/bourses/exemptions-from-additional-tuition-fees",
+    "checked": "2026-12-17",
+    "notes": "Limited number of merit exemptions for students with study permits. Priority goes to thesis programs. Separate agreements cover France and Belgium."
+  },
+  {
+    "id": "sch-ca-ecole-nationale-dadministration-publique-international-student-scholarship",
+    "name": "International Student Scholarship",
+    "provider": "university",
+    "university_id": "ca-ecole-nationale-dadministration-publique",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Up to CAD 4,500",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://enap.ca/formation/programmes-etudes/bourses-aide-financiere/bourses-enap/bourses-etudiantes-etudiants-internationaux",
+    "checked": "2026-12-17",
+    "notes": "For eligible professional or managerial public administration master’s students."
+  },
+  {
+    "id": "sch-ca-institut-national-de-la-recherche-scientifique-supplementary-tuition-fee-exemption",
+    "name": "Supplementary Tuition Fee Exemption",
+    "provider": "university",
+    "university_id": "ca-institut-national-de-la-recherche-scientifique",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "master",
+      "phd"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://inrs.ca/les-etudes/bourses-d-etudes/",
+    "checked": "2026-12-17",
+    "notes": "Supports students from outside Quebec. Students from France and French-speaking Belgium are already exempt from these additional fees."
+  },
+  {
+    "id": "sch-ca-universite-de-montreal-udem-exemption-scholarship-bachelors",
+    "name": "UdeM Exemption Scholarship – Bachelor’s",
+    "provider": "university",
+    "university_id": "ca-universite-de-montreal",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "CAD 6,879.60 or CAD 14,436 per 30 credits in 2026–27",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://admission.umontreal.ca/en/scholarship-for-international-students/",
+    "checked": "2026-12-17",
+    "notes": "Admission transcripts determine the award level. Continuous full-time enrolment is normally required."
+  },
+  {
+    "id": "sch-ca-universite-de-montreal-udem-exemption-scholarship-masters",
+    "name": "UdeM Exemption Scholarship – Master’s",
+    "provider": "university",
+    "university_id": "ca-universite-de-montreal",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "CAD 15,916.05 for research or CAD 11,334.60 for non-research per 45 credits in 2026–27",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://admission.umontreal.ca/en/scholarship-for-international-students/",
+    "checked": "2026-12-17",
+    "notes": "Partial exemption from supplementary tuition. Quebec tuition rates apply during writing and correction sessions."
+  },
+  {
+    "id": "sch-ca-universite-de-montreal-udem-exemption-scholarship-doctorate",
+    "name": "UdeM Exemption Scholarship – Doctorate",
+    "provider": "university",
+    "university_id": "ca-universite-de-montreal",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "phd"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "CAD 24,067.80 per 45 credits in 2026–27",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://admission.umontreal.ca/en/scholarship-for-international-students/",
+    "checked": "2026-12-17",
+    "notes": "Waives the additional international tuition fees so the Quebec graduate tuition rate applies."
+  },
+  {
+    "id": "sch-ca-universite-du-quebec-a-montreal-international-graduate-tuition-scholarship",
+    "name": "International Graduate Tuition Scholarship",
+    "provider": "university",
+    "university_id": "ca-universite-du-quebec-a-montreal",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 100 per billed credit up to 29 accumulated credits, then CAD 150 per billed credit",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://bourses.uqam.ca/bourses-dexoneration-des-droits-majores-pour-les-etudiants-internationaux-aux-cycles-superieurs/",
+    "checked": "2026-12-17",
+    "notes": "For eligible full-time and part-time students without other coverage for supplementary tuition. No application is required. The university contacts recipients after the term starts."
+  },
+  {
+    "id": "sch-ca-kwantlen-polytechnic-university-regional-entrance-scholarship",
+    "name": "Regional Entrance Scholarship",
+    "provider": "university",
+    "university_id": "ca-kwantlen-polytechnic-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Up to CAD 5,000",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.kpu.ca/international/admissions/intlscholarshipstudents",
+    "checked": "2026-12-17",
+    "notes": "KPU lists 2026 awards for students from selected emerging markets with exceptional academic achievement. Confirm availability for later intakes."
+  },
+  {
+    "id": "sch-ca-kwantlen-polytechnic-university-kpu-international-merit-scholarship",
+    "name": "KPU International Merit Scholarship",
+    "provider": "university",
+    "university_id": "ca-kwantlen-polytechnic-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 5,000 once",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.kpu.ca/international/admissions/intlscholarshipstudents",
+    "checked": "2026-12-17",
+    "notes": "KPU lists 2026 recipients of this award for academic achievement. Confirm availability for later intakes."
+  },
+  {
+    "id": "sch-ca-university-of-northern-british-columbia-early-entrance-scholarships",
+    "name": "Early Entrance Scholarships",
+    "provider": "university",
+    "university_id": "ca-university-of-northern-british-columbia",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 2,500 or CAD 5,500",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": "January 15",
+    "url": "https://www.unbc.ca/admissions/undergraduate/scholarships-bursaries-and-awards",
+    "checked": "2026-12-17",
+    "notes": "First-year applicants must self-declare grades. International student guidance at https://www.unbc.ca/international/awards-and-scholarships"
+  },
+  {
+    "id": "sch-ca-st-francis-xavier-university-international-student-ambassador-scholarships",
+    "name": "International Student Ambassador Scholarships",
+    "provider": "university",
+    "university_id": "ca-st-francis-xavier-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 10,000 once",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.stfx.ca/applications-admissions/admissions-information/after-you-apply/scholarships",
+    "checked": "2026-12-17",
+    "notes": "Full-time study permit holders, including course-based master’s students, need at least 85% and a record of excellence, leadership and service."
+  },
+  {
+    "id": "sch-ca-st-francis-xavier-university-international-undergraduate-student-entrance-scholarships",
+    "name": "International Undergraduate Student Entrance Scholarships",
+    "provider": "university",
+    "university_id": "ca-st-francis-xavier-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 1,000 to CAD 5,000 once",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.stfx.ca/applications-admissions/admissions-information/after-you-apply/scholarships",
+    "checked": "2026-12-17",
+    "notes": "First-year full-time students need an average of at least 85%, leadership and community service."
+  },
+  {
+    "id": "sch-ca-st-francis-xavier-university-stfx-international-scholarships",
+    "name": "StFX International Scholarships",
+    "provider": "university",
+    "university_id": "ca-st-francis-xavier-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 6,000 per year for four years",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.stfx.ca/applications-admissions/admissions-information/after-you-apply/scholarships",
+    "checked": "2026-12-17",
+    "notes": "First-year full-time international students need an average of at least 96%, leadership and community service."
+  },
+  {
+    "id": "sch-ca-st-francis-xavier-university-stfx-residence-scholarship",
+    "name": "StFX Residence Scholarship",
+    "provider": "university",
+    "university_id": "ca-st-francis-xavier-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 6,500 for one year",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.stfx.ca/applications-admissions/admissions-information/after-you-apply/scholarships",
+    "checked": "2026-12-17",
+    "notes": "For international students living on campus with an average of at least 80%."
+  },
+  {
+    "id": "sch-ca-st-francis-xavier-university-international-baccalaureate-scholarships",
+    "name": "International Baccalaureate Scholarships",
+    "provider": "university",
+    "university_id": "ca-st-francis-xavier-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 7,000 per year for four years",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.stfx.ca/applications-admissions/admissions-information/after-you-apply/scholarships",
+    "checked": "2026-12-17",
+    "notes": "First-year full-time IB students of all nationalities need an average of at least 91%, leadership and service."
+  },
+  {
+    "id": "sch-ca-st-francis-xavier-university-joan-douglas-macmaster-university-award",
+    "name": "Joan & Douglas MacMaster University Award",
+    "provider": "university",
+    "university_id": "ca-st-francis-xavier-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": false,
+    "coverage": "partial",
+    "amount_text": "CAD 10,000 per year for four years",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.stfx.ca/applications-admissions/admissions-information/after-you-apply/scholarships",
+    "checked": "2026-12-17",
+    "notes": "For US citizens entering full-time undergraduate study from the US with at least 70%, leadership and service."
+  },
+  {
+    "id": "sch-ca-hec-montreal-differential-tuition-fee-exemption-msc",
+    "name": "Differential Tuition Fee Exemption – MSc",
+    "provider": "university",
+    "university_id": "ca-hec-montreal",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "Reduction to the Quebec tuition rate",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.hec.ca/en/students/funding-my-studies/scholarships/differential-tuition-fee-exemptions/index.html",
+    "checked": "2026-12-17",
+    "notes": "For international MSc in Management students in the thesis stream who do not already receive an exemption."
+  },
+  {
+    "id": "sch-ca-hec-montreal-phd-funding-program-tuition-waiver",
+    "name": "PhD Funding Program Tuition Waiver",
+    "provider": "university",
+    "university_id": "ca-hec-montreal",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "phd"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "Reduction to the Quebec tuition rate",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.hec.ca/en/students/funding-my-studies/scholarships/differential-tuition-fee-exemptions/index.html",
+    "checked": "2026-12-17",
+    "notes": "For international doctoral students without another differential fee exemption."
+  },
+  {
+    "id": "sch-ca-universite-de-sherbrooke-international-admission-scholarships",
+    "name": "International Admission Scholarships",
+    "provider": "university",
+    "university_id": "ca-universite-de-sherbrooke",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 2,000 for the first term",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.usherbrooke.ca/international/fr/etudiants-internationaux/bourses-admission-bourses-excellence",
+    "checked": "2026-12-17",
+    "notes": "For full-time bachelor’s and coursework master’s students paying international rates. Excludes French and French-speaking Belgian students, fee exemption recipients and preparatory study."
+  },
+  {
+    "id": "sch-ca-universite-de-sherbrooke-undergraduate-excellence-and-student-success-scholarships",
+    "name": "Undergraduate Excellence and Student Success Scholarships",
+    "provider": "university",
+    "university_id": "ca-universite-de-sherbrooke",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 5,000 to CAD 7,500",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.usherbrooke.ca/international/fr/etudiants-internationaux/bourses-admission-bourses-excellence",
+    "checked": "2026-12-17",
+    "notes": "Participating faculties select students by academic record. Excludes French and French-speaking Belgian students and preparatory study."
+  },
+  {
+    "id": "sch-ca-universite-de-sherbrooke-coursework-masters-excellence-scholarships",
+    "name": "Coursework Master’s Excellence Scholarships",
+    "provider": "university",
+    "university_id": "ca-universite-de-sherbrooke",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 5,000 to CAD 12,500",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.usherbrooke.ca/international/fr/etudiants-internationaux/bourses-admission-bourses-excellence",
+    "checked": "2026-12-17",
+    "notes": "Selection and availability vary by faculty. Excludes French and French-speaking Belgian students, tuition exemption recipients and preparatory study."
+  },
+  {
+    "id": "sch-ca-universite-de-sherbrooke-research-masters-tuition-exemption",
+    "name": "Research Master’s Tuition Exemption",
+    "provider": "university",
+    "university_id": "ca-universite-de-sherbrooke",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "Reduction to the Quebec tuition rate",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": "September 15 for fall, January 15 for winter and May 15 for summer",
+    "url": "https://www.usherbrooke.ca/international/fr/etudiants-internationaux/bourses-admission-bourses-excellence",
+    "checked": "2026-12-17",
+    "notes": "Limited to selected research programs. Availability and timing vary by faculty."
+  },
+  {
+    "id": "sch-ca-universite-de-sherbrooke-research-doctorate-tuition-exemption",
+    "name": "Research Doctorate Tuition Exemption",
+    "provider": "university",
+    "university_id": "ca-universite-de-sherbrooke",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "phd"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "Reduction to the Quebec tuition rate",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": "September 15 for fall, January 15 for winter and May 15 for summer",
+    "url": "https://www.usherbrooke.ca/international/fr/etudiants-internationaux/bourses-admission-bourses-excellence",
+    "checked": "2026-12-17",
+    "notes": "For regular full-time research doctoral study. Students from countries with a Quebec agreement must first apply through their country of citizenship. See https://www.usherbrooke.ca/international/fr/etudiants-internationaux/exemption-droits-scolarite-majores"
+  },
+  {
+    "id": "sch-ca-universite-de-sherbrooke-research-excellence-scholarship-masters",
+    "name": "Research Excellence Scholarship – Master’s",
+    "provider": "university",
+    "university_id": "ca-universite-de-sherbrooke",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Up to CAD 25,000 per year for two years",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": "March 1 and September 1",
+    "url": "https://www.usherbrooke.ca/international/fr/etudiants-internationaux/bourses-admission-bourses-excellence",
+    "checked": "2026-12-17",
+    "notes": "Requires Quebec residence and full-time research enrolment. Restrictions apply to external funding."
+  },
+  {
+    "id": "sch-ca-universite-de-sherbrooke-research-excellence-scholarship-doctorate",
+    "name": "Research Excellence Scholarship – Doctorate",
+    "provider": "university",
+    "university_id": "ca-universite-de-sherbrooke",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "phd"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Up to CAD 35,000 per year for three years",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": "March 1 and September 1",
+    "url": "https://www.usherbrooke.ca/international/fr/etudiants-internationaux/bourses-admission-bourses-excellence",
+    "checked": "2026-12-17",
+    "notes": "Requires Quebec residence and full-time research enrolment. Restrictions apply to external funding."
+  },
+  {
+    "id": "sch-ca-universite-laval-citizens-of-the-world-scholarships-excellence",
+    "name": "Citizens of the World Scholarships – Excellence",
+    "provider": "university",
+    "university_id": "ca-universite-laval",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "master",
+      "phd"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 20,000",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.ulaval.ca/espace-etudiant/bourses-et-aide-financiere/bourses-detudes/bourses-citoyennes-et-citoyens-du-monde-volets-excellence-et-engagement",
+    "checked": "2026-12-17",
+    "notes": "For new international research master’s and doctoral applicants for summer or fall 2027. Faculties assess admission files."
+  },
+  {
+    "id": "sch-ca-universite-laval-citizens-of-the-world-scholarships-engagement",
+    "name": "Citizens of the World Scholarships – Engagement",
+    "provider": "university",
+    "university_id": "ca-universite-laval",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "master",
+      "phd"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 5,000 per term up to CAD 20,000 for a master’s or CAD 30,000 for a doctorate",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": "January 15, 2027",
+    "url": "https://www.ulaval.ca/espace-etudiant/bourses-et-aide-financiere/bourses-detudes/bourses-citoyennes-et-citoyens-du-monde-volets-excellence-et-engagement",
+    "checked": "2026-12-17",
+    "notes": "For new international applicants to research degrees in 2027 with exceptional community engagement. Submit the admission application before the award form."
+  },
+  {
+    "id": "sch-ca-universite-laval-graduate-studies-and-postdoctoral-affairs-success-scholarships",
+    "name": "Graduate Studies and Postdoctoral Affairs Success Scholarships",
+    "provider": "university",
+    "university_id": "ca-universite-laval",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "master",
+      "phd"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.bbaf.ulaval.ca/en/scholarships-bursaries/international-students/",
+    "checked": "2026-12-17",
+    "notes": "The faculty supports students at different stages of graduate study. Consult the faculty’s linked rules for eligibility."
+  },
+  {
+    "id": "sch-ca-university-of-waterloo-faculty-of-mathematics-global-scholarships",
+    "name": "Faculty of Mathematics Global Scholarships",
+    "provider": "university",
+    "university_id": "ca-university-of-waterloo",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 12,000 to CAD 40,000",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://uwaterloo.ca/future-students/financing/international-scholarships",
+    "checked": "2026-12-17",
+    "notes": "Up to ten awards for most programs in the Faculty of Mathematics."
+  },
+  {
+    "id": "sch-ca-university-of-waterloo-faculty-of-mathematics-international-awards-india",
+    "name": "Faculty of Mathematics International Awards – India",
+    "provider": "university",
+    "university_id": "ca-university-of-waterloo",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 20,000 to CAD 40,000",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://uwaterloo.ca/future-students/financing/international-scholarships",
+    "checked": "2026-12-17",
+    "notes": "Up to fifteen awards for students from India applying to selected mathematics programs."
+  },
+  {
+    "id": "sch-ca-university-of-waterloo-faculty-of-science-international-student-scholarships",
+    "name": "Faculty of Science International Student Scholarships",
+    "provider": "university",
+    "university_id": "ca-university-of-waterloo",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 25,000 to CAD 80,000",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://uwaterloo.ca/future-students/financing/international-scholarships",
+    "checked": "2026-12-17",
+    "notes": "Up to fifteen scholarships for most programs in the Faculty of Science."
+  },
+  {
+    "id": "sch-ca-university-of-waterloo-entrepreneurial-entrance-award",
+    "name": "Entrepreneurial Entrance Award",
+    "provider": "university",
+    "university_id": "ca-university-of-waterloo",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 10,000",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://uwaterloo.ca/future-students/financing/international-scholarships",
+    "checked": "2026-12-17",
+    "notes": "Listed among additional entrance awards for international students."
+  },
+  {
+    "id": "sch-ca-university-of-waterloo-international-student-bursaries",
+    "name": "International Student Bursaries",
+    "provider": "university",
+    "university_id": "ca-university-of-waterloo",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Up to CAD 2,000",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://uwaterloo.ca/future-students/financing/international-scholarships",
+    "checked": "2026-12-17",
+    "notes": "Need-based support for full-time international students after first year."
+  },
+  {
+    "id": "sch-ca-university-of-manitoba-international-undergraduate-student-entrance-scholarship",
+    "name": "International Undergraduate Student Entrance Scholarship",
+    "provider": "university",
+    "university_id": "ca-university-of-manitoba",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": "Apply for admission by March 1",
+    "url": "https://umanitoba.ca/financial-aid-and-awards/international",
+    "checked": "2026-12-17",
+    "notes": "At least 85% across five approved senior courses and enrolment in at least 24 credits across fall and winter. Award values are set annually."
+  },
+  {
+    "id": "sch-ca-university-of-manitoba-international-undergraduate-student-scholarship",
+    "name": "International Undergraduate Student Scholarship",
+    "provider": "university",
+    "university_id": "ca-university-of-manitoba",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://umanitoba.ca/financial-aid-and-awards/international",
+    "checked": "2026-12-17",
+    "notes": "Requires at least 24 completed credits, a sessional GPA of at least 3.5 and continued full-time study. Students are ranked by sessional GPA."
+  },
+  {
+    "id": "sch-ca-university-of-manitoba-international-student-bursaries",
+    "name": "International Student Bursaries",
+    "provider": "university",
+    "university_id": "ca-university-of-manitoba",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": "October 1",
+    "url": "https://umanitoba.ca/financial-aid-and-awards/international",
+    "checked": "2026-12-17",
+    "notes": "Apply through the general bursary program. International students in their first year of post-secondary study in Canada are ineligible."
+  },
+  {
+    "id": "sch-ca-queens-university-principals-global-scholars-undergraduate-award",
+    "name": "Principal’s Global Scholars Undergraduate Award",
+    "provider": "university",
+    "university_id": "ca-queens-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.queensu.ca/registrar/financial-aid/specific-students/international",
+    "checked": "2026-12-17",
+    "notes": "For forcibly displaced students entering through the Global Scholars pathway. Renewable for up to three additional years with a 2.0 GPA and full-time study."
+  },
+  {
+    "id": "sch-ca-queens-university-principals-scholarship",
+    "name": "Principal’s Scholarship",
+    "provider": "university",
+    "university_id": "ca-queens-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 7,000 for one year",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.queensu.ca/registrar/financial-aid/specific-students/international",
+    "checked": "2026-12-17",
+    "notes": "For students in the top 3% of competitive admission averages for each first-entry degree program."
+  },
+  {
+    "id": "sch-ca-queens-university-mehran-bibi-sheikh-memorial-entrance-scholarship",
+    "name": "Mehran Bibi Sheikh Memorial Entrance Scholarship",
+    "provider": "university",
+    "university_id": "ca-queens-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 1,500 for one year",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.queensu.ca/registrar/financial-aid/specific-students/international",
+    "checked": "2026-12-17",
+    "notes": "Two awards for academic excellence with preference for international students holding Pakistani citizenship."
+  },
+  {
+    "id": "sch-ca-queens-university-killam-american-scholarship",
+    "name": "Killam American Scholarship",
+    "provider": "university",
+    "university_id": "ca-queens-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 9,000 for one year",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.queensu.ca/registrar/financial-aid/specific-students/international",
+    "checked": "2026-12-17",
+    "notes": "One first-entry award for a US citizen or permanent resident with academic excellence."
+  },
+  {
+    "id": "sch-ca-memorial-university-of-newfoundland-fortis-inc-h-stanley-marshall-scholarship",
+    "name": "Fortis Inc. – H. Stanley Marshall Scholarship",
+    "provider": "university",
+    "university_id": "ca-memorial-university-of-newfoundland",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.mun.ca/scholarships/entrance-scholarships/international-students/",
+    "checked": "2026-12-17",
+    "notes": "Non-renewable international entrance scholarship, subject to funding and eligibility."
+  },
+  {
+    "id": "sch-ca-memorial-university-of-newfoundland-killam-american-undergraduate-scholarship",
+    "name": "Killam American Undergraduate Scholarship",
+    "provider": "university",
+    "university_id": "ca-memorial-university-of-newfoundland",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.mun.ca/scholarships/entrance-scholarships/international-students/",
+    "checked": "2026-12-17",
+    "notes": "Non-renewable international entrance scholarship, subject to funding and eligibility."
+  },
+  {
+    "id": "sch-ca-memorial-university-of-newfoundland-don-and-mona-dooley-olof-thailand-scholarship",
+    "name": "Don and Mona Dooley (OLOF) Thailand Scholarship",
+    "provider": "university",
+    "university_id": "ca-memorial-university-of-newfoundland",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.mun.ca/scholarships/entrance-scholarships/international-students/",
+    "checked": "2026-12-17",
+    "notes": "Non-renewable international entrance scholarship, subject to funding and eligibility."
+  },
+  {
+    "id": "sch-ca-memorial-university-of-newfoundland-shona-perry-maidment-entrance-award",
+    "name": "Shona Perry-Maidment Entrance Award",
+    "provider": "university",
+    "university_id": "ca-memorial-university-of-newfoundland",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.mun.ca/scholarships/entrance-scholarships/international-students/",
+    "checked": "2026-12-17",
+    "notes": "Non-renewable international entrance award, subject to funding and eligibility."
+  },
+  {
+    "id": "sch-ca-memorial-university-of-newfoundland-convera-scholarship",
+    "name": "Convera Scholarship",
+    "provider": "university",
+    "university_id": "ca-memorial-university-of-newfoundland",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.mun.ca/scholarships/entrance-scholarships/international-students/",
+    "checked": "2026-12-17",
+    "notes": "Non-renewable international entrance scholarship, subject to funding and eligibility."
+  },
+  {
+    "id": "sch-ca-carleton-university-law-scholarship-in-architectural-studies",
+    "name": "Law Scholarship in Architectural Studies",
+    "provider": "university",
+    "university_id": "ca-carleton-university",
+    "countries": [
+      "ca"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "CAD 10,000",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://admissions.carleton.ca/scholarships/",
+    "checked": "2026-12-17",
+    "notes": "For an outstanding full-time international Bachelor of Architectural Studies entrant from a high school in China or Hong Kong."
+  }
+]

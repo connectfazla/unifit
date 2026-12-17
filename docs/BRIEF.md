@@ -97,6 +97,30 @@ international students, each row read from the official university site.
 ```
 One record per (id, level). Skip a level the official page does not state.
 
+### data/scholarships/<file>.json — scholarships for international students
+```ts
+{
+  id: string;                 // "sch-<cc>-<kebab-name>", unique across all files
+  name: string;
+  provider: "government" | "university" | "other";
+  university_id: string | null;           // joins data/universities id when provider = university
+  countries: string[];                    // destination cc codes it applies to
+  levels: ("bachelor" | "master" | "phd")[];
+  eligible_bangladesh: boolean | null;    // true only if the source says Bangladeshi citizens can apply
+  coverage: "full" | "partial" | "tuition_waiver" | "stipend" | "fee_waiver";
+  amount_text: string | null;             // as the source states it, e.g. "Up to USD 10,000 per year"
+  amount_usd_max: number | null;          // per year, only when the source gives a number
+  automatic: boolean | null;              // considered automatically with the admission application
+  deadline_text: string | null;
+  url: string;                            // official page
+  checked: string;
+  notes: string | null;
+}
+```
+Files: `national.json` (government and major external schemes), and per-batch files named by the
+agent that owns them (e.g. `us-201-400.json`, `gb.json`). Only scholarships international students can
+receive. No aggregator sites as sources.
+
 ### Merge
 The build reads `data/destinations.json`, `data/universities/*.json`, `data/requirements/*.json`,
 joins on `id`, converts money to USD with `usd_rate` for filtering, and always shows the local amount

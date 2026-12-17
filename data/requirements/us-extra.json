@@ -4802,5 +4802,27 @@
     "source_url": "https://campus.snhu.edu/student-life/international/admission",
     "checked": "2026-12-17",
     "notes": "The new TOEFL minimum is 4.5. These requirements cover on-campus international applications."
+  },
+  {
+    "id": "us-113333",
+    "name": "De Anza College",
+    "level": "bachelor",
+    "ielts": 5.5,
+    "toefl_ibt": 56,
+    "duolingo": 85,
+    "pte": 45,
+    "moi_accepted": null,
+    "conditional_admission": true,
+    "app_fee_intl": 75,
+    "app_fee_waiver_note": null,
+    "intakes": [
+      "Fall",
+      "Winter",
+      "Spring",
+      "Summer"
+    ],
+    "source_url": "https://www.deanza.edu/international/future-students/index.html",
+    "checked": "2026-12-17",
+    "notes": "General international admission for F-1 students or online study from abroad. Separate upper-division bachelor’s prerequisites may apply. TOEFL iBT is 3.5 from January 21, 2026. Scores must be from the past two years."
   }
 ]

@@ -1,4 +1,5 @@
 ---
+import Member from './Member.astro';
 import Icon from './Icon.astro';
 import '../styles/site.css';
 import sans from '@fontsource-variable/dm-sans/files/dm-sans-latin-wght-normal.woff2?url';
@@ -17,6 +18,7 @@ const {
 } = Astro.props;
 const links = [
   ['/search/', 'Find universities'],
+  ['/scholarships/', 'Scholarships'],
   ['/#countries', 'Country guides'],
   ['/no-application-fee/', 'No application fee'],
   ['/about/', 'About'],
@@ -32,8 +34,9 @@ const demo =
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title} | Unifit</title>
+    {path.startsWith('/reset-password') && <meta name="referrer" content="no-referrer" />}
     <meta name="description" content={description} />
-    {demo && <meta name="robots" content="noindex" />}
+    {(demo || /^\/(account|admin|signup|login|forgot-password|reset-password)\//.test(path)) && <meta name="robots" content="noindex" />}
     <link rel="icon" href="/mark.svg" type="image/svg+xml" />
     <link rel="preload" as="font" type="font/woff2" href={sans} crossorigin="anonymous" />
     <link rel="preload" as="font" type="font/woff2" href={serif} crossorigin="anonymous" />
@@ -58,6 +61,7 @@ const demo =
             </a>
           ))}
         </nav>
+        <Member />
         <details class="mobile-nav">
           <summary>
             Menu <Icon name="menu" />

@@ -4,21 +4,47 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "db:test": "node --test tests/db/*.test.mjs",
+    "db:migrate": "node --env-file-if-exists=.env.local scripts/db/migrate.mjs",
+    "db:make-admin": "node --env-file-if-exists=.env.local scripts/db/make-admin.mjs",
+    "db:import": "node --env-file-if-exists=.env.local scripts/db/import.mjs",
+    "db:export": "node --env-file-if-exists=.env.local scripts/db/export.mjs",
     "validate": "node scripts/validate-data.mjs",
     "dev": "astro dev",
     "build": "astro build",
-    "preview": "astro preview",
-    "check": "astro check"
+    "preview": "vite preview --port 4321",
+    "check": "astro check",
+    "test:auth": "node tests/auth.mjs && node --test tests/catalog.mjs tests/auth-api.mjs"
   },
   "dependencies": {
+    "@astrojs/vercel": "12.0.2",
     "@fontsource-variable/dm-sans": "5.3.1",
     "@fontsource/instrument-serif": "5.3.1",
-    "astro": "6.4.8",
-    "flag-icons": "7.9.0"
+    "astro": "7.5.2",
+    "flag-icons": "7.9.0",
+    "pg": "8.23.1"
   },
   "devDependencies": {
     "@astrojs/check": "0.9.12",
+    "@electric-sql/pglite": "0.6.3",
     "@types/node": "^24.0.0",
-    "typescript": "5.9.3"
+    "@types/pg": "^8.15.0",
+    "playwright": "^1.66.0",
+    "typescript": "5.9.3",
+    "vite": "8.4.4"
+  },
+  "overrides": {
+    "@vercel/routing-utils": {
+      "path-to-regexp": "6.3.0"
+    },
+    "@mapbox/node-pre-gyp": {
+      "tar": "8.1.9"
+    },
+    "svgo": {
+      "css-what": "8.1.0"
+    },
+    "css-select": {
+      "css-what": "8.1.0"
+    }
   }
 }

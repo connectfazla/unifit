@@ -1,0 +1,1660 @@
+[
+  {
+    "id": "sch-au-monash-university-international-study-grant",
+    "name": "International Study Grant",
+    "provider": "university",
+    "university_id": "au-monash-university",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "AUD 5,000, 10,000 or 15,000",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.monash.edu/study/fees-scholarships/international-study-grants",
+    "checked": "2026-12-17",
+    "notes": "2027 grant for applicants from Bangladesh, India, Nepal, Sri Lanka or Vietnam with a full Monash Australia offer. The minimum study load is 18 credit points per semester."
+  },
+  {
+    "id": "sch-au-university-of-sydney-sydney-international-undergraduate-academic-excellence-scholarship",
+    "name": "Sydney International Undergraduate Academic Excellence Scholarship",
+    "provider": "university",
+    "university_id": "au-university-of-sydney",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "100% of tuition and the Student Services and Amenities Fee",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.sydney.edu.au/scholarships/e/sydney-international-undergraduate-academic-excellence-scholarship.html",
+    "checked": "2026-12-17",
+    "notes": "Covers the published full-time duration of the eligible undergraduate degree."
+  },
+  {
+    "id": "sch-au-university-of-new-south-wales-international-student-award",
+    "name": "International Student Award",
+    "provider": "university",
+    "university_id": "au-university-of-new-south-wales",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": true,
+    "coverage": "tuition_waiver",
+    "amount_text": "20% of tuition fees each term",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://www.scholarships.unsw.edu.au/international-student-award",
+    "checked": "2026-12-17",
+    "notes": "For full-time study in eligible programs. A personal statement of up to 500 words is required. Eligible citizenships are listed at https://www.scholarships.unsw.edu.au/sites/default/files/images/International%20Student%20Award_List%20of%20Eligible%20Countries.pdf"
+  },
+  {
+    "id": "sch-au-university-of-new-south-wales-international-scientia-coursework-scholarship",
+    "name": "International Scientia Coursework Scholarship",
+    "provider": "university",
+    "university_id": "au-university-of-new-south-wales",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "Full tuition or an AUD 20,000 annual contribution toward tuition",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.unsw.edu.au/study/how-to-apply/scholarships",
+    "checked": "2026-12-17",
+    "notes": "Recognizes academic achievement, leadership and extracurricular engagement."
+  },
+  {
+    "id": "sch-au-rmit-university-future-leaders-scholarship",
+    "name": "Future Leaders Scholarship",
+    "provider": "university",
+    "university_id": "au-rmit-university",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "20% tuition reduction",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.rmit.edu.au/scholarships/international-scholarships",
+    "checked": "2026-12-17",
+    "notes": "For eligible bachelor’s and master’s offers from 2026 for applicants from India and the subcontinent. Check the country list."
+  },
+  {
+    "id": "sch-au-university-of-melbourne-melbourne-international-undergraduate-scholarship",
+    "name": "Melbourne International Undergraduate Scholarship",
+    "provider": "university",
+    "university_id": "au-university-of-melbourne",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "20% fee remission for the course duration from 2027",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://scholarships.unimelb.edu.au/awards/melbourne-international-undergraduate-scholarship",
+    "checked": "2026-12-17",
+    "notes": "Citizenship restrictions apply. Check the university’s eligible country list."
+  },
+  {
+    "id": "sch-au-university-of-queensland-uq-international-excellence-scholarship",
+    "name": "UQ International Excellence Scholarship",
+    "provider": "university",
+    "university_id": "au-university-of-queensland",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "25% tuition reduction per semester",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://scholarships.uq.edu.au/scholarship/uq-international-excellence-scholarship",
+    "checked": "2026-12-17",
+    "notes": "For eligible full-time programs starting in 2027. Applicants must satisfy all offer conditions."
+  },
+  {
+    "id": "sch-au-curtin-university-john-curtin-global-excellence-scholarship",
+    "name": "John Curtin Global Excellence Scholarship",
+    "provider": "university",
+    "university_id": "au-curtin-university",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "40% off tuition fees",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://scholarships.curtin.edu.au/Scholarship/?id=7985",
+    "checked": "2026-12-17",
+    "notes": "For eligible international fee-paying students without sponsorship. A course-weighted average of 95% or equivalent is required."
+  },
+  {
+    "id": "sch-au-curtin-university-curtin-global-merit-scholarship",
+    "name": "Curtin Global Merit Scholarship",
+    "provider": "university",
+    "university_id": "au-curtin-university",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "20% off tuition fees",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://scholarships.curtin.edu.au/Scholarship/?id=7986",
+    "checked": "2026-12-17",
+    "notes": "For eligible international fee-paying students without sponsorship. Applies to undergraduate and postgraduate coursework."
+  },
+  {
+    "id": "sch-au-victoria-university-vu-block-model-international-scholarship",
+    "name": "VU Block Model International Scholarship",
+    "provider": "university",
+    "university_id": "au-victoria-university",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "Up to 30% off tuition fees",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.vu.edu.au/apply-to-study/scholarships/international-scholarships",
+    "checked": "2026-12-17",
+    "notes": "For new international students starting eligible courses at VU Melbourne."
+  },
+  {
+    "id": "sch-au-victoria-university-stem-accommodation-scholarship",
+    "name": "STEM Accommodation Scholarship",
+    "provider": "university",
+    "university_id": "au-victoria-university",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "Up to 52 weeks of accommodation",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.vu.edu.au/apply-to-study/scholarships/international-scholarships",
+    "checked": "2026-12-17",
+    "notes": "Successful undergraduate applicants receive 52 weeks and postgraduates receive 26 weeks at UniLodge VU."
+  },
+  {
+    "id": "sch-au-university-of-wollongong-university-excellence-scholarship",
+    "name": "University Excellence Scholarship",
+    "provider": "university",
+    "university_id": "au-university-of-wollongong",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.uow.edu.au/study/scholarships/international/",
+    "checked": "2026-12-17",
+    "notes": "For eligible undergraduate degrees at Australian campuses. Course exclusions apply."
+  },
+  {
+    "id": "sch-au-university-of-wollongong-uow-postgraduate-academic-excellence-scholarship",
+    "name": "UOW Postgraduate Academic Excellence Scholarship",
+    "provider": "university",
+    "university_id": "au-university-of-wollongong",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.uow.edu.au/study/scholarships/international/",
+    "checked": "2026-12-17",
+    "notes": "For eligible postgraduate coursework degrees at Australian campuses."
+  },
+  {
+    "id": "sch-au-university-of-wollongong-uow-alumni-postgraduate-scholarship",
+    "name": "UOW Alumni Postgraduate Scholarship",
+    "provider": "university",
+    "university_id": "au-university-of-wollongong",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.uow.edu.au/study/scholarships/international/",
+    "checked": "2026-12-17",
+    "notes": "For eligible alumni entering full-fee postgraduate study."
+  },
+  {
+    "id": "sch-au-deakin-university-deakin-vice-chancellors-international-scholarship",
+    "name": "Deakin Vice-Chancellor’s International Scholarship",
+    "provider": "university",
+    "university_id": "au-deakin-university",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "50% or 100% tuition reduction for the degree duration",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://www.deakin.edu.au/study/fees-and-scholarships/scholarships/find-a-scholarship/deakin-international-scholarship",
+    "checked": "2026-12-17",
+    "notes": "A separate scholarship application is required."
+  },
+  {
+    "id": "sch-au-deakin-university-deakin-international-scholarship-for-excellence",
+    "name": "Deakin International Scholarship for Excellence",
+    "provider": "university",
+    "university_id": "au-deakin-university",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "25% tuition reduction for the degree duration",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.deakin.edu.au/study/fees-and-scholarships/scholarships/find-a-scholarship/deakin-international-scholarship",
+    "checked": "2026-12-17",
+    "notes": "For high-achieving international students."
+  },
+  {
+    "id": "sch-au-deakin-university-deakin-international-20-merit-scholarship",
+    "name": "Deakin International 20% Merit Scholarship",
+    "provider": "university",
+    "university_id": "au-deakin-university",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "20% tuition reduction for the degree duration",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.deakin.edu.au/study/fees-and-scholarships/scholarships/find-a-scholarship/deakin-international-scholarship",
+    "checked": "2026-12-17",
+    "notes": "Available for eligible undergraduate and postgraduate degrees."
+  },
+  {
+    "id": "sch-au-swinburne-university-of-technology-swinburne-international-scholarship",
+    "name": "Swinburne International Scholarship",
+    "provider": "university",
+    "university_id": "au-swinburne-university-of-technology",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "20% off tuition for the standard course duration",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.swinburne.edu.au/courses/scholarships/international-scholarships/",
+    "checked": "2026-12-17",
+    "notes": "For eligible students starting at the Hawthorn campus for the first time in 2027."
+  },
+  {
+    "id": "sch-au-swinburne-university-of-technology-george-swinburne-international-excellence-scholarship",
+    "name": "George Swinburne International Excellence Scholarship",
+    "provider": "university",
+    "university_id": "au-swinburne-university-of-technology",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "30% off tuition for the standard course duration",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.swinburne.edu.au/courses/scholarships/international-scholarships/",
+    "checked": "2026-12-17",
+    "notes": "For high-achieving students commencing at Hawthorn in 2027."
+  },
+  {
+    "id": "sch-au-university-of-technology-sydney-uts-academic-excellence-international-scholarship",
+    "name": "UTS Academic Excellence International Scholarship",
+    "provider": "university",
+    "university_id": "au-university-of-technology-sydney",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "30% of tuition for the standard course duration",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.uts.edu.au/for-students/admissions-entry/scholarships/international",
+    "checked": "2026-12-17",
+    "notes": "For eligible undergraduate and postgraduate coursework students."
+  },
+  {
+    "id": "sch-au-university-of-technology-sydney-uts-vice-chancellors-international-undergraduate-scholarship",
+    "name": "UTS Vice-Chancellor’s International Undergraduate Scholarship",
+    "provider": "university",
+    "university_id": "au-university-of-technology-sydney",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "Full tuition for the standard course duration",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.uts.edu.au/for-students/admissions-entry/scholarships/international",
+    "checked": "2026-12-17",
+    "notes": null
+  },
+  {
+    "id": "sch-au-university-of-technology-sydney-uts-vice-chancellors-international-postgraduate-coursework-scholarship",
+    "name": "UTS Vice-Chancellor’s International Postgraduate Coursework Scholarship",
+    "provider": "university",
+    "university_id": "au-university-of-technology-sydney",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "Full tuition for the standard course duration",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.uts.edu.au/for-students/admissions-entry/scholarships/international",
+    "checked": "2026-12-17",
+    "notes": null
+  },
+  {
+    "id": "sch-au-university-of-technology-sydney-gce-a-level-and-international-baccalaureate-scholarship",
+    "name": "GCE A Level and International Baccalaureate Scholarship",
+    "provider": "university",
+    "university_id": "au-university-of-technology-sydney",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "50% of tuition for the standard course duration",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.uts.edu.au/for-students/admissions-entry/scholarships/international",
+    "checked": "2026-12-17",
+    "notes": null
+  },
+  {
+    "id": "sch-au-university-of-western-australia-global-excellence-scholarship",
+    "name": "Global Excellence Scholarship",
+    "provider": "university",
+    "university_id": "au-university-of-western-australia",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "Up to 20% off tuition for the duration of the course",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.uwa.edu.au/study/scholarships-and-fees/scholarships/international-scholarships",
+    "checked": "2026-12-17",
+    "notes": "For high-achieving students starting in 2027."
+  },
+  {
+    "id": "sch-au-adelaide-university-adelaide-academic-excellence-scholarship",
+    "name": "Adelaide Academic Excellence Scholarship",
+    "provider": "university",
+    "university_id": "au-adelaide-university",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "50% tuition reduction",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://adelaide.edu.au/study/scholarships/international-students-scholarships/",
+    "checked": "2026-12-17",
+    "notes": "Limited places for international students commencing coursework degrees with a high distinction average."
+  },
+  {
+    "id": "sch-au-adelaide-university-adelaide-emerging-leaders-award",
+    "name": "Adelaide Emerging Leaders Award",
+    "provider": "university",
+    "university_id": "au-adelaide-university",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "25% tuition reduction",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://adelaide.edu.au/study/scholarships/international-students-scholarships/",
+    "checked": "2026-12-17",
+    "notes": "For commencing coursework students with a distinction average."
+  },
+  {
+    "id": "sch-au-adelaide-university-adelaide-merit-scholarship",
+    "name": "Adelaide Merit Scholarship",
+    "provider": "university",
+    "university_id": "au-adelaide-university",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "15% tuition reduction",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://adelaide.edu.au/study/scholarships/international-students-scholarships/",
+    "checked": "2026-12-17",
+    "notes": "For commencing coursework students with a credit average."
+  },
+  {
+    "id": "sch-au-western-sydney-university-vice-chancellors-academic-excellence-undergraduate-scholarships",
+    "name": "Vice-Chancellor’s Academic Excellence Undergraduate Scholarships",
+    "provider": "university",
+    "university_id": "au-western-sydney-university",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "50% of tuition for three years",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.westernsydney.edu.au/international/home/apply/admissions/scholarships",
+    "checked": "2026-12-17",
+    "notes": "Recognizes outstanding academic achievement."
+  },
+  {
+    "id": "sch-au-western-sydney-university-vice-chancellors-academic-excellence-postgraduate-scholarships",
+    "name": "Vice-Chancellor’s Academic Excellence Postgraduate Scholarships",
+    "provider": "university",
+    "university_id": "au-western-sydney-university",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "50% of tuition",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.westernsydney.edu.au/international/home/apply/admissions/scholarships",
+    "checked": "2026-12-17",
+    "notes": "For international postgraduate applicants with exceptional academic results."
+  },
+  {
+    "id": "sch-au-queensland-university-of-technology-international-merit-scholarship",
+    "name": "International Merit Scholarship",
+    "provider": "university",
+    "university_id": "au-queensland-university-of-technology",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "25% of tuition fees per semester",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.qut.edu.au/study/fees-and-scholarships/scholarships/international-merit-scholarship",
+    "checked": "2026-12-17",
+    "notes": "Continuation depends on meeting the academic requirements of the course."
+  },
+  {
+    "id": "sch-au-torrens-university-australia-motivational-scholarship",
+    "name": "Motivational Scholarship",
+    "provider": "university",
+    "university_id": "au-torrens-university-australia",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "Up to 25% off for the entire course",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": "Rolling per intake",
+    "url": "https://www.torrens.edu.au/how-to-apply/fees-scholarships/scholarships/international-scholarships",
+    "checked": "2026-12-17",
+    "notes": "For new international students. Blue Mountains International Hotel Management School is excluded."
+  },
+  {
+    "id": "sch-au-torrens-university-australia-family-scholarship",
+    "name": "Family Scholarship",
+    "provider": "university",
+    "university_id": "au-torrens-university-australia",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "35% off",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.torrens.edu.au/how-to-apply/fees-scholarships/scholarships/international-scholarships",
+    "checked": "2026-12-17",
+    "notes": "For eligible new international students. Check the Bachelor of Nursing exclusion."
+  },
+  {
+    "id": "sch-au-griffith-university-vice-chancellors-international-scholarship",
+    "name": "Vice Chancellor’s International Scholarship",
+    "provider": "university",
+    "university_id": "au-griffith-university",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "50% of tuition fees",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.griffith.edu.au/international/scholarships-finance",
+    "checked": "2026-12-17",
+    "notes": "For exceptional students applying for undergraduate or postgraduate coursework in 2026 or 2027."
+  },
+  {
+    "id": "sch-au-griffith-university-international-academic-merit-scholarship",
+    "name": "International Academic Merit Scholarship",
+    "provider": "university",
+    "university_id": "au-griffith-university",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "20% of tuition fees",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.griffith.edu.au/international/scholarships-finance",
+    "checked": "2026-12-17",
+    "notes": "For international students with strong academic results in eligible coursework programs."
+  },
+  {
+    "id": "sch-au-university-of-newcastle-international-excellence-scholarship",
+    "name": "International Excellence Scholarship",
+    "provider": "university",
+    "university_id": "au-university-of-newcastle",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "20% of gross annual international tuition fees",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.newcastle.edu.au/scholarships/international-scholarships",
+    "checked": "2026-12-17",
+    "notes": "For new international students entering eligible programs in 2027."
+  },
+  {
+    "id": "sch-au-university-of-newcastle-future-horizons-scholarship",
+    "name": "Future Horizons Scholarship",
+    "provider": "university",
+    "university_id": "au-university-of-newcastle",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "AUD 5,750 tuition waiver",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.newcastle.edu.au/scholarships/international-scholarships",
+    "checked": "2026-12-17",
+    "notes": "For eligible postgraduate programs. Check program length and commencement rules."
+  },
+  {
+    "id": "sch-au-flinders-university-vice-chancellor-excellence-scholarship",
+    "name": "Vice-Chancellor Excellence Scholarship",
+    "provider": "university",
+    "university_id": "au-flinders-university",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "50% tuition reduction for the course duration",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.flinders.edu.au/international/apply/scholarships/academic",
+    "checked": "2026-12-17",
+    "notes": "Minimum equivalent ATAR of 95 for undergraduate applicants or GPA of 6.5 for postgraduate applicants."
+  },
+  {
+    "id": "sch-au-flinders-university-global-scholarship",
+    "name": "Global Scholarship",
+    "provider": "university",
+    "university_id": "au-flinders-university",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "25% or 30% tuition reduction for the course duration",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.flinders.edu.au/international/apply/scholarships/academic",
+    "checked": "2026-12-17",
+    "notes": "Academic thresholds vary by level and award tier."
+  },
+  {
+    "id": "sch-au-flinders-university-kickstart-scholarship",
+    "name": "Kickstart Scholarship",
+    "provider": "university",
+    "university_id": "au-flinders-university",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "20% tuition reduction for the course duration",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.flinders.edu.au/international/apply/scholarships/academic",
+    "checked": "2026-12-17",
+    "notes": "For eligible new full-fee international coursework students."
+  },
+  {
+    "id": "sch-au-australian-catholic-university-acu-executive-deans-international-scholarship",
+    "name": "ACU Executive Dean’s International Scholarship",
+    "provider": "university",
+    "university_id": "au-australian-catholic-university",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "Up to 20% off annual tuition",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.acu.edu.au/study-at-acu/fees-and-scholarships/international-student-scholarships",
+    "checked": "2026-12-17",
+    "notes": "Merit award for academically excellent international students."
+  },
+  {
+    "id": "sch-au-australian-catholic-university-acu-global-horizons-international-scholarship",
+    "name": "ACU Global Horizons International Scholarship",
+    "provider": "university",
+    "university_id": "au-australian-catholic-university",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "Up to 25% tuition reduction",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.acu.edu.au/study-at-acu/fees-and-scholarships/international-student-scholarships",
+    "checked": "2026-12-17",
+    "notes": "Restricted to selected programs."
+  },
+  {
+    "id": "sch-au-university-of-tasmania-tasmanian-international-merit-scholarship",
+    "name": "Tasmanian International Merit Scholarship",
+    "provider": "university",
+    "university_id": "au-university-of-tasmania",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "30% academic merit scholarship",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.utas.edu.au/study/scholarships-fees-and-costs/international-scholarships",
+    "checked": "2026-12-17",
+    "notes": "For eligible commencing international students."
+  },
+  {
+    "id": "sch-au-university-of-tasmania-international-alumni-and-family-scholarship",
+    "name": "International Alumni and Family Scholarship",
+    "provider": "university",
+    "university_id": "au-university-of-tasmania",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "25% reduction in registered tuition fees",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.utas.edu.au/study/scholarships-fees-and-costs/international-scholarships",
+    "checked": "2026-12-17",
+    "notes": "For eligible University of Tasmania alumni and their family members."
+  },
+  {
+    "id": "sch-au-charles-darwin-university-cdu-global-merit-scholarship",
+    "name": "CDU Global Merit Scholarship",
+    "provider": "university",
+    "university_id": "au-charles-darwin-university",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "30% of tuition fees for selected courses",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.cdu.edu.au/international/how-apply/scholarships",
+    "checked": "2026-12-17",
+    "notes": "For new international students who meet academic criteria and commence in 2026 or 2027."
+  },
+  {
+    "id": "sch-au-bond-university-international-undergraduate-excellence-scholarship",
+    "name": "International Undergraduate Excellence Scholarship",
+    "provider": "university",
+    "university_id": "au-bond-university",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "50% tuition remission",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://bond.edu.au/scholarship/international-undergraduate-excellence-scholarship",
+    "checked": "2026-12-17",
+    "notes": "Single or approved combined degrees, excluding the Bond Medical Program."
+  },
+  {
+    "id": "sch-au-southern-cross-university-nathan-asher-student-experience-scholarship",
+    "name": "Nathan Asher Student Experience Scholarship",
+    "provider": "university",
+    "university_id": "au-southern-cross-university",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "AUD 5,000 for one year",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.scu.edu.au/scholarships/nathan-asher-student-experience-scholarship/",
+    "checked": "2026-12-17",
+    "notes": "For one continuing international undergraduate and one postgraduate at a metropolitan campus."
+  },
+  {
+    "id": "sch-au-federation-university-australia-achiever-scholarship",
+    "name": "Achiever Scholarship",
+    "provider": "university",
+    "university_id": "au-federation-university-australia",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "15% tuition discount",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.federation.edu.au/study/information/international-students/scholarships-for-international-students/",
+    "checked": "2026-12-17",
+    "notes": "Assessed when applying to study at Federation. Check course eligibility."
+  },
+  {
+    "id": "sch-au-federation-university-australia-vc-award-scholarship",
+    "name": "VC Award Scholarship",
+    "provider": "university",
+    "university_id": "au-federation-university-australia",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "50% tuition discount",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.federation.edu.au/study/information/international-students/scholarships-for-international-students/",
+    "checked": "2026-12-17",
+    "notes": "Assessed with the study application."
+  },
+  {
+    "id": "sch-au-federation-university-australia-merit-scholarship",
+    "name": "Merit Scholarship",
+    "provider": "university",
+    "university_id": "au-federation-university-australia",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "25% tuition discount",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.federation.edu.au/study/information/international-students/scholarships-for-international-students/",
+    "checked": "2026-12-17",
+    "notes": "Assessed with the study application."
+  },
+  {
+    "id": "sch-au-university-of-the-sunshine-coast-unisc-global-future-scholarship",
+    "name": "UniSC Global Future Scholarship",
+    "provider": "university",
+    "university_id": "au-university-of-the-sunshine-coast",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "20% tuition reduction for the program duration",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.unisc.edu.au/international/programs-and-fees/international-scholarships",
+    "checked": "2026-12-17",
+    "notes": "For new international students in 2027. Restricted to listed citizenships and programs."
+  },
+  {
+    "id": "sch-au-university-of-the-sunshine-coast-unisc-bright-future-scholarship",
+    "name": "UniSC Bright Future Scholarship",
+    "provider": "university",
+    "university_id": "au-university-of-the-sunshine-coast",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "20% tuition reduction",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.unisc.edu.au/international/programs-and-fees/international-scholarships",
+    "checked": "2026-12-17",
+    "notes": "For new international students in eligible programs in 2027. Check citizenship and course restrictions."
+  },
+  {
+    "id": "sch-au-la-trobe-university-la-trobe-vice-chancellor-scholarship",
+    "name": "La Trobe Vice-Chancellor Scholarship",
+    "provider": "university",
+    "university_id": "au-la-trobe-university",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "50% or 100%",
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://www.latrobe.edu.au/international/applying/scholarships",
+    "checked": "2026-12-17",
+    "notes": "Requires a weighted average mark of at least 80 and excellence in academic and extracurricular activities."
+  },
+  {
+    "id": "sch-au-la-trobe-university-early-acceptance-grant",
+    "name": "Early Acceptance Grant",
+    "provider": "university",
+    "university_id": "au-la-trobe-university",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "AUD 2,000 toward first-semester fees",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.latrobe.edu.au/international/applying/scholarships",
+    "checked": "2026-12-17",
+    "notes": "Accept the offer by the early acceptance deadline."
+  },
+  {
+    "id": "sch-au-university-of-new-south-wales-australias-global-university-award",
+    "name": "Australia’s Global University Award",
+    "provider": "university",
+    "university_id": "au-university-of-new-south-wales",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "AUD 10,000 for one year",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.unsw.edu.au/study/how-to-apply/scholarships",
+    "checked": "2026-12-17",
+    "notes": "Applied to tuition in the second term of the first year."
+  },
+  {
+    "id": "sch-au-university-of-new-south-wales-unsw-college-award",
+    "name": "UNSW College Award",
+    "provider": "university",
+    "university_id": "au-university-of-new-south-wales",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "AUD 10,000 for the first year",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.unsw.edu.au/study/how-to-apply/scholarships",
+    "checked": "2026-12-17",
+    "notes": "For students who complete UNSW College Foundations and progress to a UNSW bachelor’s degree."
+  },
+  {
+    "id": "sch-au-murdoch-university-research-scholarships",
+    "name": "Research Scholarships",
+    "provider": "university",
+    "university_id": "au-murdoch-university",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "phd"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": null,
+    "amount_usd_max": null,
+    "automatic": false,
+    "deadline_text": null,
+    "url": "https://www.murdoch.edu.au/study/scholarships/research-scholarships",
+    "checked": "2026-12-17",
+    "notes": "International research students can apply. Murdoch assesses academic merit and research potential. Funding varies by scholarship."
+  },
+  {
+    "id": "sch-au-edith-cowan-university-2027-ecu-success-scholarship",
+    "name": "2027 ECU Success Scholarship",
+    "provider": "university",
+    "university_id": "au-edith-cowan-university",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "15% tuition reduction, rising to 25%",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.ecu.edu.au/scholarships/offers",
+    "checked": "2026-12-17",
+    "notes": "For eligible international students starting in 2027. The reduction depends on progress and remaining credit points."
+  },
+  {
+    "id": "sch-au-edith-cowan-university-2027-ecu-kickstart-bursary",
+    "name": "2027 ECU Kickstart Bursary",
+    "provider": "university",
+    "university_id": "au-edith-cowan-university",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "AUD 5,000",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.ecu.edu.au/scholarships/offers",
+    "checked": "2026-12-17",
+    "notes": "For eligible international students commencing a full degree in 2027 to help with settling in Perth."
+  },
+  {
+    "id": "sch-au-edith-cowan-university-2027-north-asia-international-scholarship",
+    "name": "2027 North Asia International Scholarship",
+    "provider": "university",
+    "university_id": "au-edith-cowan-university",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "20% tuition reduction for the standard course duration",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.ecu.edu.au/scholarships/offers",
+    "checked": "2026-12-17",
+    "notes": "For eligible students from North Asia commencing in 2027."
+  },
+  {
+    "id": "sch-au-edith-cowan-university-2027-asean-international-scholarship",
+    "name": "2027 ASEAN International Scholarship",
+    "provider": "university",
+    "university_id": "au-edith-cowan-university",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "20% tuition reduction for the standard course duration",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.ecu.edu.au/scholarships/offers",
+    "checked": "2026-12-17",
+    "notes": "For students from selected ASEAN countries commencing eligible courses in 2027."
+  },
+  {
+    "id": "sch-au-edith-cowan-university-2027-europe-international-scholarship",
+    "name": "2027 Europe International Scholarship",
+    "provider": "university",
+    "university_id": "au-edith-cowan-university",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "20% tuition reduction for the standard course duration",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.ecu.edu.au/scholarships/offers",
+    "checked": "2026-12-17",
+    "notes": "For eligible students from Europe commencing in 2027."
+  },
+  {
+    "id": "sch-au-australian-national-university-anu-vice-chancellors-international-achievement-award",
+    "name": "ANU Vice-Chancellor’s International Achievement Award",
+    "provider": "university",
+    "university_id": "au-australian-national-university",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "20% off first-year tuition",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://study.anu.edu.au/scholarships/find-scholarship/anu-vice-chancellors-international-achievement-award",
+    "checked": "2026-12-17",
+    "notes": "Restricted to residents of the listed East Asian countries and regions. Requires a selection rank of 85 or postgraduate GPA of 5.5, or equivalent. Program and sponsorship exclusions apply."
+  },
+  {
+    "id": "sch-au-australian-national-university-anu-international-achievement-award",
+    "name": "ANU International Achievement Award",
+    "provider": "university",
+    "university_id": "au-australian-national-university",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "20% off tuition, 25% for the South East Asia award or 50% for the Pacific award",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://study.anu.edu.au/scholarships/find-scholarship/anu-international-achievement-award",
+    "checked": "2026-12-17",
+    "notes": "For eligible students outside the residence regions covered by the Vice-Chancellor’s award. Academic thresholds, program exclusions and sponsorship rules apply."
+  },
+  {
+    "id": "sch-au-university-of-canberra-uc-merit-scholarships",
+    "name": "UC Merit Scholarships",
+    "provider": "university",
+    "university_id": "au-university-of-canberra",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "10% off tuition fees",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.canberra.edu.au/scholarship/uc-merit",
+    "checked": "2026-12-17",
+    "notes": "For eligible programs at Australian campuses. Academic thresholds include 70% for bachelor’s entry and 65% for master’s entry or equivalent. Places are limited."
+  },
+  {
+    "id": "sch-au-university-of-canberra-ucc-progression-scholarship",
+    "name": "UCC Progression Scholarship",
+    "provider": "university",
+    "university_id": "au-university-of-canberra",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "10%, 20% or 30% off annual tuition fees",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.canberra.edu.au/uc-college/courses/international-scholarships",
+    "checked": "2026-12-17",
+    "notes": "For 2027 UC College pathways leading to eligible degrees without an existing UC scholarship. The 30% rate is restricted to listed countries including Bangladesh. GPA and course conditions apply."
+  },
+  {
+    "id": "sch-au-university-of-southern-queensland-international-student-support-scholarship-2027",
+    "name": "International Student Support Scholarship – 2027",
+    "provider": "university",
+    "university_id": "au-university-of-southern-queensland",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "10% tuition reduction for the degree duration",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.unisq.edu.au/scholarships/unisqi-international-student-support-scholarship-2027",
+    "checked": "2026-12-17",
+    "notes": "For eligible new international students commencing in 2027. Cannot be combined with another UniSQ-funded tuition scholarship."
+  },
+  {
+    "id": "sch-au-university-of-southern-queensland-international-excellence-scholarship-2027",
+    "name": "International Excellence Scholarship – 2027",
+    "provider": "university",
+    "university_id": "au-university-of-southern-queensland",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "15% tuition reduction for the degree duration",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.unisq.edu.au/scholarships/unisqi-international-excellence-scholarship",
+    "checked": "2026-12-17",
+    "notes": "Applicants without Australian secondary qualifications normally need a 90% academic average or equivalent and IELTS 7 with no band below 6.5 for scholarship assessment."
+  },
+  {
+    "id": "sch-au-james-cook-university-jcu-international-excellence-scholarship",
+    "name": "JCU International Excellence Scholarship",
+    "provider": "university",
+    "university_id": "au-james-cook-university",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "25% tuition reduction for the degree duration",
+    "amount_usd_max": null,
+    "automatic": true,
+    "deadline_text": null,
+    "url": "https://www.jcu.edu.au/scholarships/search/international-excellence-scholarship",
+    "checked": "2026-12-17",
+    "notes": "New international students in approved full degrees must maintain a strong GPA each semester. Coursework and program restrictions apply."
+  },
+  {
+    "id": "sch-au-charles-sturt-university-vice-chancellor-international-excellence-scholarship",
+    "name": "Vice-Chancellor International Excellence Scholarship",
+    "provider": "university",
+    "university_id": "au-charles-sturt-university",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "50% tuition reduction for the course duration",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://study.csu.edu.au/international/scholarships",
+    "checked": "2026-12-17",
+    "notes": "Check the linked award conditions for eligible courses."
+  },
+  {
+    "id": "sch-au-charles-sturt-university-international-student-success-merit-scholarship",
+    "name": "International Student Success Merit Scholarship",
+    "provider": "university",
+    "university_id": "au-charles-sturt-university",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "30% tuition reduction from the second session until graduation",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://study.csu.edu.au/international/scholarships",
+    "checked": "2026-12-17",
+    "notes": "For eligible international students after their first study session."
+  },
+  {
+    "id": "sch-au-charles-sturt-university-international-student-success-scholarship",
+    "name": "International Student Success Scholarship",
+    "provider": "university",
+    "university_id": "au-charles-sturt-university",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "15% tuition reduction from the second session until graduation",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://study.csu.edu.au/international/scholarships",
+    "checked": "2026-12-17",
+    "notes": "For eligible international students after their first study session."
+  },
+  {
+    "id": "sch-au-charles-sturt-university-regional-accommodation-bursary-for-international-students",
+    "name": "Regional Accommodation Bursary for International Students",
+    "provider": "university",
+    "university_id": "au-charles-sturt-university",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "AUD 1,000",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://study.csu.edu.au/international/scholarships",
+    "checked": "2026-12-17",
+    "notes": "Helps international students move to regional Australia."
+  },
+  {
+    "id": "sch-au-charles-sturt-university-international-joint-cooperation-program-scholarship",
+    "name": "International Joint Cooperation Program Scholarship",
+    "provider": "university",
+    "university_id": "au-charles-sturt-university",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "25% tuition reduction",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://study.csu.edu.au/international/scholarships",
+    "checked": "2026-12-17",
+    "notes": "For Joint Cooperation Program students pursuing further study at Charles Sturt."
+  },
+  {
+    "id": "sch-au-university-of-new-england-accommodation-scholarships-for-international-students",
+    "name": "Accommodation Scholarships for International Students",
+    "provider": "university",
+    "university_id": "au-university-of-new-england",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "AUD 4,500 per year in reduced accommodation fees",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": "No later than 28 days after the trimester begins",
+    "url": "https://www.une.edu.au/scholarships/new-student-scholarships?f.Citizenship%7CcitizenshipType=International",
+    "checked": "2026-12-17",
+    "notes": "For new full-time on-campus students."
+  },
+  {
+    "id": "sch-au-university-of-new-england-bursaries-for-international-students",
+    "name": "Bursaries for International Students",
+    "provider": "university",
+    "university_id": "au-university-of-new-england",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "tuition_waiver",
+    "amount_text": "20% fee reduction",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": null,
+    "url": "https://www.une.edu.au/scholarships/new-student-scholarships?f.Citizenship%7CcitizenshipType=International",
+    "checked": "2026-12-17",
+    "notes": "Armidale only. Full-time online and on-campus study are listed."
+  },
+  {
+    "id": "sch-au-university-of-new-england-une-student-council-scholarship",
+    "name": "UNE Student Council Scholarship",
+    "provider": "university",
+    "university_id": "au-university-of-new-england",
+    "countries": [
+      "au"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "eligible_bangladesh": null,
+    "coverage": "partial",
+    "amount_text": "AUD 2,000 per year",
+    "amount_usd_max": null,
+    "automatic": null,
+    "deadline_text": "January 3, 2027",
+    "url": "https://www.une.edu.au/scholarships/new-student-scholarships?f.Citizenship%7CcitizenshipType=International",
+    "checked": "2026-12-17",
+    "notes": "For undergraduate and postgraduate students experiencing financial disadvantage, including international students."
+  }
+]

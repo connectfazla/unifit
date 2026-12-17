@@ -1,0 +1,22 @@
+---
+import Award from './Award.astro';
+import { countries, type Scholarship } from '../lib/data';
+interface Props {
+  cc: string;
+  awards: Scholarship[];
+  university?: boolean;
+}
+const { cc, awards, university } = Astro.props;
+const country = countries.find((c) => c.cc === cc)!;
+---
+
+<section id="scholarships">
+  <h2>Scholarships</h2>
+  {!awards.length && <p>No {university && 'university '}awards verified here yet.</p>}
+  {(university ? awards : awards.slice(0, 3)).map((award) => (
+    <Award {award} {university} />
+  ))}
+  <a class="browse-awards" href={'/scholarships/?country=' + cc}>
+    Browse scholarships in {country.name}
+  </a>
+</section>

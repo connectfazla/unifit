@@ -1,3 +1,4 @@
+import { catalog } from './catalog';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 
 export type Level = 'bachelor' | 'master';
@@ -87,12 +88,63 @@ export function exchangeSource(d: Destination) {
   );
 }
 const sampleOnly = process.env.UNIFIT_DATA === 'sample';
-const guideSample = sampleOnly || !existsSync('data/destinations.json');
-const guides = read<Destination>(
-  guideSample ? 'data/sample/destinations.json' : 'data/destinations.json',
+export const awardLevels = { ...levels, phd: 'PhD' };
+export const providers = { government: 'Government', university: 'University', other: 'Other' };
+export const coverage = {
+  full: 'Full funding',
+  partial: 'Partial funding',
+  tuition_waiver: 'Tuition waiver',
+  stipend: 'Stipend',
+  fee_waiver: 'Fee waiver',
+};
+export type Scholarship = {
+  id: string;
+  name: string;
+  countries: string[];
+  levels: (keyof typeof awardLevels)[];
+  provider: keyof typeof providers;
+  university_id: string | null;
+  eligible_bangladesh: boolean | null;
+  coverage: keyof typeof coverage;
+  amount_text: string | null;
+  amount_usd_max: number | null;
+  automatic: boolean | null;
+  deadline_text: string | null;
+  notes: string | null;
+  url: string;
+  checked: string;
+};
+const database = await catalog<Destination, University, Requirement, Scholarship>();
+const awardDir = sampleOnly ? 'data/sample/scholarships' : 'data/scholarships';
+export const scholarships = (
+  database?.scholarships ??
+  (existsSync(awardDir) ? readdirSync(awardDir) : [])
+    .filter((file) => file.endsWith('.json'))
+    .sort()
+    .flatMap((file) => read<Scholarship>(awardDir + '/' + file))
+).sort(
+  (a, b) =>
+    Number(!!a.university_id) - Number(!!b.university_id) ||
+    Number(b.eligible_bangladesh === true) - Number(a.eligible_bangladesh === true) ||
+    a.name.localeCompare(b.name, 'en'),
 );
+const universityAwards = new Map<string, Scholarship[]>();
+for (const award of scholarships) {
+  if (!award.university_id) continue;
+  const group = universityAwards.get(award.university_id) ?? [];
+  group.push(award);
+  universityAwards.set(award.university_id, group);
+}
+// A scholarship may refer to a directory entry without an admissions page.
+export const schoolNames = new Map<string, string>();
+const guideSample = !database && (sampleOnly || !existsSync('data/destinations.json'));
+const guides =
+  database?.destinations ??
+  read<Destination>(guideSample ? 'data/sample/destinations.json' : 'data/destinations.json');
 const parts =
-  sampleOnly || !existsSync('data/requirements') ? [] : readdirSync('data/requirements').sort();
+  database || sampleOnly || !existsSync('data/requirements')
+    ? []
+    : readdirSync('data/requirements').sort();
 
 export const countries = guides
   .map((d) => {
@@ -102,16 +154,21 @@ export const countries = guides
     );
     const base = 'data/universities/' + cc + '.json';
     const realBase = !sampleOnly && existsSync(base);
-    const sample = !realBase && !files.length;
+    const sample = !database && !realBase && !files.length;
     // Never join demo admissions or conversion rates onto an actual university.
-    const requirements = sample
-      ? read<Requirement>('data/sample/requirements/' + cc + '.json')
-      : files.flatMap((f) => read<Requirement>('data/requirements/' + f));
-    const rows = sample
-      ? read<University>('data/sample/universities/' + cc + '.json')
-      : realBase
-        ? read<University>(base)
-        : [];
+    const requirements = database
+      ? database.requirements.filter((r) => r.id.startsWith(cc + '-'))
+      : sample
+        ? read<Requirement>('data/sample/requirements/' + cc + '.json')
+        : files.flatMap((f) => read<Requirement>('data/requirements/' + f));
+    const rows = database
+      ? database.universities.filter((u) => u.cc === cc)
+      : sample
+        ? read<University>('data/sample/universities/' + cc + '.json')
+        : realBase
+          ? read<University>(base)
+          : [];
+    for (const row of rows) schoolNames.set(row.id, row.name);
     const byId = new Map<string, Map<Level, Requirement>>();
     for (const r of requirements) {
       if (!url(r.source_url) || !r.checked) continue;
@@ -131,7 +188,8 @@ export const countries = guides
           .sort((a, b) => a.level.localeCompare(b.level))
           .map((r) => {
             const ug = r.level === 'bachelor';
-            const tuition = source && u.checked ? (ug ? u.tuition_intl_ug : u.tuition_intl_grad) : null;
+            const tuition =
+              source && u.checked ? (ug ? u.tuition_intl_ug : u.tuition_intl_grad) : null;
             const fee =
               r.app_fee_intl ?? (source && u.checked ? (ug ? u.app_fee_ug : u.app_fee_grad) : null);
             return {
@@ -144,6 +202,7 @@ export const countries = guides
         return [
           {
             ...u,
+            awards: universityAwards.get(u.id) ?? [],
             source,
             programs,
             currency,
@@ -167,10 +226,12 @@ export const countries = guides
 export const universities = countries
   .flatMap((c) => c.universities)
   .sort((a, b) => a.name.localeCompare(b.name, 'en'));
+export const schoolLinks = new Map(universities.map((u) => [u.id, u.href]));
 export type School = (typeof universities)[number];
 export type Program = School['programs'][number];
 export type Country = (typeof countries)[number];
-export const format = (value: number) => value.toLocaleString('en-US', { maximumFractionDigits: 2 });
+export const format = (value: number) =>
+  value.toLocaleString('en-US', { maximumFractionDigits: 2 });
 export const formatUsdEstimate = (value: number) => format(Math.round(value));
 export function money(u: School, amount: number | null) {
   if (amount == null) return unknown;
@@ -179,6 +240,10 @@ export function money(u: School, amount: number | null) {
   return (
     local +
     ' · ' +
-    (u.rate ? (amount === 0 ? 'USD 0' : '≈ USD ' + formatUsdEstimate(amount * u.rate)) : 'USD — ' + unknown)
+    (u.rate
+      ? amount === 0
+        ? 'USD 0'
+        : '≈ USD ' + formatUsdEstimate(amount * u.rate)
+      : 'USD — ' + unknown)
   );
 }
