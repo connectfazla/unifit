@@ -8,11 +8,7 @@
     },
     {
       "source": "/search.json",
-      "headers": [
-    {
-      "source": "/award-cards.json",
       "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }]
-    },{ "key": "X-Robots-Tag", "value": "noindex" }]
     }
   ]
 }
