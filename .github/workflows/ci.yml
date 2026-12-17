@@ -18,3 +18,4 @@ jobs:
       - run: npm run validate
       - run: npm run build
       - run: node --test tests/build.mjs
+      - run: node tests/seo.mjs

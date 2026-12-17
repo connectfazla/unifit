@@ -1,4 +1,5 @@
 ---
+import { landings } from '../lib/lists';
 import Award from './Award.astro';
 import { countries, type Scholarship } from '../lib/data';
 interface Props {
@@ -16,7 +17,13 @@ const country = countries.find((c) => c.cc === cc)!;
   {(university ? awards : awards.slice(0, 3)).map((award) => (
     <Award {award} {university} />
   ))}
-  <a class="browse-awards" href={'/scholarships/?country=' + cc}>
+  <a
+    class="browse-awards"
+    href={
+      landings.find((l) => l.c.cc === cc && l.family === 'scholarships')?.href ??
+      '/scholarships/?country=' + cc
+    }
+  >
     Browse scholarships in {country.name}
   </a>
 </section>

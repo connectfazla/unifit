@@ -46,7 +46,7 @@ async function publish(db: Pool, hook: string, id: string) {
 
 export const ALL: APIRoute = async ({ request, params }) => {
   const action = params.action!;
-  const headers = new Headers({ 'Cache-Control': 'private, no-store' });
+  const headers = new Headers({ 'X-Robots-Tag': 'noindex', 'Cache-Control': 'private, no-store' });
   const json = (value: unknown, status = 200) => Response.json(value, { status, headers });
   try {
     const reading = action === 'session';

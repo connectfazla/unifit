@@ -2,7 +2,7 @@
 import AwardSection from '../../../components/AwardSection.astro';
 import Layout from '../../../components/Layout.astro';
 import Source from '../../../components/Source.astro';
-import Flag from '../../../components/Flag.astro';
+import { landings } from '../../../lib/lists';
 import Icon from '../../../components/Icon.astro';
 import Save from '../../../components/Save.astro';
 import {
@@ -25,33 +25,13 @@ const { u } = Astro.props;
 const yesNo = (value: boolean | null) => (value == null ? unknown : value ? 'Yes' : 'No');
 ---
 
-<Layout
-  description={
-    u.name +
-    ' international admissions. ' +
-    u.programs
-      .map(
-        (r) =>
-          levels[r.level] +
-          ' IELTS minimum – ' +
-          (r.ielts ?? unknown) +
-          '. Application fee – ' +
-          money(u, r.fee) +
-          '.',
-      )
-      .join(' ')
-  }
-  title={u.name + ' | English requirements and fees'}
-  sample={u.sample}
->
+<Layout title={u.name} sample={u.sample}>
   <div class="wrap content">
-    <a class="back" href={'/country/' + u.cc + '/'}>
-      <Flag cc={u.cc} />
-      {u.country}
-    </a>
     <h1>{u.name}</h1>
     <p class="lede">{[u.city, u.region].filter(Boolean).join(', ')}</p>
-    <div class="university-actions" data-university={u.id}><Save id={u.id} name={u.name} /></div>
+    <div class="university-actions" data-university={u.id}>
+      <Save id={u.id} name={u.name} />
+    </div>
     <div class="columns">
       <div>
         {u.programs.map((r) => (
@@ -148,6 +128,21 @@ const yesNo = (value: boolean | null) => (value == null ? unknown : value ? 'Yes
             University funding page <Icon name="external" />
           </a>
         )}
+        <a class="school" href={'/universities/' + u.cc + '/'}>
+          All universities in {u.country}
+        </a>
+        {landings
+          .filter(
+            (l) =>
+              l.c.cc === u.cc &&
+              l.schools.some((s) => s.id === u.id) &&
+              (!l.score || u.programs.some((r) => r.ielts === l.score)),
+          )
+          .map((l) => (
+            <a class="school" href={l.href}>
+              {l.label} in {u.country}
+            </a>
+          ))}
         <Source href={u.source} checked={u.checked} label="University data" />
         {u.currency !== 'USD' && u.rate && (
           <Source

@@ -1,4 +1,4 @@
-import { catalog } from './catalog';
+import { catalog } from './catalog.ts';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 
 export type Level = 'bachelor' | 'master';

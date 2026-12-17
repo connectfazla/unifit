@@ -1,0 +1,219 @@
+---
+import Layout from '../components/Layout.astro';
+import Flag from '../components/Flag.astro';
+import Icon from '../components/Icon.astro';
+import { awardLevels, coverage, date, levels, money, schoolLinks, schoolNames } from '../lib/data';
+import { destination, landings, type Landing } from '../lib/lists';
+import { guide } from '../lib/seo';
+export const getStaticPaths = () =>
+  landings.map((list) => ({ params: { list: list.href.slice(1, -1) }, props: { list } }));
+interface Props {
+  list: Landing;
+}
+const { list } = Astro.props;
+const { c, score, region, schools, groups, family } = list;
+const funding = family === 'scholarships';
+const cheap = family === 'cheap-universities';
+const free = family === 'no-application-fee';
+const degrees = schools.flatMap((u) => u.programs);
+const place = destination(c);
+const filters = new URLSearchParams({ country: c.cc });
+if (score) {
+  filters.set('test', 'ielts');
+  filters.set('score', String(score));
+}
+if (cheap) filters.set('budget', '10000');
+if (free) filters.set('free', '1');
+const related = landings.filter((l) => l.c === c && l.href !== list.href && !l.region);
+const intro = score
+  ? 'These degrees list an overall IELTS minimum of ' +
+    score.toFixed(1) +
+    ' or lower. Check the individual band scores and program conditions before applying.'
+  : funding
+    ? 'Compare funding by degree and provider. Confirm eligibility and the current application window on the official scholarship page.'
+    : cheap
+      ? 'Annual tuition is at most USD 10,000 for the degrees shown. Living costs, semester contributions and other charges are separate.'
+      : free
+        ? 'These degrees list a zero application fee for international students. Check which application portal to use and whether other charges apply.'
+        : 'Explore universities by city and compare the English requirements and costs published for each degree.';
+const heading = score
+  ? 'IELTS ' + score.toFixed(1) + ' universities in ' + place
+  : funding
+    ? 'Scholarships in ' + place
+    : cheap
+      ? 'Low-tuition universities in ' + place
+      : region
+        ? 'Universities in ' + region
+        : list.title;
+const price = (u: (typeof schools)[number], amount: number | null) =>
+  amount === null ? 'Check with university' : money(u, amount);
+---
+
+<Layout title={list.title}>
+  <div class="wrap content shortlist">
+    <section class="list-intro">
+      <div>
+        <a class="place-link" href={guide(c.cc)}>
+          <Flag cc={c.cc} />
+          {c.name} study guide
+        </a>
+        <h1>{heading}</h1>
+        <p class="lede">
+          {intro}
+          {cheap &&
+            degrees.every((p) => p.level === 'master') &&
+            ' Current matches cover master’s degrees.'}
+        </p>
+      </div>
+      <aside class="list-summary">
+        <strong>{funding ? groups.length : schools.length}</strong>
+        <span>{funding ? 'scholarships' : 'universities'}</span>
+        <p>
+          {funding
+            ? groups.filter((g) => g.some((a) => a.coverage === 'full')).length +
+              ' with full funding'
+            : Object.entries(levels)
+                .flatMap(([key, label]) => {
+                  const count = degrees.filter((p) => p.level === key).length;
+                  return count ? [count + ' ' + label.toLowerCase()] : [];
+                })
+                .join(' · ')}
+        </p>
+        <a class="button" href={(funding ? '/scholarships/?' : '/search/?') + filters.toString()}>
+          {funding ? 'Filter scholarships' : region ? 'Search ' + c.name : 'Filter degrees'}{' '}
+          <Icon name="arrow" />
+        </a>
+      </aside>
+    </section>
+    {funding ? (
+      <section>
+        <h2>Scholarships by provider</h2>
+        {groups.map((group) => {
+          const a = group[0];
+          const school = a.university_id && schoolNames.get(a.university_id);
+          const href = a.university_id && schoolLinks.get(a.university_id);
+          return (
+            <article class="list-row" id={a.id}>
+              <div>
+                <p>
+                  {school ? (
+                    href ? (
+                      <a href={href + '#scholarships'}>{school}</a>
+                    ) : (
+                      school
+                    )
+                  ) : a.provider === 'government' ? (
+                    'Government'
+                  ) : (
+                    'External provider'
+                  )}
+                </p>
+                <h3>{a.name}</h3>
+              </div>
+              <div>
+                {group.map((award) => (
+                  <div class="degree-line">
+                    <strong>
+                      {award.levels.map((l) => awardLevels[l]).join(', ')} ·{' '}
+                      {coverage[award.coverage]}
+                    </strong>
+                    {award.amount_text && <p>{award.amount_text}</p>}
+                    <p>
+                      {award.deadline_text
+                        ? 'Deadline · ' + award.deadline_text
+                        : 'Check the provider for current dates.'}
+                    </p>
+                    {award.eligible_bangladesh === true && <p>Open to Bangladeshi citizens</p>}
+                    {award.eligible_bangladesh === false && <p>Excludes Bangladeshi citizens</p>}
+                    {award.notes && (
+                      <details>
+                        <summary>Eligibility and conditions</summary>
+                        <p>{award.notes}</p>
+                      </details>
+                    )}
+                    <small>
+                      <a href={award.url}>Official scholarship page</a> · Checked{' '}
+                      {date(award.checked)}
+                    </small>
+                  </div>
+                ))}
+              </div>
+            </article>
+          );
+        })}
+      </section>
+    ) : (
+      <section>
+        <h2>
+          {cheap
+            ? 'Lowest annual tuition first'
+            : score
+              ? 'Universities by IELTS minimum'
+              : 'Universities by ' + (region ? 'city' : 'name')}
+        </h2>
+        <p class="list-note">
+          {c.cc === 'us' ? 'US undergraduate tuition uses out-of-state estimates. ' : ''}
+          {c.currency !== 'USD' && (
+            <>
+              USD estimates use the{' '}
+              <a href={guide(c.cc) + '#sources'}>{date(c.usd_rate_date)} exchange rate</a>.{' '}
+            </>
+          )}
+          Open a degree for fee sources, test alternatives and exceptions.
+        </p>
+        {schools.map((u) => (
+          <article class="list-row">
+            <div>
+              <p>{[u.city, u.region].filter(Boolean).join(', ')}</p>
+              <h3>
+                <a href={u.href}>{u.name}</a>
+              </h3>
+            </div>
+            <div>
+              {u.programs.map((p) => (
+                <div class="degree-line">
+                  <a class="degree-link" href={u.href + '#' + p.level}>
+                    {levels[p.level]} requirements <Icon name="arrow" size={16} />
+                  </a>
+                  <dl>
+                    <div>
+                      <dt>IELTS minimum</dt>
+                      <dd>{p.ielts?.toFixed(1) ?? 'Check program'}</dd>
+                    </div>
+                    <div>
+                      <dt>Tuition / year</dt>
+                      <dd>{price(u, p.tuition)}</dd>
+                    </div>
+                    <div>
+                      <dt>Application fee</dt>
+                      <dd>{price(u, p.fee)}</dd>
+                    </div>
+                  </dl>
+                  {p.app_fee_waiver_note && <p>{p.app_fee_waiver_note}</p>}
+                  {p.notes && (
+                    <details>
+                      <summary>Program conditions</summary>
+                      <p>{p.notes}</p>
+                    </details>
+                  )}
+                  <small>
+                    <a href={p.source_url}>Admissions source</a> · Checked {date(p.checked)}
+                  </small>
+                </div>
+              ))}
+            </div>
+          </article>
+        ))}
+      </section>
+    )}
+    <section class="directory-section">
+      <h2>More options in {place}</h2>
+      <div class="topic-links">
+        <a href={'/universities/' + c.cc + '/'}>All universities</a>
+        {related.map((l) => (
+          <a href={l.href}>{l.label}</a>
+        ))}
+      </div>
+    </section>
+  </div>
+</Layout>

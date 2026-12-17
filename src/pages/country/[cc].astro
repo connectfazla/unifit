@@ -1,4 +1,5 @@
 ---
+import { landings } from '../../lib/lists';
 import AwardSection from '../../components/AwardSection.astro';
 import Layout from '../../components/Layout.astro';
 import Source from '../../components/Source.astro';
@@ -32,7 +33,9 @@ const facts = [
   ['Proof of funds', c.proof_of_funds_note, '#sources'],
 ];
 const sources = [
-  ...new Set([...c.sources, c.visa_url, c.post_study_work_url, c.popularity_source].filter(Boolean)),
+  ...new Set(
+    [...c.sources, c.visa_url, c.post_study_work_url, c.popularity_source].filter(Boolean),
+  ),
 ];
 function range(level: Level) {
   const pair = c.typical_tuition_intl_usd[level];
@@ -51,13 +54,18 @@ function range(level: Level) {
 
 <Layout title={c.name + ' study guide'} sample={c.guideSample && c.sample}>
   <div class="wrap content">
-    <a class="back" href="/#countries">
-      Country guides
-    </a>
     <h1 class="country-title">
       <Flag cc={c.cc} />
       {c.name}
     </h1>
+    <div class="topic-links">
+      <a href={'/universities/' + c.cc + '/'}>All {c.universities.length} universities</a>
+      {landings
+        .filter((l) => l.c.cc === c.cc && !l.region)
+        .map((l) => (
+          <a href={l.href}>{l.label}</a>
+        ))}
+    </div>
     <div class="columns">
       <section>
         <h2>Studying here</h2>

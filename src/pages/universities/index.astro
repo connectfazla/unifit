@@ -1,0 +1,35 @@
+---
+import Layout from '../../components/Layout.astro';
+import Flag from '../../components/Flag.astro';
+import { countries } from '../../lib/data';
+import { directory, guide } from '../../lib/seo';
+import { landings } from '../../lib/lists';
+---
+
+<Layout title="University directory">
+  <div class="wrap content">
+    <h1>Universities by country</h1>
+    <p class="lede">
+      Choose a destination to explore the full directory, or narrow your search by state or
+      province.
+    </p>
+    {countries.map((c) => (
+      <section class="directory-section">
+        <h2 class="location">
+          <Flag cc={c.cc} />
+          <a href={directory(c.cc)}>
+            {c.name} ({c.universities.length})
+          </a>
+        </h2>
+        <div class="topic-links">
+          <a href={guide(c.cc)}>Study guide</a>
+          {landings
+            .filter((l) => l.c.cc === c.cc && l.region)
+            .map((l) => (
+              <a href={l.href}>{l.region}</a>
+            ))}
+        </div>
+      </section>
+    ))}
+  </div>
+</Layout>

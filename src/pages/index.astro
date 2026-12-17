@@ -3,12 +3,22 @@ import Layout from '../components/Layout.astro';
 import Fields from '../components/Fields.astro';
 import Flag from '../components/Flag.astro';
 import Icon from '../components/Icon.astro';
+import { landings } from '../lib/lists';
 import { countries } from '../lib/data';
 ---
 
 <Layout title="Find a university abroad">
   <section class="hero">
-    <img class="campus" src="/campus.webp" alt="" width="1800" height="1050" fetchpriority="high" />
+    <img
+      class="campus"
+      src="/campus-800.webp"
+      srcset="/campus-480.webp 480w, /campus-800.webp 800w, /campus-1200.webp 1200w, /campus-1600.webp 1600w"
+      sizes="(max-width: 600px) 100vw, (max-width: 800px) 58vw, min(56vw, 815px)"
+      alt=""
+      width="1800"
+      height="1050"
+      fetchpriority="high"
+    />
     <div class="wrap intro">
       <h1>
         Find a university
@@ -39,6 +49,18 @@ import { countries } from '../lib/data';
           <Icon name="arrow" size={18} />
         </a>
       ))}
+    </div>
+    <div class="topic-links">
+      <a href="/universities/">All universities by country</a>
+      {landings
+        .filter(
+          (l) =>
+            (l.c.cc === 'us' && l.score === 6) ||
+            (l.c.cc === 'de' && l.family === 'cheap-universities'),
+        )
+        .map((l) => (
+          <a href={l.href}>{l.title}</a>
+        ))}
     </div>
   </section>
   <aside class="wrap promo">

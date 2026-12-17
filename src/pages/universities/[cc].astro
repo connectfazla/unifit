@@ -1,0 +1,44 @@
+---
+import Layout from '../../components/Layout.astro';
+import { countries } from '../../lib/data';
+import { guide, schoolsByCountry } from '../../lib/seo';
+import { destination, landings } from '../../lib/lists';
+export const getStaticPaths = () => countries.map((c) => ({ params: { cc: c.cc }, props: { c } }));
+const { c } = Astro.props;
+const schools = schoolsByCountry.get(c.cc)!;
+const regions = landings.filter((l) => l.c.cc === c.cc && l.region);
+---
+
+<Layout title={c.name + ' university directory'}>
+  <div class="wrap content">
+    <h1>Universities in {destination(c)}</h1>
+    <p class="lede">
+      Browse {schools.length} universities by name. Each profile lists the degrees we’ve reviewed
+      and links to the university’s own requirements.
+    </p>
+    <a class="action" href={guide(c.cc)}>
+      Study guide for {destination(c)}
+    </a>
+    {regions.length > 0 && (
+      <section>
+        <h2>Browse by region</h2>
+        <div class="topic-links">
+          {regions.map((l) => (
+            <a href={l.href}>
+              {l.region} ({l.schools.length})
+            </a>
+          ))}
+        </div>
+      </section>
+    )}
+    <h2>All universities</h2>
+    <ul class="school-list">
+      {schools.map((u) => (
+        <li>
+          <a href={u.href}>{u.name}</a>
+          <small>{[u.city, u.region].filter(Boolean).join(', ')}</small>
+        </li>
+      ))}
+    </ul>
+  </div>
+</Layout>

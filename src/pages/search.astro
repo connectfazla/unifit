@@ -7,7 +7,11 @@ import { countries, universities } from '../lib/data';
 import Flag from '../components/Flag.astro';
 ---
 
-<Layout title="Find universities" sample={countries.every((c) => c.sample)}>
+<Layout
+  title="Find universities by English score and budget"
+  description="Filter universities by destination, degree, English test, tuition, application fee and funding options."
+  sample={countries.every((c) => c.sample)}
+>
   <div class="wrap content">
     <h1>Find universities</h1>
     <p class="lede">
@@ -22,7 +26,13 @@ import Flag from '../components/Flag.astro';
         <span>Filters</span>
         <Icon name="down" />
       </button>
-      <form id="filters" action="/search/" aria-label="University filters" role="search" class="filters">
+      <form
+        id="filters"
+        action="/search/"
+        aria-label="University filters"
+        role="search"
+        class="filters"
+      >
         <h2>
           <Icon name="filter" />
           Filters <a href="/search/?clear=1">Clear all</a>
@@ -57,7 +67,9 @@ import Flag from '../components/Flag.astro';
           <Icon name="search" />
           Show results
         </button>
-        <button id="save-search" type="button" class="text-button wide">Save this search</button>
+        <button id="save-search" type="button" class="text-button wide">
+          Save this search
+        </button>
       </form>
       <section class="results" id="results" tabindex="-1">
         <h2>
@@ -172,7 +184,8 @@ import Flag from '../components/Flag.astro';
     try {
       const response = await fetch('/search.json', { signal: AbortSignal.timeout(20000) });
       if (!response.ok) throw new Error(String(response.status));
-      rows = await response.json();
+      const names = new Intl.Collator('en');
+      rows = ((await response.json()) as SearchRow[]).sort((a, b) => names.compare(a.name, b.name));
     } catch {
       count.textContent = 'Results unavailable';
       failure.hidden = false;
@@ -184,8 +197,12 @@ import Flag from '../components/Flag.astro';
   function apply() {
     const data = new FormData(form);
     const key = test.value as Test;
-    const active = [...data.entries()].filter(([k, v]) => v && (k !== 'test' || v !== 'ielts')).length;
-    toggle.querySelector('span')!.textContent = active ? 'Edit filters (' + active + ')' : 'Filters';
+    const active = [...data.entries()].filter(
+      ([k, v]) => v && (k !== 'test' || v !== 'ielts'),
+    ).length;
+    toggle.querySelector('span')!.textContent = active
+      ? 'Edit filters (' + active + ')'
+      : 'Filters';
     score.max = String(limits[key]);
     score.step = key === 'ielts' ? '0.5' : 'any';
     const invalid = !score.validity.valid || !budget.validity.valid;

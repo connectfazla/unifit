@@ -1,130 +1,131 @@
 cc,family,value,distinct_results,matching_records,compare_with,overlap_pct,decision
 gb,ielts,5.5,1,1,,,below minimum
-gb,ielts,6.0,72,109,,,review
-gb,ielts,6.5,98,176,6.0,73.5,review
-gb,ielts,7.0,99,179,6.5,99.0,combine
+gb,ielts,6.0,77,116,,,review
+gb,ielts,6.5,104,187,6.0,74.0,review
+gb,ielts,7.0,105,190,6.5,99.0,combine
 gb,cheap-universities,USD 10000,0,0,,,below minimum
 gb,no-application-fee,,0,0,global fees,,below minimum
-gb,scholarships,,117,123,global awards,22.3,review
-gb,universities,England,80,147,country directory,80.0,review
-gb,universities,Northern Ireland,2,4,country directory,2.0,below minimum
-gb,universities,Scotland,11,20,country directory,11.0,review
-gb,universities,Wales,7,14,country directory,7.0,below minimum
-us,ielts,5.5,66,68,,,review
-us,ielts,6.0,235,306,5.5,28.1,review
-us,ielts,6.5,408,663,6.0,57.6,review
-us,ielts,7.0,446,733,6.5,91.5,combine
-us,cheap-universities,USD 10000,66,77,,,review
-us,no-application-fee,,22,28,global fees,95.7,combine
-us,scholarships,,223,226,global awards,42.5,review
-us,universities,AL,10,18,country directory,1.9,review
-us,universities,AR,5,9,country directory,0.9,below minimum
-us,universities,AZ,6,12,country directory,1.1,below minimum
-us,universities,CA,54,95,country directory,10.2,review
-us,universities,CO,11,18,country directory,2.1,review
-us,universities,CT,8,13,country directory,1.5,review
-us,universities,DC,3,6,country directory,0.6,below minimum
-us,universities,DE,3,6,country directory,0.6,below minimum
-us,universities,FL,32,51,country directory,6.0,review
-us,universities,GA,11,19,country directory,2.1,review
-us,universities,HI,3,4,country directory,0.6,below minimum
-us,universities,IA,4,7,country directory,0.8,below minimum
-us,universities,ID,4,7,country directory,0.8,below minimum
-us,universities,IL,25,43,country directory,4.7,review
-us,universities,IN,14,27,country directory,2.6,review
+gb,scholarships,,189,202,global awards,15.9,review
+gb,universities,England,87,161,country directory,81.3,review
+gb,universities,Northern Ireland,2,4,country directory,1.9,below minimum
+gb,universities,Scotland,11,20,country directory,10.3,review
+gb,universities,Wales,7,14,country directory,6.5,below minimum
+us,ielts,5.5,71,74,,,review
+us,ielts,6.0,258,340,5.5,27.5,review
+us,ielts,6.5,442,736,6.0,58.4,review
+us,ielts,7.0,479,808,6.5,92.3,combine
+us,cheap-universities,USD 10000,74,91,,,review
+us,no-application-fee,,33,39,global fees,97.1,combine
+us,scholarships,,577,586,global awards,48.7,review
+us,universities,AL,10,19,country directory,1.7,review
+us,universities,AR,6,12,country directory,1.0,below minimum
+us,universities,AZ,8,14,country directory,1.4,review
+us,universities,CA,60,111,country directory,10.3,review
+us,universities,CO,11,18,country directory,1.9,review
+us,universities,CT,8,16,country directory,1.4,review
+us,universities,DC,5,9,country directory,0.9,below minimum
+us,universities,DE,3,6,country directory,0.5,below minimum
+us,universities,FL,38,60,country directory,6.5,review
+us,universities,GA,11,21,country directory,1.9,review
+us,universities,HI,3,5,country directory,0.5,below minimum
+us,universities,IA,4,7,country directory,0.7,below minimum
+us,universities,ID,4,7,country directory,0.7,below minimum
+us,universities,IL,27,51,country directory,4.6,review
+us,universities,IN,14,27,country directory,2.4,review
 us,universities,KS,5,10,country directory,0.9,below minimum
-us,universities,KY,9,16,country directory,1.7,review
-us,universities,LA,7,11,country directory,1.3,below minimum
-us,universities,MA,24,45,country directory,4.5,review
-us,universities,MD,8,15,country directory,1.5,review
-us,universities,ME,2,2,country directory,0.4,below minimum
-us,universities,MI,12,23,country directory,2.3,review
-us,universities,MN,9,15,country directory,1.7,review
-us,universities,MO,18,33,country directory,3.4,review
-us,universities,MS,5,8,country directory,0.9,below minimum
+us,universities,KY,9,17,country directory,1.5,review
+us,universities,LA,9,17,country directory,1.5,review
+us,universities,MA,28,53,country directory,4.8,review
+us,universities,MD,9,18,country directory,1.5,review
+us,universities,ME,2,3,country directory,0.3,below minimum
+us,universities,MI,15,30,country directory,2.6,review
+us,universities,MN,9,15,country directory,1.5,review
+us,universities,MO,19,36,country directory,3.2,review
+us,universities,MS,5,9,country directory,0.9,below minimum
 us,universities,MT,1,2,country directory,0.2,below minimum
-us,universities,NC,10,17,country directory,1.9,review
-us,universities,ND,3,5,country directory,0.6,below minimum
-us,universities,NE,4,7,country directory,0.8,below minimum
-us,universities,NH,4,8,country directory,0.8,below minimum
-us,universities,NJ,14,26,country directory,2.6,review
-us,universities,NM,2,4,country directory,0.4,below minimum
-us,universities,NV,2,4,country directory,0.4,below minimum
-us,universities,NY,48,85,country directory,9.0,review
-us,universities,OH,19,32,country directory,3.6,review
-us,universities,OK,4,7,country directory,0.8,below minimum
-us,universities,OR,3,6,country directory,0.6,below minimum
-us,universities,PA,22,37,country directory,4.1,review
-us,universities,RI,4,8,country directory,0.8,below minimum
-us,universities,SC,3,6,country directory,0.6,below minimum
-us,universities,SD,4,7,country directory,0.8,below minimum
-us,universities,TN,11,18,country directory,2.1,review
-us,universities,TX,40,64,country directory,7.5,review
-us,universities,UT,9,15,country directory,1.7,review
-us,universities,VA,11,20,country directory,2.1,review
-us,universities,VT,2,3,country directory,0.4,below minimum
-us,universities,WA,11,14,country directory,2.1,review
-us,universities,WI,6,10,country directory,1.1,below minimum
-us,universities,WV,1,1,country directory,0.2,below minimum
+us,universities,NC,13,24,country directory,2.2,review
+us,universities,ND,3,6,country directory,0.5,below minimum
+us,universities,NE,4,7,country directory,0.7,below minimum
+us,universities,NH,4,8,country directory,0.7,below minimum
+us,universities,NJ,14,28,country directory,2.4,review
+us,universities,NM,2,4,country directory,0.3,below minimum
+us,universities,NV,2,4,country directory,0.3,below minimum
+us,universities,NY,51,94,country directory,8.7,review
+us,universities,OH,21,36,country directory,3.6,review
+us,universities,OK,7,14,country directory,1.2,below minimum
+us,universities,OR,4,7,country directory,0.7,below minimum
+us,universities,PA,23,40,country directory,3.9,review
+us,universities,PR,1,1,country directory,0.2,below minimum
+us,universities,RI,4,8,country directory,0.7,below minimum
+us,universities,SC,3,6,country directory,0.5,below minimum
+us,universities,SD,4,7,country directory,0.7,below minimum
+us,universities,TN,13,24,country directory,2.2,review
+us,universities,TX,44,77,country directory,7.5,review
+us,universities,UT,9,16,country directory,1.5,review
+us,universities,VA,12,24,country directory,2.1,review
+us,universities,VT,2,3,country directory,0.3,below minimum
+us,universities,WA,13,18,country directory,2.2,review
+us,universities,WI,6,11,country directory,1.0,below minimum
+us,universities,WV,2,4,country directory,0.3,below minimum
 us,universities,WY,1,2,country directory,0.2,below minimum
 au,ielts,5.5,0,0,,,below minimum
-au,ielts,6.0,15,19,,,review
-au,ielts,6.5,35,64,6.0,42.9,review
-au,ielts,7.0,35,65,6.5,100.0,combine
+au,ielts,6.0,17,22,,,review
+au,ielts,6.5,38,69,6.0,44.7,review
+au,ielts,7.0,38,70,6.5,100.0,combine
 au,cheap-universities,USD 10000,0,0,,,below minimum
-au,no-application-fee,,1,2,global fees,4.3,below minimum
-au,scholarships,,1,1,global awards,0.2,below minimum
-au,universities,Australian Capital Territory,2,4,country directory,5.7,below minimum
-au,universities,New South Wales,10,18,country directory,28.6,review
-au,universities,Northern Territory,1,2,country directory,2.9,below minimum
-au,universities,Queensland,7,12,country directory,20.0,below minimum
-au,universities,South Australia,3,6,country directory,8.6,below minimum
-au,universities,Tasmania,1,2,country directory,2.9,below minimum
-au,universities,Victoria,7,13,country directory,20.0,below minimum
-au,universities,Western Australia,4,8,country directory,11.4,below minimum
+au,no-application-fee,,1,2,global fees,2.9,below minimum
+au,scholarships,,77,77,global awards,6.5,review
+au,universities,Australian Capital Territory,2,4,country directory,5.3,below minimum
+au,universities,New South Wales,11,19,country directory,28.9,review
+au,universities,Northern Territory,1,2,country directory,2.6,below minimum
+au,universities,Queensland,8,14,country directory,21.1,review
+au,universities,South Australia,3,6,country directory,7.9,below minimum
+au,universities,Tasmania,1,2,country directory,2.6,below minimum
+au,universities,Victoria,7,13,country directory,18.4,below minimum
+au,universities,Western Australia,5,10,country directory,13.2,below minimum
 ca,ielts,5.5,1,1,,,below minimum
 ca,ielts,6.0,5,6,,,below minimum
-ca,ielts,6.5,63,85,,,review
-ca,ielts,7.0,63,91,6.5,100.0,combine
+ca,ielts,6.5,68,92,,,review
+ca,ielts,7.0,69,99,6.5,98.6,combine
 ca,cheap-universities,USD 10000,2,2,,,below minimum
 ca,no-application-fee,,0,0,global fees,,below minimum
-ca,scholarships,,49,49,global awards,9.3,review
-ca,universities,Alberta,9,11,country directory,14.1,review
-ca,universities,British Columbia,11,17,country directory,17.2,review
-ca,universities,Manitoba,4,6,country directory,6.3,below minimum
-ca,universities,New Brunswick,3,4,country directory,4.7,below minimum
-ca,universities,Newfoundland and Labrador,1,1,country directory,1.6,below minimum
-ca,universities,Nova Scotia,5,7,country directory,7.8,below minimum
-ca,universities,Ontario,23,35,country directory,35.9,review
-ca,universities,Prince Edward Island,1,2,country directory,1.6,below minimum
-ca,universities,Quebec,4,6,country directory,6.3,below minimum
-ca,universities,Saskatchewan,2,3,country directory,3.1,below minimum
-ca,universities,Yukon,1,1,country directory,1.6,below minimum
-de,ielts,5.5,15,15,,,review
-de,ielts,6.0,27,27,5.5,55.6,review
-de,ielts,6.5,55,55,6.0,49.1,review
-de,ielts,7.0,66,66,6.5,83.3,review
+ca,scholarships,,154,154,global awards,13.0,review
+ca,universities,Alberta,11,13,country directory,15.3,review
+ca,universities,British Columbia,12,19,country directory,16.7,review
+ca,universities,Manitoba,6,8,country directory,8.3,below minimum
+ca,universities,New Brunswick,3,4,country directory,4.2,below minimum
+ca,universities,Newfoundland and Labrador,1,1,country directory,1.4,below minimum
+ca,universities,Nova Scotia,6,9,country directory,8.3,below minimum
+ca,universities,Ontario,25,38,country directory,34.7,review
+ca,universities,Prince Edward Island,1,2,country directory,1.4,below minimum
+ca,universities,Quebec,4,6,country directory,5.6,below minimum
+ca,universities,Saskatchewan,2,3,country directory,2.8,below minimum
+ca,universities,Yukon,1,1,country directory,1.4,below minimum
+de,ielts,5.5,14,14,,,review
+de,ielts,6.0,26,26,5.5,53.8,review
+de,ielts,6.5,54,54,6.0,48.1,review
+de,ielts,7.0,65,65,6.5,83.1,review
 de,cheap-universities,USD 10000,69,69,,,review
 de,no-application-fee,,0,0,global fees,,below minimum
-de,scholarships,,25,25,global awards,4.8,review
-my,ielts,5.5,10,10,,,review
-my,ielts,6.0,15,15,5.5,66.7,review
-my,ielts,6.5,18,18,6.0,83.3,review
-my,ielts,7.0,18,18,6.5,100.0,combine
-my,cheap-universities,USD 10000,9,9,,,review
+de,scholarships,,35,35,global awards,3.0,review
+my,ielts,5.5,20,20,,,review
+my,ielts,6.0,29,29,5.5,69.0,review
+my,ielts,6.5,33,33,6.0,87.9,combine
+my,ielts,7.0,33,33,6.0,87.9,combine
+my,cheap-universities,USD 10000,12,12,,,review
 my,no-application-fee,,0,0,global fees,,below minimum
-my,scholarships,,1,1,global awards,0.2,below minimum
+my,scholarships,,33,33,global awards,2.8,review
 jp,ielts,5.5,1,1,,,below minimum
 jp,ielts,6.0,14,14,,,review
 jp,ielts,6.5,16,16,6.0,87.5,combine
 jp,ielts,7.0,16,16,6.0,87.5,combine
-jp,cheap-universities,USD 10000,23,23,,,review
+jp,cheap-universities,USD 10000,26,26,,,review
 jp,no-application-fee,,0,0,global fees,,below minimum
-jp,scholarships,,35,35,global awards,6.7,review
+jp,scholarships,,45,45,global awards,3.8,review
 kr,ielts,5.5,30,30,,,review
 kr,ielts,6.0,36,36,5.5,83.3,review
 kr,ielts,6.5,43,43,6.0,83.7,review
 kr,ielts,7.0,43,43,6.5,100.0,combine
 kr,cheap-universities,USD 10000,4,4,,,below minimum
 kr,no-application-fee,,0,0,global fees,,below minimum
-kr,scholarships,,74,74,global awards,14.1,review
+kr,scholarships,,75,75,global awards,6.3,review

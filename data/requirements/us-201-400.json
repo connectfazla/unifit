@@ -6114,6 +6114,40 @@
     "notes": "American Public University requires documentation of a bachelor’s degree or higher from an accredited institution or its international equivalent."
   },
   {
+    "id": "us-131283",
+    "name": "The Catholic University of America",
+    "level": "bachelor",
+    "ielts": null,
+    "toefl_ibt": null,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": null,
+    "source_url": "https://www.catholic.edu/admission-aid/international-admission/english-proficiency/",
+    "checked": "2026-12-17",
+    "notes": "Applicants whose native language is not English must submit TOEFL or IELTS. Case-by-case exemptions include a qualifying college English composition course with grade B or higher."
+  },
+  {
+    "id": "us-131283",
+    "name": "The Catholic University of America",
+    "level": "master",
+    "ielts": null,
+    "toefl_ibt": null,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": 0,
+    "app_fee_waiver_note": null,
+    "intakes": null,
+    "source_url": "https://www.catholic.edu/admission-aid/international-admission/graduate-international-admission",
+    "checked": "2026-12-17",
+    "notes": "International master’s applicants submit a proficiency test and transcripts. Unofficial transcripts are accepted for review. Some programs charge a fee or require extra documents."
+  },
+  {
     "id": "us-161253",
     "name": "University of Maine",
     "level": "master",
@@ -6182,5 +6216,22 @@
     "source_url": "https://www.keiseruniversity.edu/graduate-school/admissions/requirements/",
     "checked": "2026-12-17",
     "notes": "The master’s application checklist requires proof of foreign language equivalency with a calculated GPA for foreign-language transcripts. Individual programs have additional requirements."
+  },
+  {
+    "id": "us-199102",
+    "name": "North Carolina A & T State University",
+    "level": "bachelor",
+    "ielts": null,
+    "toefl_ibt": null,
+    "duolingo": null,
+    "pte": null,
+    "moi_accepted": null,
+    "conditional_admission": null,
+    "app_fee_intl": null,
+    "app_fee_waiver_note": null,
+    "intakes": null,
+    "source_url": "https://catalog.ncat.edu/content.php?catoid=21&navoid=871",
+    "checked": "2026-12-17",
+    "notes": "Applicants with international transcripts need a course-by-course evaluation. Proficiency options include TOEFL, IELTS, Duolingo, PTE, Cambridge or qualifying prior study."
   }
 ]

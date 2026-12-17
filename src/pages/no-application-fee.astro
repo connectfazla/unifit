@@ -1,9 +1,12 @@
 ---
+import { isFree, landings } from '../lib/lists';
 import Result from '../components/Result.astro';
 import Layout from '../components/Layout.astro';
-import { universities } from '../lib/data';
+import { universities, levels } from '../lib/data';
 import Icon from '../components/Icon.astro';
-const free = universities.flatMap((u) => u.programs.filter((r) => r.fee === 0).map((r) => ({ r, u })));
+const free = universities.flatMap((u) =>
+  u.programs.filter((r) => isFree(r)).map((r) => ({ r, u })),
+);
 ---
 
 <Layout
@@ -13,12 +16,19 @@ const free = universities.flatMap((u) => u.programs.filter((r) => r.fee === 0).m
   <div class="wrap content narrow">
     <h1>No application fee</h1>
     <p class="lede">
-      These degrees list a zero application fee. Conditional waivers and unknown fees are excluded.
-      Tuition and other charges may still apply.
+      These degrees list a zero international application fee without a waiver note. Check program
+      and portal restrictions. Tuition and other charges may still apply.
     </p>
     <a class="action" href="/search/?free=1">
       Filter by score and country <Icon name="arrow" />
     </a>
+    <div class="topic-links">
+      {landings
+        .filter((l) => l.family === 'no-application-fee')
+        .map((l) => (
+          <a href={l.href}>{l.c.name}</a>
+        ))}
+    </div>
     <h2>
       {free.length} degree {free.length === 1 ? 'option' : 'options'}
     </h2>
@@ -29,5 +39,24 @@ const free = universities.flatMap((u) => u.programs.filter((r) => r.fee === 0).m
     {free.map(({ u, r }) => (
       <Result u={u} r={r} />
     ))}
+    <h2>Other zero-fee listings</h2>
+    <p>
+      These entries rely on a general fee or have waiver conditions. Confirm the international fee
+      before applying.
+    </p>
+    <ul>
+      {universities.flatMap((u) =>
+        u.programs
+          .filter((r) => r.fee === 0 && !isFree(r))
+          .map((r) => (
+            <li>
+              <a href={u.href + '#' + r.level}>
+                {u.name} ({levels[r.level]})
+              </a>{' '}
+              · {r.app_fee_waiver_note ?? 'General fee only'}
+            </li>
+          )),
+      )}
+    </ul>
   </div>
 </Layout>

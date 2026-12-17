@@ -4,18 +4,21 @@ import Icon from './Icon.astro';
 import '../styles/site.css';
 import sans from '@fontsource-variable/dm-sans/files/dm-sans-latin-wght-normal.woff2?url';
 import serif from '@fontsource/instrument-serif/files/instrument-serif-latin-400-normal.woff2?url';
-import { countries } from '../lib/data';
+import { breadcrumbs, pages, imagePath, indexable, structured } from '../lib/seo';
 import italic from '@fontsource/instrument-serif/files/instrument-serif-latin-400-italic.woff2?url';
 interface Props {
   title: string;
   description?: string;
   sample?: boolean;
 }
-const {
-  title,
-  description = 'Compare international university English requirements, tuition and application fees by degree and destination.',
-  sample = false,
-} = Astro.props;
+const path = Astro.url.pathname;
+const page = pages.get(path);
+const title = page?.title ?? Astro.props.title;
+const description = page?.description ?? Astro.props.description ?? title + ' on Unifit.';
+const indexed = indexable(page) && !Astro.props.sample;
+const canonical = indexed && page ? new URL(page.href, Astro.site).href : undefined;
+const image = indexed && page ? new URL(imagePath(page), Astro.site).href : undefined;
+const trail = page && path !== '/' ? breadcrumbs(page) : [];
 const links = [
   ['/search/', 'Find universities'],
   ['/scholarships/', 'Scholarships'],
@@ -23,9 +26,6 @@ const links = [
   ['/no-application-fee/', 'No application fee'],
   ['/about/', 'About'],
 ];
-const path = Astro.url.pathname;
-const demo =
-  sample || (!path.startsWith('/university/') && countries.some((c) => c.sample || c.guideSample));
 ---
 
 <!doctype html>
@@ -36,7 +36,29 @@ const demo =
     <title>{title} | Unifit</title>
     {path.startsWith('/reset-password') && <meta name="referrer" content="no-referrer" />}
     <meta name="description" content={description} />
-    {(demo || /^\/(account|admin|signup|login|forgot-password|reset-password)\//.test(path)) && <meta name="robots" content="noindex" />}
+    {indexed && page ? (
+      <>
+        <link rel="canonical" href={canonical} />
+        <meta property="og:type" content="website" />
+        <meta property="og:site_name" content="Unifit" />
+        <meta property="og:url" content={canonical} />
+        <meta property="og:title" content={title} />
+        <meta property="og:description" content={description} />
+        <meta property="og:image" content={image} />
+        <meta property="og:image:type" content="image/png" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta property="og:image:alt" content={title} />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content={title} />
+        <meta name="twitter:description" content={description} />
+        <meta name="twitter:image" content={image} />
+        <meta name="twitter:image:alt" content={title} />
+        <script is:inline type="application/ld+json" set:html={structured(page, Astro.site!)} />
+      </>
+    ) : (
+      <meta name="robots" content="noindex,follow" />
+    )}
     <link rel="icon" href="/mark.svg" type="image/svg+xml" />
     <link rel="preload" as="font" type="font/woff2" href={sans} crossorigin="anonymous" />
     <link rel="preload" as="font" type="font/woff2" href={serif} crossorigin="anonymous" />
@@ -75,7 +97,23 @@ const demo =
       </div>
     </header>
     <main id="main">
-      {sample && <div class="notice">Sample data for testing. Figures and links are fictional.</div>}
+      {Astro.props.sample && (
+        <div class="notice">Sample data for testing. Figures and links are fictional.</div>
+      )}
+      {trail.length > 0 && (
+        <nav aria-label="Breadcrumb" class="wrap crumbs">
+          {trail.map((part, i) =>
+            i === trail.length - 1 ? (
+              <span aria-current="page">{part.label}</span>
+            ) : (
+              <>
+                <a href={part.href}>{part.label}</a>
+                <span aria-hidden="true">/</span>
+              </>
+            ),
+          )}
+        </nav>
+      )}
       <slot />
     </main>
     <footer>
@@ -85,6 +123,7 @@ const demo =
           Unifit
         </a>
         <span>Free and open source</span>
+        <a href="/universities/">University directory</a>
         <a href="/about/">Data sources</a>
         <a href="https://github.com/connectfazla/unifit/issues/new?template=data-correction.yml">
           Suggest a correction

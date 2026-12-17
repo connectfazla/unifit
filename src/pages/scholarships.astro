@@ -1,4 +1,6 @@
 ---
+import { batchSize } from '../lib/award-batch';
+import { landings } from '../lib/lists';
 import Layout from '../components/Layout.astro';
 import Icon from '../components/Icon.astro';
 import Award from '../components/Award.astro';
@@ -24,6 +26,13 @@ const countLabel = (n: number) => n + (n === 1 ? ' scholarship' : ' scholarships
       Find funding for international students. Check the official page for current deadlines and
       eligibility before you apply.
     </p>
+    <div class="topic-links">
+      {landings
+        .filter((l) => l.family === 'scholarships')
+        .map((l) => (
+          <a href={l.href}>{l.c.name}</a>
+        ))}
+    </div>
     <div class="search-grid">
       <button class="toggle" type="button" aria-expanded="false" aria-controls="filters">
         <Icon name="filter" />
@@ -86,9 +95,26 @@ const countLabel = (n: number) => n + (n === 1 ? ' scholarship' : ' scholarships
           <p>Try fewer filters. Only confirmed matches appear.</p>
           <a href="/scholarships/">Clear all filters</a>
         </div>
-        {scholarships.map((award) => (
-          <Award {award} />
-        ))}
+        {scholarships.map((award, i) =>
+          i < batchSize ? (
+            <Award {award} />
+          ) : (
+            <article
+              hidden
+              class="result award"
+              id={award.id}
+              data-country={award.countries.join(' ')}
+              data-level={award.levels.join(' ')}
+              data-provider={award.provider}
+              data-coverage={award.coverage}
+              data-bangladesh={award.eligible_bangladesh === true ? '1' : undefined}
+              data-automatic={award.automatic ? '1' : undefined}
+            ></article>
+          ),
+        )}
+        <p id="award-failure" role="alert" hidden>
+          Couldn’t load scholarships. <button type="button">Try again</button>
+        </p>
         <button id="more" class="button" type="button" hidden>
           Show more scholarships
         </button>
@@ -98,22 +124,60 @@ const countLabel = (n: number) => n + (n === 1 ? ' scholarship' : ' scholarships
 </Layout>
 <script>
   import { setupFilters } from '../lib/filters';
+  import { batchSize } from '../lib/award-batch';
   const { form, toggle, restore } = setupFilters(apply);
   const cards = [...document.querySelectorAll<HTMLElement>('.award')];
   const more = document.querySelector<HTMLButtonElement>('#more')!;
   const count = document.querySelector<HTMLElement>('#count')!;
   const empty = document.querySelector<HTMLElement>('.empty')!;
-  const batchSize = 20;
+  const failure = document.querySelector<HTMLElement>('#award-failure')!;
+  let request: Promise<Record<string, string>> | undefined;
+  let generation = 0;
+  async function reveal(batch: HTMLElement[]) {
+    const active = generation;
+    failure.hidden = true;
+    const missing = batch.filter((card) => !card.childElementCount);
+    if (missing.length) {
+      try {
+        request ??= fetch('/award-cards.json').then((response) => {
+          if (!response.ok) throw Error('Missing cards');
+          return response.json();
+        });
+        const html = await request;
+        if (active !== generation) return false;
+        const template = document.createElement('template');
+        for (const card of missing) {
+          // Only static, Astro-escaped HTML from this build enters the template.
+          template.innerHTML = html[card.id] ?? '';
+          const article = template.content.querySelector('article');
+          if (article?.id !== card.id) throw Error('Outdated award');
+          card.replaceChildren(...article.childNodes);
+        }
+      } catch {
+        request = undefined;
+        if (active === generation) failure.hidden = false;
+        return false;
+      }
+    }
+    batch.forEach((card) => (card.hidden = false));
+    return true;
+  }
   let matches: HTMLElement[] = [];
   let shown = 0;
-  function showBatch() {
+  async function showBatch() {
+    const active = generation;
+    more.disabled = true;
     const batch = matches.slice(shown, shown + batchSize);
-    batch.forEach((card) => (card.hidden = false));
+    const ready = await reveal(batch);
+    if (active !== generation) return;
+    more.disabled = false;
+    if (!ready) return;
     if (shown) batch[0]?.querySelector('a')?.focus({ preventScroll: true });
     shown += batch.length;
     more.hidden = shown >= matches.length;
   }
   function apply() {
+    generation++;
     const active = [...new FormData(form).entries()].filter(([, value]) => value);
     toggle.querySelector('span')!.textContent = active.length
       ? 'Edit filters (' + active.length + ')'
@@ -128,5 +192,17 @@ const countLabel = (n: number) => n + (n === 1 ? ' scholarship' : ' scholarships
     empty.hidden = matches.length !== 0;
   }
   more.addEventListener('click', showBatch);
+  failure.querySelector('button')!.addEventListener('click', () => {
+    showBatch();
+    revealAward();
+  });
   restore();
+  async function revealAward() {
+    const target = document.getElementById(location.hash.slice(1));
+    if (!target?.classList.contains('award') || !matches.includes(target)) return;
+    if (target.hidden && !(await reveal([target]))) return;
+    target.scrollIntoView();
+  }
+  revealAward();
+  window.addEventListener('hashchange', revealAward);
 </script>
